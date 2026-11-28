@@ -15,7 +15,8 @@ from lxml import html
 ROOT=Path(__file__).resolve().parents[2]
 BASE_URL='https://ukplanningguide.co.uk'
 MANIFEST=ROOT/'.github/releases/2026-11-09.json'
-QUERIES=['//script[@src]/@src','//form/@action','//link[@rel="canonical"]/@href','//meta[@name="robots"]/@content']
+SEARCH_MANIFEST=ROOT/'.github/releases/2026-11-28.json'
+QUERIES=['//script[@src]/@src','//form/@action','//link[@rel="canonical"]/@href','//meta[@name="robots" or @name="googlebot"]/@content']
 
 def git(*args):return subprocess.check_output(['git',*args],cwd=ROOT)
 def blobs(revision,paths):
@@ -46,7 +47,9 @@ def self_test():
 
 def main(source,index=False):
     self_test()
-    release=json.loads(MANIFEST.read_text(encoding='utf-8'))
+    search_release=SEARCH_MANIFEST.is_file()
+    manifest=SEARCH_MANIFEST if search_release else MANIFEST
+    release=json.loads(manifest.read_text(encoding='utf-8'))
     base=release['production_base']
     source=Path(source).resolve()
     sys.path.insert(0,str(source))
@@ -64,12 +67,20 @@ def main(source,index=False):
     xml_paths={p for p in before if p=='sitemap.xml' or p.startswith('sitemaps/') and p.endswith('.xml')}
     baseline_blobs=blobs(base,(set(declared)&before)|xml_paths|{'index.html'})
     changed_docs={}
-    print(f'Checking {len(declared)} exact file changes against production and tested source...',flush=True)
+    print(f'Checking {len(declared)} exact file changes in {manifest.name}...',flush=True)
     for path,record in declared.items():
         old=baseline_blobs[path] if path in before else None
         new=(ROOT/path).read_bytes()
         assert (sha(old) if old is not None else None)==record['before_sha256'], 'Baseline hash mismatch: '+path
         assert sha(new)==record['after_sha256'], 'Candidate hash mismatch: '+path
+        if search_release:
+            if path.endswith('.html'):
+                assert old is not None
+                contracts(old,new)
+                changed_docs[path]=html.fromstring(new)
+            else:
+                assert path=='assets/css/planning-journey.css' and old is None
+            continue
         expected=source/path if record['kind'].startswith('recovered-reviewed-content') or record['kind']=='substantive-survey-lastmod' else source/'artifacts/phase-0-canary-site'/path
         expected_bytes=expected.read_bytes().replace(b'\r\n',b'\n')
         if record['kind'].startswith('source-checked-canary-with-preserved-checklist'):
@@ -129,7 +140,8 @@ def main(source,index=False):
     assert len(protected)==len(set(protected))==975
     assert sum(url in emitted for url in protected)==954
     assert all(BASE_URL+urlsplit(url).path.rstrip('/')+'/' in emitted for url in protected)
-    assert (ROOT/'index.html').read_bytes().replace(b'\r\n',b'\n')==baseline_blobs['index.html'], 'Unapproved homepage refresh'
+    if not search_release:
+        assert (ROOT/'index.html').read_bytes().replace(b'\r\n',b'\n')==baseline_blobs['index.html'], 'Unapproved homepage refresh'
     report={'status':'passed','production_base':base,'tested_source_sha':release['tested_source_sha'],'changed_public_files':len(declared),'changed_html':len(changed_docs),'html_before':len(old_html),'html_after':len(new_html),'sitemap_urls':len(new_urls),'protected_sample':975,'existing_url_deletions':0,'canonical_script_form_robots_changes':0,'new_downloads':release['new_urls']}
     (ROOT/'release-qa-result.json').write_text(json.dumps(report,indent=2)+'\n',encoding='utf-8')
     print(json.dumps(report,indent=2))

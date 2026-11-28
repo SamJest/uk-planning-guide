@@ -1,0 +1,89 @@
+{
+  "production_base": "b2e6b71a56f8da0fb4730f0f96d1aba7d8b0b6f0",
+  "tested_source_sha": "52f01cb1c1b6aed369d60eb581e34e585aa7435b",
+  "html_before": 35220,
+  "html_after": 35220,
+  "sitemap_urls_after": 35195,
+  "new_urls": [],
+  "metadata_files": [
+    ".github/releases/2026-11-28.json",
+    ".github/scripts/verify_production_release.py"
+  ],
+  "changes": [
+    {
+      "path": "assets/css/planning-journey.css",
+      "before_sha256": null,
+      "after_sha256": "8b2008c4eff600807427997814e144a7e7c2b6fc97bd7ec4f4242ad9b68b8f6c"
+    },
+    {
+      "path": "conservation-areas/leeds/index.html",
+      "before_sha256": "1eab0397717c351c00f3fd07c536700c20537201d81aeb7accaeac8233172c0b",
+      "after_sha256": "d2449f84b9fd1618040320daf23d8658bb485b1b16cba1b15a18f8fde6dcdc4c"
+    },
+    {
+      "path": "councils/aberdeen-city/index.html",
+      "before_sha256": "a26135dd909a4accc59785335430d4676a8c66b13ac112d9796b7163a1e1ae4c",
+      "after_sha256": "220c8c42946fe1b83075dfb01d1fad62ba7b856d3bfef9a494935663afc0c418"
+    },
+    {
+      "path": "councils/bradford/index.html",
+      "before_sha256": "a40230dfdc2100f4ccd9222242daafed9b50e396e5a8229a272e9eb82b900c03",
+      "after_sha256": "cbe08a1612c23cf5a1be35504f5a4677efdbb6a5dcf5d98139937d3a8712f616"
+    },
+    {
+      "path": "councils/croydon/index.html",
+      "before_sha256": "9f14a32e6d630fe234c5d8aa0bc5cbeadbf86dacafa82197daa8d0c17fd721c2",
+      "after_sha256": "554eec072261e3fe882b76dca5a6d5f7ab67ae70fa643b370844c8322b1f3dee"
+    },
+    {
+      "path": "councils/sheffield/index.html",
+      "before_sha256": "745e081a4d318aeb5d848d6172d51a83c1c2e140a0daf012468c07b9db6a18ae",
+      "after_sha256": "dce8c1e7dcbce7503db4ebd259d5ee59dd5fc8e9e5131eb6d7b418f9401149d7"
+    },
+    {
+      "path": "councils/wandsworth/index.html",
+      "before_sha256": "e943df6f9ead5d696d9d2b53417452841ade842f9bc76db4c27a6fc2cd5725e5",
+      "after_sha256": "1975780602d6dfde6f727b6f7bfe1b4de54f90f079fe73ac91ab7ff211c93adb"
+    },
+    {
+      "path": "driveways/yorkshire/bradford/index.html",
+      "before_sha256": "6bd29238c0d1965de227e9b709a0ee15bccd040e5222fe574799f22e2c210cb1",
+      "after_sha256": "236f10d9587b62691b7f414b9b88cff7d3c86e55208023e4a81966a8149f1837"
+    },
+    {
+      "path": "dropped-kerbs/greater-london/brent/index.html",
+      "before_sha256": "3fa819cf75598c5bdaa0495891929dea83d6598495c9b9b0389f6791e483a2c6",
+      "after_sha256": "572aadbf41e3b8ece76f163c538799c55afbb13cd0138345c352565637c54010"
+    },
+    {
+      "path": "index.html",
+      "before_sha256": "fa941379addd375dd7b81d542db3905f150d6cfc14072668bdb2de152d84289c",
+      "after_sha256": "9def21bc05f613c8e8be1ef30f3657fb04795b57d1e85445e00ca1afd42b70a8"
+    },
+    {
+      "path": "personalised-planning-guidance/request/index.html",
+      "before_sha256": "27c5acd222cb7902defccaddd469779dc709943346bd5d83782907ebbc430258",
+      "after_sha256": "b7119d4666c8ac2515264d63e88d7db7c15a887f2173ab0389ea4f1c8b54fdb2"
+    },
+    {
+      "path": "tools/index.html",
+      "before_sha256": "ca23952236d27f1afd9058099495f733bc1feece3aa9ad02a6f3e649fac6e54c",
+      "after_sha256": "0a7edae502470530479d6d0ad0d0b70e8ca00a1803f03494fa5ec5bc5628a894"
+    },
+    {
+      "path": "tools/local-constraint-finder/index.html",
+      "before_sha256": "db2767ff987588ca9f45138c61b352a8800aab28171a24972722f7254190a2c1",
+      "after_sha256": "9269459c0f286a25cc3b70251af274b2b48a0369e591505f7a0ff06967e629c2"
+    },
+    {
+      "path": "tools/permitted-development-calculator/index.html",
+      "before_sha256": "40f2e5d664b57ab15faf55fa54d6f49eeafe8eb39838e41b5e6ab908b3182f4a",
+      "after_sha256": "b04d0a85cab66cdeef2270ff71561a2f9a8f674b064fe27bcdd648ca2a3083bb"
+    },
+    {
+      "path": "tools/planning-route-check/index.html",
+      "before_sha256": "f84dc0cf4f34a4dc2d5c864a96a17f72128b21ce9a89e78bdba26330deae94a4",
+      "after_sha256": "25b217280d0e09ef35a7161eeed54805073e5479e9d3ec9a69a316d92f87d9a2"
+    }
+  ]
+}

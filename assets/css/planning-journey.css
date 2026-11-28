@@ -48,5 +48,12 @@
     transform: none;
     width: 100%;
     margin: 24px auto 0;
+    flex-wrap: wrap;
+    border-radius: 16px;
+  }
+  .planning-actions-inline > a,
+  .planning-actions-inline > button {
+    flex: 1 0 auto;
+    text-align: center;
   }
 }
