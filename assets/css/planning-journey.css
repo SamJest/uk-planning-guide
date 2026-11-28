@@ -1,0 +1,59 @@
+/* Keep the primary task easy to reach on the pages in this release. */
+.page-source-summary {
+  margin-block: 0 16px;
+}
+.page-source-summary > summary {
+  width: fit-content;
+  max-width: 100%;
+  padding: 8px 12px;
+  border: 1px solid #cbd8d1;
+  border-radius: 8px;
+  background: #fff;
+  color: #174f43;
+  font-weight: 600;
+  cursor: pointer;
+}
+.page-source-summary[open] > summary {
+  margin-bottom: 8px;
+}
+.hero .home-planning-heading {
+  max-width: 20ch;
+}
+.planning-task-link {
+  margin-top: 16px;
+}
+#planning-task,
+#planning-route-check-form,
+#pdJurisdiction,
+#custom-tool-local-constraint-finder {
+  scroll-margin-top: 10rem;
+}
+@media (min-width: 1200px) {
+  header .nav-container {
+    max-width: 1320px;
+  }
+  header .site-logo img {
+    max-width: 220px;
+  }
+  header .main-nav {
+    gap: 3px;
+  }
+  header .main-nav a {
+    padding-inline: 7px;
+  }
+}
+@media (max-width: 900px) {
+  .sticky-action-bar.planning-actions-inline {
+    position: static;
+    transform: none;
+    width: 100%;
+    margin: 24px auto 0;
+    flex-wrap: wrap;
+    border-radius: 16px;
+  }
+  .planning-actions-inline > a,
+  .planning-actions-inline > button {
+    flex: 1 0 auto;
+    text-align: center;
+  }
+}
