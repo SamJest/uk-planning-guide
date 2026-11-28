@@ -1836,6 +1836,7 @@ max-width:none;
 }
 }
 </style>
+<link rel="stylesheet" href="/assets/css/planning-journey.css">
 </head>
 <body>
 <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -1866,12 +1867,15 @@ max-width:none;
 <main class="container" id="main-content" tabindex="-1">
 <nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="/">Home</a><span>Planning Guidance Request</span></nav>
 
+<details class="page-source-summary"><summary>About this guidance and its sources</summary>
 <div class="page-trust-strip" data-page-authority="true" data-nosnippet><div class="page-trust-strip-heading"><strong>UK Planning Guide editorial process</strong><span>Ownership and source context for this page.</span></div><div class="page-trust-strip-items"><span><strong>Written by</strong> Sam Jones</span><span><strong>Editorial process</strong> UK Planning Guide editorial process</span><span><strong>Content updated</strong> 11 April 2026</span><span><strong>Sources checked</strong> Not yet verified</span><span><strong>Official-source context</strong> Visible ownership, review practice, source handling and the point where the site&#x27;s guidance deliberately stops short of a formal decision.</span><span><strong>Verify before spending</strong> Stop and verify when the proposal is close to a limit, affected by special controls or expensive to get wrong.</span></div></div>
+</details>
 <section class="hero">
 <span class="badge">Guidance request form</span>
 <h1>Submit A Case-Specific Planning Guidance Request</h1>
 <p>Use this form after the lighter checks have helped but the remaining planning answer still depends on your exact project, property, local authority area or planning history.</p>
 <div class="last-updated">Updated November 2026</div>
+<p class="planning-task-link"><a class="btn" href="#planning-task">Go to the enquiry form</a></p>
 </section>
 
 
@@ -1909,7 +1913,7 @@ max-width:none;
 
 
 
-<form class="find-help-form guidance-request-form" action="mailto:guidance@ukplanningguide.co.uk" data-guidance-form="guidance-request" data-static-submit="email" data-email-to="guidance@ukplanningguide.co.uk">
+<form id="planning-task" class="find-help-form guidance-request-form" action="mailto:guidance@ukplanningguide.co.uk" data-guidance-form="guidance-request" data-static-submit="email" data-email-to="guidance@ukplanningguide.co.uk">
 <div class="form-grid">
 
 <div class="form-field">
@@ -2009,18 +2013,19 @@ max-width:none;
 </div>
 </section>
 
-<div class="sticky-action-bar" data-sticky-action-bar="true" data-nosnippet>
-<a href="/tools/planning-route-check/" data-sticky-action="route_started">Check route</a>
-<button type="button" data-sticky-action="summary_saved">Save</button>
-<button type="button" data-sticky-action="council_pack_downloaded">Export</button>
-<a href="/planning-help/" data-sticky-action="premium_report_viewed">Planning help</a>
-</div>
+
 
 <section class="continue-research" id="continue-research" aria-live="polite" data-active="false">
 <span class="eyebrow">Continue your research</span>
 <h2>Pick Up Where You Left Off</h2>
 <div class="continue-research-grid" id="continue-research-grid"></div>
 </section>
+<div class="sticky-action-bar planning-actions-inline" data-sticky-action-bar="true" data-nosnippet>
+<a href="/tools/planning-route-check/" data-sticky-action="route_started">Check route</a>
+<button type="button" data-sticky-action="summary_saved">Save</button>
+<button type="button" data-sticky-action="council_pack_downloaded">Export</button>
+<a href="/planning-help/" data-sticky-action="premium_report_viewed">Planning help</a>
+</div>
 </main>
 
 <footer class="footer-shell" data-nosnippet>
