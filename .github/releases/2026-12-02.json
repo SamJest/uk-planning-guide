@@ -1,0 +1,75 @@
+{
+  "production_base": "5bcc23942b808deeb45be58edf0e7461ddd1eb69",
+  "tested_source_sha": "52f01cb1c1b6aed369d60eb581e34e585aa7435b",
+  "html_before": 35220,
+  "html_after": 35220,
+  "sitemap_urls_after": 35195,
+  "new_urls": [],
+  "metadata_files": [
+    ".github/releases/2026-12-02.json",
+    ".github/scripts/seo_pilot_enquiry.cjs",
+    ".github/scripts/verify_production_release.py"
+  ],
+  "changes": [
+    {
+      "path": "assets/js/planning-route-check.js",
+      "before_sha256": "1e85439c3dc0ae9dd0e4373a205b82767e68fc4d5e4281a87ac47f0399a46e90",
+      "after_sha256": "90e10d7b0211f455f565d4c9b49a765334836912ae00b9f6cbd603dd3833d91c"
+    },
+    {
+      "path": "driveways/greater-london/redbridge/index.html",
+      "before_sha256": "2aaa195454c3b7c7bd37c6207aa6c74f13cf76f018ff51554cf4626216128705",
+      "after_sha256": "fd4ae98f151b405ab9d8881fe617add8cbffa262ff0e1d17b41f17eefd01f6f5"
+    },
+    {
+      "path": "driveways/yorkshire/bradford/index.html",
+      "before_sha256": "236f10d9587b62691b7f414b9b88cff7d3c86e55208023e4a81966a8149f1837",
+      "after_sha256": "4745bca4f415d57c4340a1b92f8d9bba26a275de56d235e2eadf060ebc4ca3bc"
+    },
+    {
+      "path": "driveways/yorkshire/leeds/index.html",
+      "before_sha256": "75654d99716d69f0c453e7ab18495b9f6705631ca7aa73732bf55ae01a23dc4e",
+      "after_sha256": "dcb9e223be26bc27ffcd23e5e602039bf8d1a2b277c36b0b976b9436e808e798"
+    },
+    {
+      "path": "dropped-kerbs/buckinghamshire/buckinghamshire/index.html",
+      "before_sha256": "b04debe35f4b6f48571c9a665caa5114e6ca32e672e86409bc329f4d63014d3e",
+      "after_sha256": "6e6c9dc28d9c02f3a47ec3501e2c580c2c3db445e6d55d10a10711a1233d2c70"
+    },
+    {
+      "path": "dropped-kerbs/devon/plymouth/index.html",
+      "before_sha256": "cec157eeb090dd6898350eb0f8eeafdc8cfea3ccc1f352d30874eb83f11f6ea5",
+      "after_sha256": "b4491dd7f715b889e6c72bcfcdb4148dde9428143702af6f10dbb367a53252cb"
+    },
+    {
+      "path": "dropped-kerbs/greater-london/brent/index.html",
+      "before_sha256": "572aadbf41e3b8ece76f163c538799c55afbb13cd0138345c352565637c54010",
+      "after_sha256": "42847eb5e5b044275406972de06fe13430ca6f7903667df0b047d5157e74865d"
+    },
+    {
+      "path": "dropped-kerbs/greater-london/bromley/index.html",
+      "before_sha256": "856c925e92c91f3ae6f985063975cc53ec219c61c97bc5ffff8f3ab4e0229df9",
+      "after_sha256": "4f5e07cd4ad8dd709edb96de8edf5ddcac35d451ebcd9b1cd129a2a764efd0a6"
+    },
+    {
+      "path": "dropped-kerbs/hampshire/southampton/index.html",
+      "before_sha256": "969ee3add44837838316b3d730f138a3137b690691b475c930d46d5669c951f5",
+      "after_sha256": "1b2abf8126d49ea0b6446751ef7196c74be16d4455201af82da81e8739ee4fd9"
+    },
+    {
+      "path": "dropped-kerbs/hertfordshire/east-hertfordshire/planning-permission/index.html",
+      "before_sha256": "e11da722f299b46a3ee81baf13d1216f6c6dabc5d9f9883f6103e93a4d2f4a09",
+      "after_sha256": "da61520b29c89488e6085dc78c2081c448b248d46c7f4b0da1c6fe33a1a47da1"
+    },
+    {
+      "path": "dropped-kerbs/yorkshire/north-yorkshire/index.html",
+      "before_sha256": "ad4d13d1852c3069709049e375d4e890895b7ffed56139507dad3237a5a0c2ca",
+      "after_sha256": "459692e30ea92c6ad7d5724f262214c39cca6af56440c6c0c293ff40d1e8ea60"
+    },
+    {
+      "path": "index.html",
+      "before_sha256": "9def21bc05f613c8e8be1ef30f3657fb04795b57d1e85445e00ca1afd42b70a8",
+      "after_sha256": "3bc7ad686c234486dac6547c76d61f79c2ade5f60bbca7db00ddc9dd24f1544f"
+    }
+  ]
+}

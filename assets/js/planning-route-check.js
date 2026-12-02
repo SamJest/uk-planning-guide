@@ -373,11 +373,10 @@
     return field && field.value ? field.value : fallback || "";
   }
 
-  function renderHelpPanel(answers, result) {
+  function renderHelpPanel(answers) {
     const projectLabel = getLabel(PROJECT_LABELS, answers.project_type);
     const timeframe = getLabel(TIMEFRAME_LABELS, answers.timeframe);
     const council = answers.council || "";
-    const summary = buildSummary(null, answers, result);
     return [
       "<span class=\"eyebrow\">Optional help request</span>",
       "<h2>Want help checking this properly?</h2>",
@@ -392,7 +391,7 @@
       "<div class=\"form-field\"><label for=\"lead-project\">Project type *</label><input id=\"lead-project\" name=\"project_type\" type=\"text\" value=\"" + escapeHtml(projectLabel) + "\" required></div>",
       "<div class=\"form-field\"><label for=\"lead-council\">Council/local authority</label><input id=\"lead-council\" name=\"council\" type=\"text\" value=\"" + escapeHtml(council) + "\"></div>",
       "<div class=\"form-field\"><label for=\"lead-timeframe\">Timeframe *</label><input id=\"lead-timeframe\" name=\"timeframe\" type=\"text\" value=\"" + escapeHtml(timeframe) + "\" required></div>",
-      "<div class=\"form-field form-field-wide\"><label for=\"lead-notes\">Notes/project details *</label><textarea id=\"lead-notes\" name=\"notes\" rows=\"6\" required>" + escapeHtml(answers.user_notes || summary) + "</textarea></div>",
+      "<div class=\"form-field form-field-wide\"><label for=\"lead-notes\">Additional project details (optional)</label><textarea id=\"lead-notes\" name=\"notes\" rows=\"6\">" + escapeHtml(answers.user_notes || "") + "</textarea></div>",
       "</div>",
       "<label class=\"route-consent\"><input type=\"checkbox\" name=\"consent_contact\" value=\"yes\" required><span>I agree that UK Planning Guide may contact me about this enquiry.</span></label>",
       "<label class=\"route-consent\"><input type=\"checkbox\" name=\"consent_share\" value=\"yes\"><span>Optional: if suitable help is available, UK Planning Guide may share this enquiry with a relevant professional.</span></label>",
@@ -438,7 +437,7 @@
       desired_help: getLabel(HELP_LABELS, answers.desired_help),
       route_result: result.route,
       confidence: result.confidence,
-      user_notes: answers.user_notes,
+      user_notes: lead.notes,
       name: lead.name,
       email: lead.email,
       phone: lead.phone,
@@ -460,7 +459,7 @@
 
   function buildSummary(lead, answers, result) {
     const safeLead = lead || {};
-    const notes = cleanSummaryText(safeLead.notes || answers.user_notes || "", 1800);
+    const notes = cleanSummaryText(lead ? safeLead.notes : answers.user_notes, 1800);
     return [
       "NEW UK PLANNING GUIDE ENQUIRY",
       "",
@@ -481,7 +480,7 @@
       "Phone: " + (safeLead.phone || ""),
       "",
       "Notes:",
-      notes,
+      notes || "No additional project details supplied.",
       "",
       "Consent:",
       "Contact consent: " + (safeLead.consent_contact ? "yes" : "no"),
@@ -709,9 +708,6 @@
     if (!lead.postcode_or_town) {
       errors.push("Enter the postcode or town.");
     }
-    if (!lead.notes) {
-      errors.push("Add a short project note.");
-    }
     if (!lead.consent_contact) {
       errors.push("Confirm that UK Planning Guide may contact you about this enquiry.");
     }
@@ -882,7 +878,7 @@
       saveProjectFolder(answers, result);
       bindResultActions(resultPanel, answers, result);
       helpPanel.hidden = Boolean(result.unsupported);
-      helpPanel.innerHTML = result.unsupported ? "" : renderHelpPanel(answers, result);
+      helpPanel.innerHTML = result.unsupported ? "" : renderHelpPanel(answers);
       if (!result.unsupported) bindHelpForm(helpPanel, answers, result);
 
       emitEvent("route_check_completed", {
