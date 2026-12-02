@@ -16,6 +16,8 @@ ROOT=Path(__file__).resolve().parents[2]
 BASE_URL='https://ukplanningguide.co.uk'
 MANIFEST=ROOT/'.github/releases/2026-11-09.json'
 SEARCH_MANIFEST=ROOT/'.github/releases/2026-11-28.json'
+PILOT_MANIFEST=ROOT/'.github/releases/2026-12-02.json'
+ENQUIRY_ASSET='assets/js/planning-route-check.js'
 QUERIES=['//script[@src]/@src','//form/@action','//link[@rel="canonical"]/@href','//meta[@name="robots" or @name="googlebot"]/@content']
 
 def git(*args):return subprocess.check_output(['git',*args],cwd=ROOT)
@@ -47,14 +49,22 @@ def self_test():
 
 def main(source,index=False):
     self_test()
+    pilot_release=PILOT_MANIFEST.is_file()
     search_release=SEARCH_MANIFEST.is_file()
-    manifest=SEARCH_MANIFEST if search_release else MANIFEST
+    manifest=PILOT_MANIFEST if pilot_release else SEARCH_MANIFEST if search_release else MANIFEST
     release=json.loads(manifest.read_text(encoding='utf-8'))
     base=release['production_base']
     source=Path(source).resolve()
     sys.path.insert(0,str(source))
     from components.project_checklists import render_checklist
     assert subprocess.check_output(['git','-C',str(source),'rev-parse','HEAD'],text=True).strip()==release['tested_source_sha']
+    if pilot_release:
+        # Preserve the previous release records and executable QA workflow.
+        immutable={'.github/releases/2026-11-09.json','.github/releases/2026-11-28.json',
+                   '.github/releases/protected-urls.json','.github/workflows/production-release-qa.yml'}
+        for path,baseline in blobs(base,immutable).items():
+            assert (ROOT/path).read_bytes().replace(b'\r\n',b'\n')==baseline.replace(b'\r\n',b'\n'), path
+        assert not release['new_urls']
     before=set(git('ls-tree','-r','--name-only',base).decode().splitlines())
     after=set(git('ls-files').decode().splitlines())
     diff_args=['diff','--name-only',base]+(['--cached'] if index else ['HEAD'])
@@ -73,6 +83,25 @@ def main(source,index=False):
         new=(ROOT/path).read_bytes()
         assert (sha(old) if old is not None else None)==record['before_sha256'], 'Baseline hash mismatch: '+path
         assert sha(new)==record['after_sha256'], 'Candidate hash mismatch: '+path
+        if pilot_release:
+            assert old is not None
+            if path.endswith('.html'):
+                contracts(old,new)
+                doc=html.fromstring(new)
+                if path=='index.html':
+                    assert not doc.xpath('//a[@href="/tools/planning-route-check/"]')
+                    assert len(doc.xpath('//a[@href="/england/tools/planning-route-check/"]'))==4
+                else:
+                    assert len(doc.xpath('//div[@data-seo-pilot="2026-12"]'))==1
+                    assert len(doc.xpath('//div[@data-seo-pilot="2026-12"]//li'))==3
+                    assert doc.xpath('//div[@data-seo-pilot="2026-12"]//a[starts-with(@href,"https://")]')
+                    assert doc.xpath('//title/text()')==doc.xpath('//h1/text()')
+                changed_docs[path]=doc
+            elif path==ENQUIRY_ASSET:
+                subprocess.run(['node',str(ROOT/'.github/scripts/seo_pilot_enquiry.cjs'),str(ROOT/path)],check=True)
+            else:
+                raise AssertionError('Unexpected pilot file type: '+path)
+            continue
         if search_release:
             if path.endswith('.html'):
                 assert old is not None
@@ -140,7 +169,7 @@ def main(source,index=False):
     assert len(protected)==len(set(protected))==975
     assert sum(url in emitted for url in protected)==954
     assert all(BASE_URL+urlsplit(url).path.rstrip('/')+'/' in emitted for url in protected)
-    if not search_release:
+    if not (search_release or pilot_release):
         assert (ROOT/'index.html').read_bytes().replace(b'\r\n',b'\n')==baseline_blobs['index.html'], 'Unapproved homepage refresh'
     report={'status':'passed','production_base':base,'tested_source_sha':release['tested_source_sha'],'changed_public_files':len(declared),'changed_html':len(changed_docs),'html_before':len(old_html),'html_after':len(new_html),'sitemap_urls':len(new_urls),'protected_sample':975,'existing_url_deletions':0,'canonical_script_form_robots_changes':0,'new_downloads':release['new_urls']}
     (ROOT/'release-qa-result.json').write_text(json.dumps(report,indent=2)+'\n',encoding='utf-8')

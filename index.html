@@ -1875,7 +1875,7 @@ max-width:none;
 <h1 class="home-planning-heading">Do I need planning permission?</h1>
 <p>Use project guides, local authority context, topic hubs and planning tools to work out the likely route, see what could change it locally and choose the next check before drawings, quotes or applications start to cost real money.</p>
 <div class="hero-ctas">
-<a class="btn" href="/tools/planning-route-check/">Check my route</a>
+<a class="btn" href="/england/tools/planning-route-check/">Check my route</a>
 <a class="btn button-secondary" href="/house-extensions/">Browse by project</a>
 <a class="btn button-secondary" href="/councils/">Find my council</a>
 </div>
@@ -1927,7 +1927,7 @@ max-width:none;
 <span>Check Article 4, licensing and council-specific planning risks before assuming the route.</span>
 </a>
 
-<a class="home-goal-card" href="/tools/planning-route-check/">
+<a class="home-goal-card" href="/england/tools/planning-route-check/">
 <strong>Not sure yet</strong>
 <span>Answer a few questions and get a cautious first-pass route.</span>
 </a>
@@ -2044,7 +2044,7 @@ max-width:none;
 <span class="cta">Open tool</span>
 </a>
 
-<a class="card" href="/tools/planning-route-check/">
+<a class="card" href="/england/tools/planning-route-check/">
 <div class='card-kicker'>Fast triage</div>
 <h3>Planning Route Check</h3>
 <p>Answer a short set of homeowner questions and get a cautious first-pass route for permitted development, planning permission, council approvals and professional review.</p>
@@ -2663,7 +2663,7 @@ max-width:none;
 <a href="/tools/">Use the planning tools</a>
 <a href="/workflows/">Planning workflows</a>
 <a href="/my-planning-project/">My Planning Project</a>
-<a href="/tools/planning-route-check/">Planning route check</a>
+<a href="/england/tools/planning-route-check/">Planning route check</a>
 <a href="/downloads/">Printable checklists</a>
 <a href="/building-regulations/">Building regulations guide</a>
 <a href="/house-extensions/">Browse project guides</a>
@@ -2997,14 +2997,14 @@ max-width:none;
     try {
       const routeCheck = JSON.parse(safeStorageGet("ukpg:planning-route-result") || "null");
       if (routeCheck && routeCheck.route) {
-        addCard("Saved route check", routeCheck.route + " (" + (routeCheck.confidence || "confidence saved") + ")", "/tools/planning-route-check/");
+        addCard("Saved route check", routeCheck.route + " (" + (routeCheck.confidence || "confidence saved") + ")", "/england/tools/planning-route-check/");
       }
     } catch (error) {}
 
     try {
       const projectFolder = JSON.parse(safeStorageGet("ukpg:project-folder") || "null");
       if (projectFolder && projectFolder.project_type) {
-        addCard("Project folder", projectFolder.project_type + (projectFolder.council ? " near " + projectFolder.council : ""), "/tools/planning-route-check/");
+        addCard("Project folder", projectFolder.project_type + (projectFolder.council ? " near " + projectFolder.council : ""), "/england/tools/planning-route-check/");
       }
     } catch (error) {}
 
