@@ -1,0 +1,112 @@
+{
+  "production_base": "7262b390773c08837151e83a7b20c4a9be967dbb",
+  "tested_source_sha": "52f01cb1c1b6aed369d60eb581e34e585aa7435b",
+  "html_before": 35220,
+  "html_after": 35220,
+  "sitemap_urls_after": 35195,
+  "new_urls": [],
+  "metadata_files": [
+    ".github/releases/2026-12-03-downloads.json",
+    ".github/scripts/verify_production_release.py"
+  ],
+  "offers": {
+    "downloads/dropped-kerb-application-checklist/index.html": {
+      "sku": "dropped-kerb-pack",
+      "sample_path": "downloads/ukpg-samples/dropped-kerb-pack-sample.pdf",
+      "checkout": "https://payhip.com/b/posXh",
+      "price": "3.99"
+    },
+    "downloads/extension-planning-prep-checklist/index.html": {
+      "sku": "extension-ebook",
+      "sample_path": "downloads/ukpg-samples/extension-ebook-sample.pdf",
+      "checkout": "https://payhip.com/b/pxDv5",
+      "price": "4.99"
+    },
+    "downloads/garage-conversion-planning-checklist/index.html": {
+      "sku": "garage-conversion-pack",
+      "sample_path": "downloads/ukpg-samples/garage-conversion-pack-sample.pdf",
+      "checkout": "https://payhip.com/b/ZSK1Q",
+      "price": "3.99"
+    },
+    "downloads/outbuilding-planning-checklist/index.html": {
+      "sku": "garden-room-pack",
+      "sample_path": "downloads/ukpg-samples/garden-room-pack-sample.pdf",
+      "checkout": "https://payhip.com/b/6Q4pC",
+      "price": "3.99"
+    },
+    "fences-and-walls/index.html": {
+      "sku": "fence-pack",
+      "sample_path": "downloads/ukpg-samples/fence-pack-sample.pdf",
+      "checkout": "https://payhip.com/b/qis4C",
+      "price": "2.99"
+    },
+    "hmos/index.html": {
+      "sku": "hmo-pack",
+      "sample_path": "downloads/ukpg-samples/hmo-pack-sample.pdf",
+      "checkout": "https://payhip.com/b/lfyNL",
+      "price": "3.99"
+    }
+  },
+  "changes": [
+    {
+      "path": "downloads/dropped-kerb-application-checklist/index.html",
+      "before_sha256": "6b80ff7f0a58226d58203803a93b47c89ce830695dab9bd54fee851663869242",
+      "after_sha256": "8653e9ee94462ee5380cf2f361bd20d935282676ad50a780ade2992dcc85a2f4"
+    },
+    {
+      "path": "downloads/extension-planning-prep-checklist/index.html",
+      "before_sha256": "71115fc69ae3391ecb64bc362a4c4f0ed8fabe70af30999eadb9407887f80140",
+      "after_sha256": "6275eb868a7305dae264a463361dfca2365fe7845028aa3dc1c26c7467a9d7a9"
+    },
+    {
+      "path": "downloads/garage-conversion-planning-checklist/index.html",
+      "before_sha256": "ad0d8469b090585eb548747d48235003a27c5213dac0d756640218ba8170b345",
+      "after_sha256": "a074b7d267a604837715faa78cf3afcb938566cc32d891262fb83a26334ed975"
+    },
+    {
+      "path": "downloads/outbuilding-planning-checklist/index.html",
+      "before_sha256": "d9425788c7d8c59cce4ee329dbd3fcc41f14f8880b1cade829ec047efae4473f",
+      "after_sha256": "c33a2ac7e1c8b79751c1376c8e6ea2ef705302872ed6d21d50a3ce0eb80d521b"
+    },
+    {
+      "path": "downloads/ukpg-samples/dropped-kerb-pack-sample.pdf",
+      "before_sha256": null,
+      "after_sha256": "e0f37b55e0ac486e568e889a3c8f4cc2f428a242f150f9a575978ef76c2ae0a7"
+    },
+    {
+      "path": "downloads/ukpg-samples/extension-ebook-sample.pdf",
+      "before_sha256": null,
+      "after_sha256": "110c869fbd46173c61ae44a37f79f71c26c869cf80155f8658c6b07d0336d9fa"
+    },
+    {
+      "path": "downloads/ukpg-samples/fence-pack-sample.pdf",
+      "before_sha256": null,
+      "after_sha256": "98916c8587a0821dafc18ced08784c4a1e3e8ea7441fb98e30fd21d071554cc5"
+    },
+    {
+      "path": "downloads/ukpg-samples/garage-conversion-pack-sample.pdf",
+      "before_sha256": null,
+      "after_sha256": "9db84d28f92b45ffdde381ab5f9cc9ce5a6e586671354ddebea2cbdcb3113497"
+    },
+    {
+      "path": "downloads/ukpg-samples/garden-room-pack-sample.pdf",
+      "before_sha256": null,
+      "after_sha256": "959325bd5cdccfe22e1d86d43709d8e1fca77641841e681132303fcce2971f15"
+    },
+    {
+      "path": "downloads/ukpg-samples/hmo-pack-sample.pdf",
+      "before_sha256": null,
+      "after_sha256": "5d7c234c5c38b82439fe5a834235607db0648e996e1d47cbec0ff8f4547b0647"
+    },
+    {
+      "path": "fences-and-walls/index.html",
+      "before_sha256": "f6db1bbf9257124c98b6f799aa226e83fd74c58641fc9864233a50a1f465a6c5",
+      "after_sha256": "14f80b2072249a6bc2b5047461f2e26c30a74d1c2c68143762142915232b23c0"
+    },
+    {
+      "path": "hmos/index.html",
+      "before_sha256": "3e482e34b02cd43f0390b74a97d6e75f3ba44bac17b614f2220deeca7bf081a0",
+      "after_sha256": "15fe7ec98e38e380ec97b13df0af09f4baa48ff9c9248008262daf9e7c96d790"
+    }
+  ]
+}

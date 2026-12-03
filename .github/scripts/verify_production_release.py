@@ -17,6 +17,7 @@ BASE_URL='https://ukplanningguide.co.uk'
 MANIFEST=ROOT/'.github/releases/2026-11-09.json'
 SEARCH_MANIFEST=ROOT/'.github/releases/2026-11-28.json'
 PILOT_MANIFEST=ROOT/'.github/releases/2026-12-02.json'
+DOWNLOADS_MANIFEST=ROOT/'.github/releases/2026-12-03-downloads.json'
 ENQUIRY_ASSET='assets/js/planning-route-check.js'
 QUERIES=['//script[@src]/@src','//form/@action','//link[@rel="canonical"]/@href','//meta[@name="robots" or @name="googlebot"]/@content']
 
@@ -51,7 +52,8 @@ def main(source,index=False):
     self_test()
     pilot_release=PILOT_MANIFEST.is_file()
     search_release=SEARCH_MANIFEST.is_file()
-    manifest=PILOT_MANIFEST if pilot_release else SEARCH_MANIFEST if search_release else MANIFEST
+    downloads_release=DOWNLOADS_MANIFEST.is_file()
+    manifest=DOWNLOADS_MANIFEST if downloads_release else PILOT_MANIFEST if pilot_release else SEARCH_MANIFEST if search_release else MANIFEST
     release=json.loads(manifest.read_text(encoding='utf-8'))
     base=release['production_base']
     source=Path(source).resolve()
@@ -62,6 +64,7 @@ def main(source,index=False):
         # Preserve the previous release records and executable QA workflow.
         immutable={'.github/releases/2026-11-09.json','.github/releases/2026-11-28.json',
                    '.github/releases/protected-urls.json','.github/workflows/production-release-qa.yml'}
+        if downloads_release: immutable.add('.github/releases/2026-12-02.json')
         for path,baseline in blobs(base,immutable).items():
             assert (ROOT/path).read_bytes().replace(b'\r\n',b'\n')==baseline.replace(b'\r\n',b'\n'), path
         assert not release['new_urls']
@@ -71,6 +74,10 @@ def main(source,index=False):
     changed=set(git(*diff_args).decode().splitlines())
     declared={c['path']:c for c in release['changes']}
     assert changed==set(declared)|set(release['metadata_files']), 'Unexpected or missing change outside the exact release manifest'
+    if downloads_release:
+        assert len(declared)==12 and len(release['offers'])==6
+        assert set(release['offers'])|{v['sample_path'] for v in release['offers'].values()}==set(declared)
+        assert not release['new_urls']
     old_html={p for p in before if p.endswith('.html')};new_html={p for p in after if p.endswith('.html')}
     assert old_html==new_html and len(new_html)==release['html_after']==release['html_before']==35220
     assert not before-after, 'Production file deleted'
@@ -83,6 +90,28 @@ def main(source,index=False):
         new=(ROOT/path).read_bytes()
         assert (sha(old) if old is not None else None)==record['before_sha256'], 'Baseline hash mismatch: '+path
         assert sha(new)==record['after_sha256'], 'Candidate hash mismatch: '+path
+        if downloads_release:
+            if path in release['offers']:
+                expected=release['offers'][path]
+                assert old is not None
+                contracts(old,new)
+                doc=html.fromstring(new)
+                offer=doc.xpath('//section[@data-upg-download-offer]')
+                assert len(offer)==1 and offer[0].get('data-upg-download-offer')==expected['sku']
+                refs=offer[0].xpath('.//a/@href')
+                assert refs==['/'+expected['sample_path'],expected['checkout']]
+                assert re.fullmatch(r'https://payhip\.com/b/[A-Za-z0-9]+',refs[1])
+                assert ('£'+expected['price']) in ' '.join(offer[0].xpath('.//a/text()'))
+                assert not offer[0].xpath('.//script|.//form|.//iframe')
+                strip_offer,count=re.subn(rb'<!-- UPG optional download: [a-z0-9-]+ -->.*?<!-- /UPG optional download -->\n',b'',new,flags=re.S)
+                assert count==1
+                strip_css,count=re.subn(rb'<style>\n\.upg-download-offer\{.*?</style>\n',b'',strip_offer,flags=re.S)
+                assert count==1 and strip_css==old, 'Existing page content changed: '+path
+                changed_docs[path]=doc
+            else:
+                assert old is None and re.fullmatch(r'downloads/ukpg-samples/[a-z0-9-]+-sample\.pdf',path)
+                assert new.startswith(b'%PDF-') and new.rstrip().endswith(b'%%EOF')
+            continue
         if pilot_release:
             assert old is not None
             if path.endswith('.html'):
