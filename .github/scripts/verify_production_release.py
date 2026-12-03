@@ -18,6 +18,7 @@ MANIFEST=ROOT/'.github/releases/2026-11-09.json'
 SEARCH_MANIFEST=ROOT/'.github/releases/2026-11-28.json'
 PILOT_MANIFEST=ROOT/'.github/releases/2026-12-02.json'
 DOWNLOADS_MANIFEST=ROOT/'.github/releases/2026-12-03-downloads.json'
+EDITORIAL_MANIFEST=ROOT/'.github/releases/2026-12-03-editorial.json'
 ENQUIRY_ASSET='assets/js/planning-route-check.js'
 QUERIES=['//script[@src]/@src','//form/@action','//link[@rel="canonical"]/@href','//meta[@name="robots" or @name="googlebot"]/@content']
 
@@ -53,7 +54,8 @@ def main(source,index=False):
     pilot_release=PILOT_MANIFEST.is_file()
     search_release=SEARCH_MANIFEST.is_file()
     downloads_release=DOWNLOADS_MANIFEST.is_file()
-    manifest=DOWNLOADS_MANIFEST if downloads_release else PILOT_MANIFEST if pilot_release else SEARCH_MANIFEST if search_release else MANIFEST
+    editorial_release=EDITORIAL_MANIFEST.is_file()
+    manifest=EDITORIAL_MANIFEST if editorial_release else DOWNLOADS_MANIFEST if downloads_release else PILOT_MANIFEST if pilot_release else SEARCH_MANIFEST if search_release else MANIFEST
     release=json.loads(manifest.read_text(encoding='utf-8'))
     base=release['production_base']
     source=Path(source).resolve()
@@ -65,6 +67,7 @@ def main(source,index=False):
         immutable={'.github/releases/2026-11-09.json','.github/releases/2026-11-28.json',
                    '.github/releases/protected-urls.json','.github/workflows/production-release-qa.yml'}
         if downloads_release: immutable.add('.github/releases/2026-12-02.json')
+        if editorial_release: immutable.add('.github/releases/2026-12-03-downloads.json')
         for path,baseline in blobs(base,immutable).items():
             assert (ROOT/path).read_bytes().replace(b'\r\n',b'\n')==baseline.replace(b'\r\n',b'\n'), path
         assert not release['new_urls']
@@ -74,7 +77,12 @@ def main(source,index=False):
     changed=set(git(*diff_args).decode().splitlines())
     declared={c['path']:c for c in release['changes']}
     assert changed==set(declared)|set(release['metadata_files']), 'Unexpected or missing change outside the exact release manifest'
-    if downloads_release:
+    if editorial_release:
+        assert release['metadata_files']==['.github/releases/2026-12-03-editorial.json',
+                                           '.github/scripts/verify_production_release.py']
+        assert declared and all(path.endswith('/index.html') and path in before for path in declared)
+        assert not release['new_urls']
+    if downloads_release and not editorial_release:
         assert len(declared)==12 and len(release['offers'])==6
         assert set(release['offers'])|{v['sample_path'] for v in release['offers'].values()}==set(declared)
         assert not release['new_urls']
@@ -90,6 +98,21 @@ def main(source,index=False):
         new=(ROOT/path).read_bytes()
         assert (sha(old) if old is not None else None)==record['before_sha256'], 'Baseline hash mismatch: '+path
         assert sha(new)==record['after_sha256'], 'Candidate hash mismatch: '+path
+        if editorial_release:
+            assert old is not None
+            contracts(old,new)
+            old_doc,doc=html.fromstring(old),html.fromstring(new)
+            for query in ['//form','//script[not(@type="application/ld+json")]',
+                          '//section[@data-upg-download-offer]','//style','//*[@id]/@id']:
+                def stable(d):
+                    return [html.tostring(x,with_tail=False) if hasattr(x,'tag') else str(x) for x in d.xpath(query)]
+                assert stable(old_doc)==stable(doc), f'Editorial change to protected elements: {path} -> {query}'
+            assert doc.xpath('normalize-space(//title)') and doc.xpath('normalize-space(//h1)')
+            assert len(doc.xpath('//head/meta[@name="description"]'))==1
+            for obj in doc.xpath('//script[@type="application/ld+json"]/text()'):
+                json.loads(obj)
+            changed_docs[path]=doc
+            continue
         if downloads_release:
             if path in release['offers']:
                 expected=release['offers'][path]

@@ -1,0 +1,39 @@
+{
+  "production_base": "433e2d8c94413b3dfe1f40a97ca1274e9060ab8b",
+  "tested_source_sha": "52f01cb1c1b6aed369d60eb581e34e585aa7435b",
+  "html_before": 35220,
+  "html_after": 35220,
+  "sitemap_urls_after": 35195,
+  "new_urls": [],
+  "metadata_files": [
+    ".github/releases/2026-12-03-editorial.json",
+    ".github/scripts/verify_production_release.py"
+  ],
+  "changes": [
+    {
+      "path": "dropped-kerbs/essex/chelmsford/index.html",
+      "before_sha256": "a5a0c8fe66b67c153750cb9239ab8455a84215aef5a6ef2e986b81c0d0893baf",
+      "after_sha256": "c79b5c637575258f118c1992de1f1af938e646eab130fe0b2eabc20cccbf07a1"
+    },
+    {
+      "path": "dropped-kerbs/essex/colchester/index.html",
+      "before_sha256": "2d92c20de5bc5fb521996e5b896f3efde7228d8d986bbce915d507ee777be238",
+      "after_sha256": "14a103a3f8e014ba1ad9c58bbfd636854658fd7343fe145902c99c4314cfb9d2"
+    },
+    {
+      "path": "dropped-kerbs/index.html",
+      "before_sha256": "f0da589f193abbb0afb5bd98abd056418dc43dc28a6e6728e51f0a07247ba639",
+      "after_sha256": "b9ac612f07bfbb380b6d0f11554e683c22ada1cf3c8db97a8f95ddaf1d83a20c"
+    },
+    {
+      "path": "dropped-kerbs/suffolk/ipswich/index.html",
+      "before_sha256": "4565123a7643c4cf658fe5958300483f3bcd9bbe6490c5ba9411e9bec78ab32e",
+      "after_sha256": "b7f40bc521006a0422810ef08f7a5950fe8a806a51e455c40f8327c26dbd4883"
+    },
+    {
+      "path": "garage-conversions/index.html",
+      "before_sha256": "92323a27690c8c1409bce92f75699e9b214bed5c28eb10b8a7c42bc1aad540e6",
+      "after_sha256": "b24430125eb5c711c7239a5f999332fa7dff7e8e49c8031fd6a91241416ccc64"
+    }
+  ]
+}
