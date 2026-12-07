@@ -19,6 +19,7 @@ SEARCH_MANIFEST=ROOT/'.github/releases/2026-11-28.json'
 PILOT_MANIFEST=ROOT/'.github/releases/2026-12-02.json'
 DOWNLOADS_MANIFEST=ROOT/'.github/releases/2026-12-03-downloads.json'
 EDITORIAL_MANIFEST=ROOT/'.github/releases/2026-12-03-editorial.json'
+FEES_MANIFEST=ROOT/'.github/releases/2026-12-07-england-fees.json'
 ENQUIRY_ASSET='assets/js/planning-route-check.js'
 QUERIES=['//script[@src]/@src','//form/@action','//link[@rel="canonical"]/@href','//meta[@name="robots" or @name="googlebot"]/@content']
 
@@ -55,7 +56,8 @@ def main(source,index=False):
     search_release=SEARCH_MANIFEST.is_file()
     downloads_release=DOWNLOADS_MANIFEST.is_file()
     editorial_release=EDITORIAL_MANIFEST.is_file()
-    manifest=EDITORIAL_MANIFEST if editorial_release else DOWNLOADS_MANIFEST if downloads_release else PILOT_MANIFEST if pilot_release else SEARCH_MANIFEST if search_release else MANIFEST
+    fees_release=FEES_MANIFEST.is_file()
+    manifest=FEES_MANIFEST if fees_release else EDITORIAL_MANIFEST if editorial_release else DOWNLOADS_MANIFEST if downloads_release else PILOT_MANIFEST if pilot_release else SEARCH_MANIFEST if search_release else MANIFEST
     release=json.loads(manifest.read_text(encoding='utf-8'))
     base=release['production_base']
     source=Path(source).resolve()
@@ -68,6 +70,7 @@ def main(source,index=False):
                    '.github/releases/protected-urls.json','.github/workflows/production-release-qa.yml'}
         if downloads_release: immutable.add('.github/releases/2026-12-02.json')
         if editorial_release: immutable.add('.github/releases/2026-12-03-downloads.json')
+        if fees_release: immutable.add('.github/releases/2026-12-03-editorial.json')
         for path,baseline in blobs(base,immutable).items():
             assert (ROOT/path).read_bytes().replace(b'\r\n',b'\n')==baseline.replace(b'\r\n',b'\n'), path
         assert not release['new_urls']
@@ -77,12 +80,17 @@ def main(source,index=False):
     changed=set(git(*diff_args).decode().splitlines())
     declared={c['path']:c for c in release['changes']}
     assert changed==set(declared)|set(release['metadata_files']), 'Unexpected or missing change outside the exact release manifest'
-    if editorial_release:
+    if fees_release:
+        assert release['metadata_files']==['.github/releases/2026-12-07-england-fees.json',
+                                           '.github/scripts/verify_production_release.py']
+        assert set(declared)=={'rear-extensions/index.html'}
+        assert not release['new_urls']
+    elif editorial_release:
         assert release['metadata_files']==['.github/releases/2026-12-03-editorial.json',
                                            '.github/scripts/verify_production_release.py']
         assert declared and all(path.endswith('/index.html') and path in before for path in declared)
         assert not release['new_urls']
-    if downloads_release and not editorial_release:
+    if downloads_release and not (editorial_release or fees_release):
         assert len(declared)==12 and len(release['offers'])==6
         assert set(release['offers'])|{v['sample_path'] for v in release['offers'].values()}==set(declared)
         assert not release['new_urls']
@@ -98,6 +106,20 @@ def main(source,index=False):
         new=(ROOT/path).read_bytes()
         assert (sha(old) if old is not None else None)==record['before_sha256'], 'Baseline hash mismatch: '+path
         assert sha(new)==record['after_sha256'], 'Candidate hash mismatch: '+path
+        if fees_release:
+            contracts(old,new)
+            pattern=rb'<!-- UPG England planning fees 2026-12 -->\n.*?<!-- /UPG England planning fees 2026-12 -->\n\n'
+            restored,n=re.subn(pattern,b'',new,flags=re.S)
+            assert n==1 and restored==old, 'Unexpected content changed outside fee note'
+            doc=html.fromstring(new)
+            notes=doc.xpath('//section[@data-upg-england-fees="2026-12"]')
+            assert len(notes)==1
+            assert notes[0].xpath('.//a/@href')==['https://www.gov.uk/government/publications/planning-application-fees']
+            assert not notes[0].xpath('.//form|.//script|.//iframe')
+            copy=notes[0].text_content()
+            assert all(x in copy for x in ['England','8 December 2026','£575','£310','£548','£249'])
+            changed_docs[path]=doc
+            continue
         if editorial_release:
             assert old is not None
             contracts(old,new)
