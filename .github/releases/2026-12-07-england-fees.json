@@ -1,0 +1,19 @@
+{
+  "production_base": "02547b1c83c49530f237082b2f88a734ed0c6d11",
+  "tested_source_sha": "52f01cb1c1b6aed369d60eb581e34e585aa7435b",
+  "html_before": 35220,
+  "html_after": 35220,
+  "sitemap_urls_after": 35195,
+  "new_urls": [],
+  "metadata_files": [
+    ".github/releases/2026-12-07-england-fees.json",
+    ".github/scripts/verify_production_release.py"
+  ],
+  "changes": [
+    {
+      "path": "rear-extensions/index.html",
+      "before_sha256": "b3ecd8f695553f7faf6cf85246368da22d50cc57b91c0e3b7e872c613945bedf",
+      "after_sha256": "ea0e40cacd910185be22d3c95a26be3d6940700ab99691024798aed27a9dab65"
+    }
+  ]
+}
