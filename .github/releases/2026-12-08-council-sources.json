@@ -1,0 +1,710 @@
+{
+  "production_base": "80ad870e0d03156a04c8bc57ae6d97fbad238c8e",
+  "tested_source_sha": "52f01cb1c1b6aed369d60eb581e34e585aa7435b",
+  "html_before": 35220,
+  "html_after": 35220,
+  "sitemap_urls_after": 35195,
+  "new_urls": [],
+  "metadata_files": [
+    ".github/releases/2026-12-08-council-sources.json",
+    ".github/scripts/verify_production_release.py"
+  ],
+  "changes": [
+    {
+      "path": "agricultural-buildings/essex/chelmsford/index.html",
+      "before_sha256": "4132ef5893dec69190b293f6004eaa127ff3461eda7a183fb358aab9a1aebb9f",
+      "after_sha256": "2ca6cf8992fdf320e9a18bc0788b6826edfe641317e4cf55b9fd792bf0e94841",
+      "source_cards": 1
+    },
+    {
+      "path": "annexes/essex/chelmsford/index.html",
+      "before_sha256": "177ce53c9acf2d895d01d8765682b106077dfe8b40cdc11235281cdacbb65161",
+      "after_sha256": "722c5e09e77ca0a25e1fa0737f641099709a7910671ed1258743decbf497be29",
+      "source_cards": 1
+    },
+    {
+      "path": "article-4/ipswich/index.html",
+      "before_sha256": "dc6d97f6264e9b95267a2b0d5c1573bbffa4744057ccbd8124f274f921b3cb19",
+      "after_sha256": "18c6d775ad0a4b7d07fdd2a99d8bedad2c4479ae8bc3b20c0899cb5473dd5755",
+      "source_cards": 2
+    },
+    {
+      "path": "basement-conversions/essex/chelmsford/index.html",
+      "before_sha256": "3b8e33d6005d225bb8879a6d2306c90a05d5191c013cb82262baf5f2391e0e03",
+      "after_sha256": "ae232edae0742fe438c78cbc7f43b2fea31b14009ac922f747d49d2b86b368ea",
+      "source_cards": 1
+    },
+    {
+      "path": "boundary-rules/ipswich/index.html",
+      "before_sha256": "87eea8898648c94a73c31ad764f11f8dd0840d42a9be68811a53310eaa789493",
+      "after_sha256": "b7e5055da8e343bf797ea2bb44b7625e104b7b1a6ab3d1aa6c3b1063b9d12d5e",
+      "source_cards": 1
+    },
+    {
+      "path": "change-of-use/essex/chelmsford/article-4/index.html",
+      "before_sha256": "5820f37da1d34bc9624758d4245bd69f1231f2e53f0bbd5dce65f8d5f2f0e578",
+      "after_sha256": "97d928e60649e6c282aec15a148cfe45ee6c66f0049b89decc884f0a9fdb0283",
+      "source_cards": 1
+    },
+    {
+      "path": "change-of-use/essex/chelmsford/conservation-areas/index.html",
+      "before_sha256": "8489f32878f3a31bfd21d210b56d4b2dbdd82ce021e440b4727fe8b6c4c56f46",
+      "after_sha256": "f4c19b3e1500d7e88acdb97949d78c9a9ea8548bec82da69d564f7afde032475",
+      "source_cards": 1
+    },
+    {
+      "path": "change-of-use/essex/chelmsford/index.html",
+      "before_sha256": "3cb57e52fd0a6347fda35191c8b037ae075343f3d1dca1992a4c8311612f20f1",
+      "after_sha256": "e39acc5f49996ca611ee980085324a68d70981c0aa42ab99698137eef9cd24b0",
+      "source_cards": 1
+    },
+    {
+      "path": "change-of-use/essex/chelmsford/permitted-development/index.html",
+      "before_sha256": "2597ca97b7d63f336c6cd15c6948a2edd64ca829752184180b02d826f1b27d87",
+      "after_sha256": "c935ab7f14170ff31b974207b49363d02684dbbb4c33d92f5bb03341f9103c9e",
+      "source_cards": 1
+    },
+    {
+      "path": "change-of-use/essex/chelmsford/planning-permission/index.html",
+      "before_sha256": "effac09f72fec63baed7b56d7e6988b9d392c04076516ea2092b6927dd2f9d7d",
+      "after_sha256": "c1cf169e1c9920e2305a8b3bb70c02248f5e936dc7da246d7253f8545319b200",
+      "source_cards": 1
+    },
+    {
+      "path": "councils/chelmsford/index.html",
+      "before_sha256": "8ba9fd3aff4949878c7d4c421fa893b3ae509607bd204a19db2385ea83428b17",
+      "after_sha256": "f17a83e1651ded78bf63d7c42fefab0c8cf416ceb2720aaa8d02753740db83f8",
+      "source_cards": 1
+    },
+    {
+      "path": "councils/ipswich/index.html",
+      "before_sha256": "9f3ff57e4be0d3c84a4b3faae09e072bcec7b6b23dbe1241805a2f4fe86c26af",
+      "after_sha256": "957ada88409dd914ddd75c59274e86499b7e98d314f5ebc4b526c39a92573141",
+      "source_cards": 1
+    },
+    {
+      "path": "demolition/essex/chelmsford/index.html",
+      "before_sha256": "1b400f5953c60685be0b5b63e1fd4ff309aa37502d263b3e549ee433cb8dc42d",
+      "after_sha256": "4e01ea0816d751a2cf725c0b84b91f64515089db9c913d6cf0616c2760a4dcea",
+      "source_cards": 1
+    },
+    {
+      "path": "depth-limits/ipswich/index.html",
+      "before_sha256": "44397d3c0ea94bfe2aaa63556b6d690adf97e1c8d2fb69042fd66d2d01cd33d0",
+      "after_sha256": "dca9590c0f51023f553bc14d7a152c55b0dc23f842cf46acf688de1cca0fc624",
+      "source_cards": 1
+    },
+    {
+      "path": "distance-from-boundary/ipswich/index.html",
+      "before_sha256": "429fdf0d94d9945a2e32e63bb2113e1a4cb8992a00912e3f32b0c0cd7f3fc688",
+      "after_sha256": "40a8d147c6f5bc3e74cccf0d66d1aca0a8c7395ab658bf3b788f35badae87410",
+      "source_cards": 1
+    },
+    {
+      "path": "dormer-extensions/essex/chelmsford/index.html",
+      "before_sha256": "9a0f717975a350f38031aa6287f0fcf49ef5692c672d0d92addeddb754d53eb2",
+      "after_sha256": "88127ef7f60b134fa09f75de2cc3fd327ab02738cf2c10aefff3656c2f5a7471",
+      "source_cards": 1
+    },
+    {
+      "path": "driveways/essex/chelmsford/boundary-rules/index.html",
+      "before_sha256": "f19c093efeffdf45e0584303136ed61bde98acef52db5f771f0ea89bff890180",
+      "after_sha256": "a6a10a884ff93ee8e0df4b6e2bec9832315e292db4fb1f7de73965ada3e2ea1a",
+      "source_cards": 1
+    },
+    {
+      "path": "driveways/essex/chelmsford/conservation-areas/index.html",
+      "before_sha256": "6e6b71e13cc6ebb0986160d783130d3bdd802acdac88067403ab2be03d2097a9",
+      "after_sha256": "00a1b2bb97aea6c0ca54bfebcfdb20e2e80604ede226bc8f72edc3afdb76b570",
+      "source_cards": 1
+    },
+    {
+      "path": "driveways/essex/chelmsford/index.html",
+      "before_sha256": "bf58aaf70ab02389ea59f6d5ab4313d1eb5590c54052d1858b73f2598789ddd4",
+      "after_sha256": "f822b3a1780071063bb4b25099bfc5f33638ac25c69ae4af8ffac15e058c8b04",
+      "source_cards": 1
+    },
+    {
+      "path": "driveways/essex/chelmsford/permitted-development/index.html",
+      "before_sha256": "ca810fec7be966a41e954d16dfd49d8f624d401e63544a2b38c9d479f7e688f6",
+      "after_sha256": "1fd8651198c4f217a670b1e7929407fa2a5995190d9723f70e652365ee53069a",
+      "source_cards": 1
+    },
+    {
+      "path": "driveways/essex/chelmsford/planning-permission/index.html",
+      "before_sha256": "38e85028c2aeccf178dd184a4ef5f68f526537e62ddf70f467161ba38574961d",
+      "after_sha256": "cd393ef6e99bd90f361093ed42591f4199398057ecc655c7bca0f3e3f3cc4a12",
+      "source_cards": 1
+    },
+    {
+      "path": "dropped-kerbs/essex/chelmsford/boundary-rules/index.html",
+      "before_sha256": "116efb486e6616399c3247a0cbe3c41eca776f4de26738ec0a2afbc90b178764",
+      "after_sha256": "b8d99f0d1d8556f54ad480b591364a8692f14c80ac5ab9db05962c41b0709034",
+      "source_cards": 1
+    },
+    {
+      "path": "dropped-kerbs/essex/chelmsford/conservation-areas/index.html",
+      "before_sha256": "001ebd1d9e1dbdf8bf46d99febe30f9960f2c34f8ccbc014eefd9dc7d59202f2",
+      "after_sha256": "3299054fcbdfcd3793b250f4561664e47492bbdbb555228d1bf5666d453f4c9f",
+      "source_cards": 1
+    },
+    {
+      "path": "dropped-kerbs/essex/chelmsford/index.html",
+      "before_sha256": "c79b5c637575258f118c1992de1f1af938e646eab130fe0b2eabc20cccbf07a1",
+      "after_sha256": "22a59315ed9c61bdc152554f711110809c499526f8fd8cf3d7c68908ff201d70",
+      "source_cards": 1
+    },
+    {
+      "path": "dropped-kerbs/essex/chelmsford/listed-buildings/index.html",
+      "before_sha256": "1f2e5d3f1a712fc2c572926d98fc7474590a0d60c75983943f38e2a787ad0217",
+      "after_sha256": "f07e4ed2b1af11823df6eefe5b0158bb78091cd8804921bbb96f52af43be6b23",
+      "source_cards": 1
+    },
+    {
+      "path": "dropped-kerbs/essex/chelmsford/permitted-development/index.html",
+      "before_sha256": "5f9daf1fb6390240cfcb978fa2819b54af2bf0413799fe18172b6aaf6486d8e7",
+      "after_sha256": "971004d9313d778d2e813929a43e397e7e8162afc330bc1c4d17e0ab23cd0ccf",
+      "source_cards": 1
+    },
+    {
+      "path": "dropped-kerbs/essex/chelmsford/planning-permission/index.html",
+      "before_sha256": "29e28e021b3c586c7039e296022c7114f9be27bc3f4e1c5d136d11796ced44dd",
+      "after_sha256": "73ad85bef55b13c41f5d2e322faf4194f37f268c1520e42e64f79c5405601b92",
+      "source_cards": 1
+    },
+    {
+      "path": "england/councils/chelmsford/index.html",
+      "before_sha256": "f0fd6fc9f89f456ca2c974baf6c4e9f832ff2a629d68df3e84af0cf725ed1252",
+      "after_sha256": "373f5224e8844e487ab5bc3d5630a7936a03a6a3c17513fd8877ebbbb7f59294",
+      "source_cards": 1
+    },
+    {
+      "path": "england/councils/ipswich/index.html",
+      "before_sha256": "6b025b6e1396d77b3bf900dc37712674d97c64167addacfbde65937ab9865285",
+      "after_sha256": "86c154e08a1268afbfbd7dd6178da090f60f8a18e93b216185ec91c3bfafb675",
+      "source_cards": 1
+    },
+    {
+      "path": "england/projects/dropped-kerbs/chelmsford/index.html",
+      "before_sha256": "0b9a96d46357798d89d195cf65168eb96d4c7d3c16a2b6465e2ee4be577c7e62",
+      "after_sha256": "f12735247204922050ef7a8162e9c6b7b96d59871e36b898ac2657c3f845a080",
+      "source_cards": 1
+    },
+    {
+      "path": "england/projects/garden-rooms/chelmsford/index.html",
+      "before_sha256": "2a75c313d35cc8914061de950f1dcf7a5daa8dddf360a7a121729a7c9ecf3164",
+      "after_sha256": "a68753f80f546cc31eca8611f7cc9a6e88502948fc57295bf54b31f0fff7c1ad",
+      "source_cards": 1
+    },
+    {
+      "path": "fences-and-walls/essex/chelmsford/article-4/index.html",
+      "before_sha256": "1f367873471152f32460e382611ba5089d4d17b7181a7758924ddee098b9cf60",
+      "after_sha256": "7b97cf16196212937d578fdf3d5ea209d5b0ebe76df6f10b681c470e1aef306b",
+      "source_cards": 1
+    },
+    {
+      "path": "fences-and-walls/essex/chelmsford/boundary-rules/index.html",
+      "before_sha256": "9c173cdea83f11574ac0644396467febcd4bbe0ec2a7aa649d673de8c7533e71",
+      "after_sha256": "494356024379993110dc02f9dccb710338fc5e09c114af06ca7213dcb36c7cd3",
+      "source_cards": 1
+    },
+    {
+      "path": "fences-and-walls/essex/chelmsford/height-limits/index.html",
+      "before_sha256": "7a08f687c0c50fbf0dc467486f0bd2161049df66d38f58d060e4d4df06f398c2",
+      "after_sha256": "2a4d677b5f0cd628926b52c1962a651a7e7057aa5e4548351af3466cb6ae68be",
+      "source_cards": 1
+    },
+    {
+      "path": "fences-and-walls/essex/chelmsford/index.html",
+      "before_sha256": "36d4492d3b3009f4e710000485599e135d86cb65cd23c3dd3bc9dfe2c23eb1c7",
+      "after_sha256": "378942aeff186da00705865454e14331b6bff9fdae2f570bd3a407801b023b2b",
+      "source_cards": 1
+    },
+    {
+      "path": "fences-and-walls/essex/chelmsford/maximum-height/index.html",
+      "before_sha256": "cf44ec3bfe74c36306bea627446dca57a6ebb93b99040550e73df4942864538e",
+      "after_sha256": "da118785255c905fb786caa9f3d5646846615f99035321974ae2a87eb29e00c7",
+      "source_cards": 1
+    },
+    {
+      "path": "fences-and-walls/essex/chelmsford/planning-permission/index.html",
+      "before_sha256": "b578fc0144db1427c999d9c0bbd82772f7e9d1c0e296272fbea8fd20eacbee10",
+      "after_sha256": "745328ff5ed723172d7c1ad197da783ea60cdf980ed477da3fe6a92647e110fd",
+      "source_cards": 1
+    },
+    {
+      "path": "garage-conversions/essex/chelmsford/conservation-areas/index.html",
+      "before_sha256": "3d6f0cf7082d653f28cfee78c753d7411bb5ccc56ad2bbb9541ff71059666f41",
+      "after_sha256": "5320aea14a3d348e917b6236426807f444c6fcb9694bda044acabc5b97889f6c",
+      "source_cards": 1
+    },
+    {
+      "path": "garage-conversions/essex/chelmsford/index.html",
+      "before_sha256": "dc0a68e6c3f9c0151fb48dfd8cfb876401c7ae230ab2b08ff048a879220e8204",
+      "after_sha256": "5e82c808ad1adf07a0a7114bbdafc81fda32d8655c71a36e355b8d72c575a428",
+      "source_cards": 1
+    },
+    {
+      "path": "garage-conversions/essex/chelmsford/permitted-development/index.html",
+      "before_sha256": "91b98fba060e5fb2bc5bccd6449dd86cb0ef2e9b2c232a0f978d4c0ab9109023",
+      "after_sha256": "109f1afef8b410c33bd9b17baccb7b5c3cd284af5d5938fe7502a51b0dbe3732",
+      "source_cards": 1
+    },
+    {
+      "path": "garage-conversions/essex/chelmsford/planning-permission/index.html",
+      "before_sha256": "943ac77e7f2416b6cfa307392bbb02b80a131f8381a1fbe5a5fa7ec4e871f21b",
+      "after_sha256": "f9484a6eb2bd0f9234cb2f7d93736b28b7b4fa69ffe0ac8a34941bb4139abfe5",
+      "source_cards": 1
+    },
+    {
+      "path": "garage-conversions/essex/chelmsford/roof-alterations/index.html",
+      "before_sha256": "0d077d9a047f52288c5baead83251db082dbe5abcc9f556f4009ea9356dc66b6",
+      "after_sha256": "5ccbc8e75e41ba3589f6c0af725565195ce77a74fdc3933314e69380c4ac7ca8",
+      "source_cards": 1
+    },
+    {
+      "path": "garages/essex/chelmsford/index.html",
+      "before_sha256": "a3c6eda409b7bc45607dd39910514ea89fe09f4706b7f59ab7b9c4504a7e38a6",
+      "after_sha256": "a77b5cb2155a8cf4fbfdac2e14da425924efb2953d4aa7cf9b696d622ff3c06f",
+      "source_cards": 1
+    },
+    {
+      "path": "garden-rooms/essex/chelmsford/boundary-rules/index.html",
+      "before_sha256": "3823512486d10274c1546596a450e1a88584f2527c843f0f27b2baabb7c5a8f0",
+      "after_sha256": "2862a85980183cf710c07ed668f0a82d485953b49b622a3e8cce6789a8a74d81",
+      "source_cards": 1
+    },
+    {
+      "path": "garden-rooms/essex/chelmsford/conservation-areas/index.html",
+      "before_sha256": "1cd6ff12a1737999a0b55ccb521a00625c99c479f103a110e4ac3fcf4ba31bf6",
+      "after_sha256": "0e05066bbea4043eef9913dd389b7b13dc9fd66af361b8f854979f26f2611b66",
+      "source_cards": 1
+    },
+    {
+      "path": "garden-rooms/essex/chelmsford/height-limits/index.html",
+      "before_sha256": "7642d40162ca49fd02ec190df8ed328b4e79faa4a99cc94e3b636c0387e6a7ee",
+      "after_sha256": "6d5994ff92ae83198146e8d7c85c0f1c5c58ae55db19b96a9b58434763a356fe",
+      "source_cards": 1
+    },
+    {
+      "path": "garden-rooms/essex/chelmsford/index.html",
+      "before_sha256": "1562c695ab3d7dd53034f86dde8d08ec1d6bc15492795c6bc2a989172a477b85",
+      "after_sha256": "ad61f464e9775ab6663b854107b8ea16c65ba837bee19d96776c3f06a1bdfabc",
+      "source_cards": 1
+    },
+    {
+      "path": "garden-rooms/essex/chelmsford/permitted-development/index.html",
+      "before_sha256": "f5870fb314631e7891405a05f11ef002d8d54c4550f57a7acd4a1ffeda934b01",
+      "after_sha256": "d694e64f57f265236390ad431a691cf0c545e12b63a648410aa27f16e80a617b",
+      "source_cards": 1
+    },
+    {
+      "path": "garden-rooms/essex/chelmsford/planning-permission/index.html",
+      "before_sha256": "e8d46b8b26ddb6f1c267dbf530450535aaa4898c2a4bf63cb741fb727374bfd7",
+      "after_sha256": "81bc2b7533164a4291cd31ab15491c747090a7bf1a2aa61f6fa04c983269cf43",
+      "source_cards": 1
+    },
+    {
+      "path": "hard-surfaces/essex/chelmsford/index.html",
+      "before_sha256": "693a24c8bc56f84c6e8cff671e34628df9e1a24d991c5da5574999c98c24922d",
+      "after_sha256": "8460caca7f7a8795f2637c2de2104a34b892c47ecb9881ed4df4ed8d6b4318a9",
+      "source_cards": 1
+    },
+    {
+      "path": "heat-pumps/suffolk/ipswich/boundary-rules/index.html",
+      "before_sha256": "2491f151dcf35225d38cfc6cd2aaf78e128f0db64e3e5b490ea24ac9bcf08288",
+      "after_sha256": "a508bfb8a4d88102d95852a319579546482487107fd0e0d0d9d6b478755523c9",
+      "source_cards": 1
+    },
+    {
+      "path": "heat-pumps/suffolk/ipswich/conservation-areas/index.html",
+      "before_sha256": "8fd53b90b6a91c5e540931911d8c8e50f10da3cf2eb2c8a462ca7a4a8f2fd0cf",
+      "after_sha256": "67f235186dfaff5b8c26541e329780772ba6145c0f8823406ff52494f63a9ebb",
+      "source_cards": 1
+    },
+    {
+      "path": "heat-pumps/suffolk/ipswich/index.html",
+      "before_sha256": "426328a765914724739e2204f2289b2ee7620157536043e2be529430362c06b0",
+      "after_sha256": "897e95becd156cd13ced45d6745cfb67036c7cfbe08e2dc7e53fd924ebb5ff02",
+      "source_cards": 1
+    },
+    {
+      "path": "heat-pumps/suffolk/ipswich/permitted-development/index.html",
+      "before_sha256": "07d356ae42513b95d3cb624d58d29279aba085e4c9259698b7e514bb341a86b2",
+      "after_sha256": "ff15fbe9f96e116f3a4294419733ce604263043844b47a13fc07605e6be1240d",
+      "source_cards": 1
+    },
+    {
+      "path": "height-limits/ipswich/index.html",
+      "before_sha256": "8f1dbdbf4ad0e090a0e3bbd3468397a6f8769568f264ad87e7281108f2802caf",
+      "after_sha256": "cec996493139fc72da09091cf1bba962f0dee150c36979c6596b9d60ced90720",
+      "source_cards": 1
+    },
+    {
+      "path": "hmos/essex/chelmsford/article-4/index.html",
+      "before_sha256": "87e07bea70e49fd8a744ff32c6160c5e51d9bc469db36fb940a978bce9c4647a",
+      "after_sha256": "a8731baba93a3071669842c26ec774a02d04d9eaee172631ed0fcfd59a73c2db",
+      "source_cards": 1
+    },
+    {
+      "path": "hmos/essex/chelmsford/conservation-areas/index.html",
+      "before_sha256": "8f3099ef768910f5c297631e43f787fac5537e2fa3831b6220c1da965036d762",
+      "after_sha256": "fb8d6ba09f6f385c6a62f38e87f767b7744eac14f29434aec2e3653e8ee0d393",
+      "source_cards": 1
+    },
+    {
+      "path": "hmos/essex/chelmsford/index.html",
+      "before_sha256": "a375069a982ca2779ec562de7a8dcaee5698d646a1f6ab7ccbf8ec7de04f7c30",
+      "after_sha256": "c4860aab90424fde548b5104a6627d8152ee20ecfd5a4fb14bf119f50173d236",
+      "source_cards": 1
+    },
+    {
+      "path": "hmos/essex/chelmsford/planning-permission/index.html",
+      "before_sha256": "3dc2f22922a7b494606501787db3aed4070d4fa1c12f47117130d0ec6b2d77c7",
+      "after_sha256": "99f31743cf3f5be21e17bfb3484dbc62dbb3bde5bf49bc4b900e3e69850fcff6",
+      "source_cards": 1
+    },
+    {
+      "path": "hmos/suffolk/ipswich/article-4/index.html",
+      "before_sha256": "b6be39ff651a7a788e2f8698c6f4e04cb455dbfe5cdadb92dfbf05256493328a",
+      "after_sha256": "04faee7c0b7c9502006b56d40e6fc4e2787296a5e5cd06f24f100217dc66a1a9",
+      "source_cards": 3
+    },
+    {
+      "path": "hmos/suffolk/ipswich/conservation-areas/index.html",
+      "before_sha256": "5c3f90352b3dd169386c4bab6b4ded31c735b61c177817f76830b1a9f3ac87bd",
+      "after_sha256": "252c21358acb4108b3cc070900d07687521b8371694d4d053bf13e942bd2b0d3",
+      "source_cards": 3
+    },
+    {
+      "path": "hmos/suffolk/ipswich/index.html",
+      "before_sha256": "31066966cab5c0a4bf5ce5adde54512c20a1d294b3b630b123dca96c87b6b35b",
+      "after_sha256": "c153378e8affacae38a0fdaae6f5443b9692bcce93f0138c867eef4563e3aa03",
+      "source_cards": 3
+    },
+    {
+      "path": "hmos/suffolk/ipswich/planning-permission/index.html",
+      "before_sha256": "23612818169376a4bc1f6cf5e4142c7154012b9836baa4039e832ee01cb46381",
+      "after_sha256": "5d8049fd913d07b5a433fd019ec621d888bf475806b224990e00573d8363d965",
+      "source_cards": 3
+    },
+    {
+      "path": "house-extensions/essex/chelmsford/boundary-rules/index.html",
+      "before_sha256": "e7687055d70d432037614c2e6e7defabb28d04131581c0ab0a3d1ab39c84fde7",
+      "after_sha256": "3c7b6d0b93657adf49079f7dde5f52e4a406d3eb0580301c4b2c33976c8b782d",
+      "source_cards": 1
+    },
+    {
+      "path": "house-extensions/essex/chelmsford/conservation-areas/index.html",
+      "before_sha256": "97a37dbb14b09e90e2f7d1f153e298a9ea7f31c7cedfb09198a60cd93d023a5a",
+      "after_sha256": "6d4767bc92c651e58239f339986798120879c2c122804f1dd256c51f8f862d3b",
+      "source_cards": 1
+    },
+    {
+      "path": "house-extensions/essex/chelmsford/index.html",
+      "before_sha256": "a8dc08073f88409a1e93b792dc0736e41ecd1752f0f05b467291b251699f8f1c",
+      "after_sha256": "b02fb226a9531b91a565b2e6a4dd7378823549a5e724fa815f847f9614a5b620",
+      "source_cards": 1
+    },
+    {
+      "path": "house-extensions/essex/chelmsford/permitted-development/index.html",
+      "before_sha256": "aafc7d3dc7b726305326d6656128e5cf8eecc40fefe26de7a0b3bea91bbfd3d3",
+      "after_sha256": "575908151f55392b5f15e9ded31b5b3f72ec6ec6512b4ee889936954fd4184bf",
+      "source_cards": 1
+    },
+    {
+      "path": "house-extensions/essex/chelmsford/planning-permission/index.html",
+      "before_sha256": "b4d6980e00a7bc04f8bdcebb55710f085903aef12c7e21bbeacc8830da3cbe09",
+      "after_sha256": "de9c00641ba9005c2ec687e249f18d9c5cae01ae8fb09318e163627a9dd1bcbe",
+      "source_cards": 1
+    },
+    {
+      "path": "listed-buildings/ipswich/index.html",
+      "before_sha256": "e3ec45e4e82839a4d3363346095b0342a8519384e37cb598d80afd3efb02ff6a",
+      "after_sha256": "88023c00f16b7a4d7ea69bc08cb6694b828e4e6c1ae4049f289c1c38a317ffdd",
+      "source_cards": 1
+    },
+    {
+      "path": "loft-conversions/essex/chelmsford/conservation-areas/index.html",
+      "before_sha256": "19825f553cb0b9cffa0279ccc1947c07411847853764149f0f58f594fca90804",
+      "after_sha256": "21ec843b370a1cc9ab7b482369f7f0162c283274bc3e5c616e00a5bfa29668c9",
+      "source_cards": 1
+    },
+    {
+      "path": "loft-conversions/essex/chelmsford/index.html",
+      "before_sha256": "d438e5ed6069fccb12b69006d1cf17f5450fd3bc7363c6df5dd21b9a40143ca3",
+      "after_sha256": "05175be68ceae1b794c9cd6e558b41c0d3de5798dffd5d12766254ba9bea1b5a",
+      "source_cards": 1
+    },
+    {
+      "path": "loft-conversions/essex/chelmsford/permitted-development/index.html",
+      "before_sha256": "ba327a8b278ba08f9cded81d3677ff0cd034b4eba39a98657548b9221b2fa0dd",
+      "after_sha256": "efc92ade6ab95adce849751567b0150069da15f513643f654b0950463252ab9e",
+      "source_cards": 1
+    },
+    {
+      "path": "loft-conversions/essex/chelmsford/roof-alterations/index.html",
+      "before_sha256": "8a817526c9c3406eae858e61cbe724ac5deef273a2de158e35b4ddfe6d667997",
+      "after_sha256": "08c4109cc29ec591e905b5f10abbaf3cced8aad1b913406fde9a7dcbb17b4212",
+      "source_cards": 1
+    },
+    {
+      "path": "maximum-height/ipswich/index.html",
+      "before_sha256": "1cbd6e271c262375512d814c4d7043c9d1f8581a70a6968c50cfbc501ed3f6ae",
+      "after_sha256": "d8298bf723d78572ab53118b83f0cfb817ca9dc7f7c93bdb1b3663b954b6b879",
+      "source_cards": 1
+    },
+    {
+      "path": "outbuildings/essex/chelmsford/boundary-rules/index.html",
+      "before_sha256": "de1d9b0d973b69b65c4128de8c52b6e9d461004a54cd651cf19e69af4ea5381d",
+      "after_sha256": "bc17e095948657515ae945dce35464ccc6ea199f0194c0056da52893859ff21c",
+      "source_cards": 1
+    },
+    {
+      "path": "outbuildings/essex/chelmsford/conservation-areas/index.html",
+      "before_sha256": "5399dc25907cd6d47517ec8da5e207a24f6b964a11e7134aca50545d7124429f",
+      "after_sha256": "5e833de45d8c0a278d7fc9e5f40822a752b48f909fcb125be143505140a36f13",
+      "source_cards": 1
+    },
+    {
+      "path": "outbuildings/essex/chelmsford/height-limits/index.html",
+      "before_sha256": "a35a9543a816fb8ae1fa294a18f228041c576f7994ea2aa6cf485b1f9c588adb",
+      "after_sha256": "b01900793f1427b7d76a2cde818f963218350e3696bfc1038a2bf8b9ee777a32",
+      "source_cards": 1
+    },
+    {
+      "path": "outbuildings/essex/chelmsford/index.html",
+      "before_sha256": "9c846f6009c39e87d72e83feecd8b25f3d8a0477b98a56128ab6b8c56d10bcad",
+      "after_sha256": "9f70944dfb3689750bfa8e4b79d5bf7d700184aa5ce60cd844069f2b74279243",
+      "source_cards": 1
+    },
+    {
+      "path": "outbuildings/essex/chelmsford/permitted-development/index.html",
+      "before_sha256": "260618b77fb97ca26542e23da48c2c6e36b90aaa4d35274b80e4ce42fe581851",
+      "after_sha256": "9f1b35a2e2d396bd8d555eb56e0155f91c9e415429b89c24d4caf7ca73cf829c",
+      "source_cards": 1
+    },
+    {
+      "path": "outbuildings/essex/chelmsford/planning-permission/index.html",
+      "before_sha256": "9ede3b44465ea0d31fa1bbeb841077339075112c03108e9041902855f0db5a70",
+      "after_sha256": "20e4c2544ce7a241a5ebe09641acaaed96a08799e9851cd797ebae80cf6b49af",
+      "source_cards": 1
+    },
+    {
+      "path": "permitted-development/ipswich/index.html",
+      "before_sha256": "fb56d112131df079f442ceb5ac21e4c6581bf9b58229d9de2675c1c8275ca3fe",
+      "after_sha256": "fa330e0165efe4055ba38431dc8f3b98f97f4775424641543441ad4d337ae727",
+      "source_cards": 1
+    },
+    {
+      "path": "planning-permission/chelmsford/index.html",
+      "before_sha256": "55f618f1cd6a8a24cc077444e6476a4398980653151ad93f9a571f0223fe1d8e",
+      "after_sha256": "e562831191d53e56d56f3899d295511645e7552cf81153cb62a7c19d4d0749bd",
+      "source_cards": 1
+    },
+    {
+      "path": "planning-permission/ipswich/index.html",
+      "before_sha256": "16f8c185623c2c4a263f4a5779b57b5eb0c86e305abe92ebaf953ae86ce6c936",
+      "after_sha256": "e9518c4d6c882d58aa6422286181eefa49f9d7c828d9609f47c57191688f06a1",
+      "source_cards": 1
+    },
+    {
+      "path": "porches/essex/chelmsford/conservation-areas/index.html",
+      "before_sha256": "0cddf52b47ce69d15c76a88a3ab653b444056a40e0b426d5cfc591a7ab44967b",
+      "after_sha256": "f128c6d97a2be7d318ee2e094f33a170dbac3bc6e1cec6783083679782ff4536",
+      "source_cards": 1
+    },
+    {
+      "path": "porches/essex/chelmsford/height-limits/index.html",
+      "before_sha256": "53d9e88b229b4e5daff5dec5612f7393811b97b8144d20d43678c1f31ceb43ca",
+      "after_sha256": "0d76141fac97c4c5a3e3302178e36824d753a7e1a516bf740b78de5fd5fb93a3",
+      "source_cards": 1
+    },
+    {
+      "path": "porches/essex/chelmsford/index.html",
+      "before_sha256": "d3c30373d42cc81e3f7fbb0a205ff2d5809b991c261f15feb999f2c0553ee66b",
+      "after_sha256": "173b2d402d45fd11f474b010f7ac405f67aa29eb368a97badd568ba8b86610bb",
+      "source_cards": 1
+    },
+    {
+      "path": "porches/essex/chelmsford/maximum-height/index.html",
+      "before_sha256": "2d8ca92417d2fefb25bce98d97d5c1c3099c8a868a5b46cf651ba57dbaf43a11",
+      "after_sha256": "a9151bd7bbd337c91268eb760c77314073b13e5ff43257b6b1788b36980bfe08",
+      "source_cards": 1
+    },
+    {
+      "path": "porches/essex/chelmsford/permitted-development/index.html",
+      "before_sha256": "b83e4e7e394d12948e84ba2dfaeac1aa7692a62c6dcc13ccd70f72dc232e4465",
+      "after_sha256": "a8edde0524ffbb5148270ba73b245155e7d8089c027884e74ee7f1640393dcbe",
+      "source_cards": 1
+    },
+    {
+      "path": "porches/essex/chelmsford/planning-permission/index.html",
+      "before_sha256": "306020bf5d4b11739e3d8eacee9d497afb787513363e8032dff921510c42c701",
+      "after_sha256": "04e6958996d1eeb3bb4165993ed404b33c65d0dab56912d3e9986e5255a71158",
+      "source_cards": 1
+    },
+    {
+      "path": "rear-extensions/essex/chelmsford/boundary-rules/index.html",
+      "before_sha256": "b44db471ec02eb5c5cd5eb22f3805d58a3df7b36ffc0c1061d8d8b13e964a794",
+      "after_sha256": "5119df25984b0bcd816f999da28350a76b991cdac952e087b76336d31f4cc4c7",
+      "source_cards": 1
+    },
+    {
+      "path": "rear-extensions/essex/chelmsford/conservation-areas/index.html",
+      "before_sha256": "a242bddd945c7632239cebe2ea203862184d59aee54c9b6db0c6501ae4aa1d01",
+      "after_sha256": "40f758c520115d33b0eef84cb36f5270e77b5dec359df0adc01baf20e43e0adc",
+      "source_cards": 1
+    },
+    {
+      "path": "rear-extensions/essex/chelmsford/index.html",
+      "before_sha256": "dd3cf1a58938374071e3a3b5b3043be90fd935b35f954d420b360337648caf1c",
+      "after_sha256": "73b078b38dbde9626f4ccc1d200f05b87640f350bfda0cfddabba003338bcf7b",
+      "source_cards": 1
+    },
+    {
+      "path": "rear-extensions/essex/chelmsford/permitted-development/index.html",
+      "before_sha256": "51cc74d419171dc96d0825bed4dc80c145f11eaeb33ebbaf09b3b534641049b3",
+      "after_sha256": "ca26f2b65914b058094f22f0efb9040f0062d6c84bc4fb222b64af328b6825a3",
+      "source_cards": 1
+    },
+    {
+      "path": "roof-alterations/ipswich/index.html",
+      "before_sha256": "9e75b308c813c572dee67dfbddb48bbd557ccb1d0b799d908dd75b9d6d9f03e9",
+      "after_sha256": "31cfd11c79f48da92fcd228e15331a1028e51fda2813036af3862c1e457d1e8b",
+      "source_cards": 1
+    },
+    {
+      "path": "roof-lights/essex/chelmsford/index.html",
+      "before_sha256": "a0118d692deb0423e1c01b34864f2bc611bd541d09a186f8bfa2386299250e34",
+      "after_sha256": "abae5262332a3581dec43523918d6b0dccacf95b397bdd49ba9796301ea42e24",
+      "source_cards": 1
+    },
+    {
+      "path": "side-extensions/essex/chelmsford/boundary-rules/index.html",
+      "before_sha256": "1f6929bd14fed1bbbdef9c01eadba7ab2658d4738b1ea0c920847616731ad0e1",
+      "after_sha256": "4bf8f4bb4c14830eb05bb13e55f501883436d89a919507787079107883656a48",
+      "source_cards": 1
+    },
+    {
+      "path": "side-extensions/essex/chelmsford/conservation-areas/index.html",
+      "before_sha256": "3bbdfd412ebe5f82d0282711103f2ebec0282ec12243925046d32fdf67d1b20e",
+      "after_sha256": "59952d861060cce72f9d9dda81fc323bdb07dd0d6ed2d01c504e26870c465044",
+      "source_cards": 1
+    },
+    {
+      "path": "side-extensions/essex/chelmsford/distance-from-boundary/index.html",
+      "before_sha256": "b73e06ab18805af1b84ba2b21c3763d997185bb99ab111d1ae640d67d833748f",
+      "after_sha256": "49bedcd8de8d2084c5d3e69b63919263a58ab9db4148b5e520eab9797e12fa5f",
+      "source_cards": 1
+    },
+    {
+      "path": "side-extensions/essex/chelmsford/height-limits/index.html",
+      "before_sha256": "10f6ea8d28af33e00a389fb68894a2819e507033411531e1da0d42109850966c",
+      "after_sha256": "8dcc439019b403b5d1c3e3bf6aed6ecb1314be76c96c978841ced385bec3bf2e",
+      "source_cards": 1
+    },
+    {
+      "path": "side-extensions/essex/chelmsford/index.html",
+      "before_sha256": "97a4d3c352d5215fab58db506ddc9fa5a95c89469d81336d6b3828903aebc0e9",
+      "after_sha256": "0fc33c5012b0e08025a8c3131f0ae32f3d4af78aad549a82e78f91459e280a63",
+      "source_cards": 1
+    },
+    {
+      "path": "side-extensions/essex/chelmsford/permitted-development/index.html",
+      "before_sha256": "bbe8355eaa6b3f78880a2e48b3d23c15f341eddcb77f81af726bb58529a87510",
+      "after_sha256": "c9bf401909ca9cefe5920001a53e59b9fec3dd71adb6d2c6418ec290240609ba",
+      "source_cards": 1
+    },
+    {
+      "path": "side-extensions/essex/chelmsford/planning-permission/index.html",
+      "before_sha256": "50b344068db12bd2fad3e5d0a4436fa9ec07e44d94b35d6e0fe58a4e74260913",
+      "after_sha256": "be19b852dbca0adf973ac20fa9fa3935536ba586e414ffcbd74da4148201ac1e",
+      "source_cards": 1
+    },
+    {
+      "path": "single-storey-extensions/essex/chelmsford/boundary-rules/index.html",
+      "before_sha256": "d9d9c1f4969e24731dd7646c778f518b630c58d67d1e401d3b6dd3610c19efbb",
+      "after_sha256": "0f8440a9285107f3dd3ff39e72bfbf894f68e2a26ae2994883ba38337cecf9b2",
+      "source_cards": 1
+    },
+    {
+      "path": "single-storey-extensions/essex/chelmsford/depth-limits/index.html",
+      "before_sha256": "634c65a8f225955f57cf2f2143a4eb46ad986c11b3607080b421b188d6c10035",
+      "after_sha256": "672de546f128136721b01458a6623925dd7c8b8c024d909f29d1ca5ddc4800bc",
+      "source_cards": 1
+    },
+    {
+      "path": "single-storey-extensions/essex/chelmsford/height-limits/index.html",
+      "before_sha256": "0bd190a3ad9c4fea6e746b4efd1e00f7a0145dd8a8d5fc3ca0d951ec780ceb9c",
+      "after_sha256": "06c8bddf84a845c7b277942bf8c364c0c507a3f817d3032bba948efc3b6da72a",
+      "source_cards": 1
+    },
+    {
+      "path": "single-storey-extensions/essex/chelmsford/index.html",
+      "before_sha256": "d159996e5d895a0729ff5f4dded3456ee8a66daf057db7ba3ca78bd60eeac3af",
+      "after_sha256": "c9542edc94a86abaeaadbe782a2237a5ab7a979abe83e69dad3fd61c76a03f6c",
+      "source_cards": 1
+    },
+    {
+      "path": "single-storey-extensions/essex/chelmsford/permitted-development/index.html",
+      "before_sha256": "9b63c885502f882bc1379b8ff8833cd8ec19e5771cdafe365988881c5921fe75",
+      "after_sha256": "0effaf84ff889f1d5bbdb4c33ea61d08efdeedda56b8343285346b3747f08080",
+      "source_cards": 1
+    },
+    {
+      "path": "single-storey-extensions/essex/chelmsford/planning-permission/index.html",
+      "before_sha256": "f26cfe9bd7e7ed860b2d647fd107de82317547642324ebf4528310d5d88028f0",
+      "after_sha256": "a4bd82ac9560276f746a36433580c731972bd0778bf409e642d9b84c9b10ac66",
+      "source_cards": 1
+    },
+    {
+      "path": "solar-panels/suffolk/ipswich/boundary-rules/index.html",
+      "before_sha256": "0ad04f8c2143eb9e704d44e1edb4814b7f3d9de49ec4d703d5d4807cd152a9b3",
+      "after_sha256": "db4c32168d1dfc1a112c50ea2aef686a9daa84e061f29347091b077e657963d1",
+      "source_cards": 1
+    },
+    {
+      "path": "solar-panels/suffolk/ipswich/conservation-areas/index.html",
+      "before_sha256": "e3d04d398901a40df18be60aa2945e34e1521552929cdca8795ec356f4e86be2",
+      "after_sha256": "52d60c8d4af46c417bae82877fd4d9a25332df717bb9347ad14a41521e5a0a6a",
+      "source_cards": 1
+    },
+    {
+      "path": "solar-panels/suffolk/ipswich/index.html",
+      "before_sha256": "d46efda66672a20ebc5f531c2a79199cd33c6e5fb1a33be080f2e2e11c344df9",
+      "after_sha256": "1c11cd7dfc5be6053b33788fbfb9e653da49009f0030ed2077e7f7f73527a975",
+      "source_cards": 1
+    },
+    {
+      "path": "solar-panels/suffolk/ipswich/permitted-development/index.html",
+      "before_sha256": "4d7b41c37d8b87d31398d269f026be6cc727d1ffa21b7ad0ca2d5bd21a321e45",
+      "after_sha256": "7379e5ca08bacc72e6400d40bdd2e9aceaf97a530a0534cd53ec95342371a631",
+      "source_cards": 1
+    },
+    {
+      "path": "temporary-buildings/essex/chelmsford/index.html",
+      "before_sha256": "c7b9c9c4f46de639f07e17f0366026493042ec5334cfc1d12f3f45de4a071fa5",
+      "after_sha256": "7ba3306ed669eae7243ede3c10772748e4b0449b91a192a272ba80615c0d9f0a",
+      "source_cards": 1
+    },
+    {
+      "path": "two-storey-extensions/essex/chelmsford/index.html",
+      "before_sha256": "12eabcee41fa29895203db7ae7171bfec74b8d6d0ed9e3c3ff1d80cbe77e01b8",
+      "after_sha256": "950290a14095a9f0876abcbf6297f83e963d13eae0b409b2150c4e14999d8972",
+      "source_cards": 1
+    },
+    {
+      "path": "windows-and-doors/essex/chelmsford/index.html",
+      "before_sha256": "07223f18f9b8798e96b3b67468981491479103c749accd209e427d77f32ce0d5",
+      "after_sha256": "cb2ef25b0d37003bc45c59554bef497ed0259665171d1af51552b28de2a8f1fa",
+      "source_cards": 1
+    },
+    {
+      "path": "wraparound-extensions/essex/chelmsford/index.html",
+      "before_sha256": "a40e48432dd624bc537691e680d6f95369ddca5dc8f43d5e2772590ffb7705c4",
+      "after_sha256": "7f3c11f9a8f39bfa18b4f7ed168109b5d48757ff086d74c504eb098d32d6354d",
+      "source_cards": 1
+    }
+  ]
+}
