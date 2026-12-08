@@ -1,3 +1,4 @@
+from collections import Counter
 """Verify an exact production patch without regenerating or dropping the corpus."""
 import argparse
 from concurrent.futures import ThreadPoolExecutor
@@ -20,6 +21,7 @@ PILOT_MANIFEST=ROOT/'.github/releases/2026-12-02.json'
 DOWNLOADS_MANIFEST=ROOT/'.github/releases/2026-12-03-downloads.json'
 EDITORIAL_MANIFEST=ROOT/'.github/releases/2026-12-03-editorial.json'
 FEES_MANIFEST=ROOT/'.github/releases/2026-12-07-england-fees.json'
+COUNCIL_MANIFEST=ROOT/'.github/releases/2026-12-08-council-sources.json'
 ENQUIRY_ASSET='assets/js/planning-route-check.js'
 QUERIES=['//script[@src]/@src','//form/@action','//link[@rel="canonical"]/@href','//meta[@name="robots" or @name="googlebot"]/@content']
 
@@ -50,6 +52,43 @@ def self_test():
         except ValueError:continue
         raise AssertionError('A deliberate contract mutation passed')
 
+
+COUNCIL_SOURCE_RULES={
+    'https://www.chelmsford.gov.uk/media/gdyak1jg/local-validation-list-february-2024.pdf': (
+        'chelmsford','https://www.chelmsford.gov.uk/planning-and-building-control/planning-advice-and-permissions/how-to-make-a-planning-application/submitting-a-planning-application/',
+        'Chelmsford planning application checklist'),
+    'https://www.ipswich.gov.uk/planning-and-building-control/planning-policy/ipswich-local-plan/adopted-ipswich-local-plan-review': (
+        'ipswich','https://www.ipswich.gov.uk/planning-and-building-control/planning-policy/ipswich-local-plan/adopted-ipswich-local-plan-0',None),
+    'https://www.ipswich.gov.uk/planning-and-building-control/planning-guidance/planning-application-fees-and-pre-application': (
+        'ipswich','https://www.ipswich.gov.uk/planning-and-building-control/planning-guidance/planning-application-fees-and-pre-application',None),
+}
+
+def council_source_refresh(path, original):
+    scope=Path(path).parts
+    assert bool(set(scope)&{'chelmsford','ipswich'})
+    edits=[]
+    pattern=r'<a class="official-source-link" href="([^"]+)" data-source-link="true">\s*<strong>([^<]+)</strong>\s*<span>([^<]+)</span>\s*<span>([^<]+)</span>\s*</a>'
+    def replace(match):
+        href,title,label,_=match.groups()
+        if href not in COUNCIL_SOURCE_RULES or COUNCIL_SOURCE_RULES[href][0] not in scope or ' | Last reviewed ' not in label:
+            return match[0]
+        _,url,name=COUNCIL_SOURCE_RULES[href]
+        text=match[0].replace('href="'+href+'"','href="'+url+'"',1)
+        if name: text=text.replace('<strong>'+title+'</strong>','<strong>'+name+'</strong>',1)
+        text=text.replace('<span>'+label+'</span>','<span>'+label.split(' | Last reviewed ',1)[0]+' | Source checked 4 December 2026</span>',1)
+        assert text!=match[0]
+        edits.append(href)
+        return text
+    revised=re.sub(pattern,replace,original.decode())
+    if scope[0]=='hmos' and 'ipswich' in scope:
+        old,new=list(COUNCIL_SOURCE_RULES.items())[1]
+        anchor=f'<a class="editorial-source-link" href="{old}">Adopted Ipswich Local Plan Review 2018-2036</a>'
+        if anchor in revised:
+            assert revised.count(anchor)==1
+            revised=revised.replace(anchor,anchor.replace(old,new[1]))
+            edits.append(old)
+    return revised.encode(), edits
+
 def main(source,index=False):
     self_test()
     pilot_release=PILOT_MANIFEST.is_file()
@@ -57,7 +96,8 @@ def main(source,index=False):
     downloads_release=DOWNLOADS_MANIFEST.is_file()
     editorial_release=EDITORIAL_MANIFEST.is_file()
     fees_release=FEES_MANIFEST.is_file()
-    manifest=FEES_MANIFEST if fees_release else EDITORIAL_MANIFEST if editorial_release else DOWNLOADS_MANIFEST if downloads_release else PILOT_MANIFEST if pilot_release else SEARCH_MANIFEST if search_release else MANIFEST
+    council_release=COUNCIL_MANIFEST.is_file()
+    manifest=COUNCIL_MANIFEST if council_release else FEES_MANIFEST if fees_release else EDITORIAL_MANIFEST if editorial_release else DOWNLOADS_MANIFEST if downloads_release else PILOT_MANIFEST if pilot_release else SEARCH_MANIFEST if search_release else MANIFEST
     release=json.loads(manifest.read_text(encoding='utf-8'))
     base=release['production_base']
     source=Path(source).resolve()
@@ -71,6 +111,7 @@ def main(source,index=False):
         if downloads_release: immutable.add('.github/releases/2026-12-02.json')
         if editorial_release: immutable.add('.github/releases/2026-12-03-downloads.json')
         if fees_release: immutable.add('.github/releases/2026-12-03-editorial.json')
+        if council_release: immutable.add('.github/releases/2026-12-07-england-fees.json')
         for path,baseline in blobs(base,immutable).items():
             assert (ROOT/path).read_bytes().replace(b'\r\n',b'\n')==baseline.replace(b'\r\n',b'\n'), path
         assert not release['new_urls']
@@ -80,7 +121,12 @@ def main(source,index=False):
     changed=set(git(*diff_args).decode().splitlines())
     declared={c['path']:c for c in release['changes']}
     assert changed==set(declared)|set(release['metadata_files']), 'Unexpected or missing change outside the exact release manifest'
-    if fees_release:
+    if council_release:
+        assert release['metadata_files']==['.github/releases/2026-12-08-council-sources.json', '.github/scripts/verify_production_release.py']
+        assert len(declared)==116 and sum(r['source_cards'] for r in declared.values())==125
+        assert all(p in before and p.endswith('/index.html') for p in declared)
+        assert not release['new_urls']
+    elif fees_release:
         assert release['metadata_files']==['.github/releases/2026-12-07-england-fees.json',
                                            '.github/scripts/verify_production_release.py']
         assert set(declared)=={'rear-extensions/index.html'}
@@ -90,7 +136,7 @@ def main(source,index=False):
                                            '.github/scripts/verify_production_release.py']
         assert declared and all(path.endswith('/index.html') and path in before for path in declared)
         assert not release['new_urls']
-    if downloads_release and not (editorial_release or fees_release):
+    if downloads_release and not (editorial_release or fees_release or council_release):
         assert len(declared)==12 and len(release['offers'])==6
         assert set(release['offers'])|{v['sample_path'] for v in release['offers'].values()}==set(declared)
         assert not release['new_urls']
@@ -101,11 +147,21 @@ def main(source,index=False):
     baseline_blobs=blobs(base,(set(declared)&before)|xml_paths|{'index.html'})
     changed_docs={}
     print(f'Checking {len(declared)} exact file changes in {manifest.name}...',flush=True)
+    council_edits=Counter()
     for path,record in declared.items():
         old=baseline_blobs[path] if path in before else None
         new=(ROOT/path).read_bytes()
         assert (sha(old) if old is not None else None)==record['before_sha256'], 'Baseline hash mismatch: '+path
         assert sha(new)==record['after_sha256'], 'Candidate hash mismatch: '+path
+        if council_release:
+            assert old is not None
+            contracts(old,new)
+            expected, edits=council_source_refresh(path,old)
+            assert new==expected and len(edits)==record['source_cards'], 'Unexpected council edit: '+path
+            council_edits.update(edits)
+            assert all(url.encode() not in new for url in list(COUNCIL_SOURCE_RULES)[:2]), 'Stale council URL: '+path
+            changed_docs[path]=html.fromstring(new)
+            continue
         if fees_release:
             contracts(old,new)
             pattern=rb'<!-- UPG England planning fees 2026-12 -->\n.*?<!-- /UPG England planning fees 2026-12 -->\n\n'
@@ -205,6 +261,8 @@ def main(source,index=False):
             assert old is not None
             contracts(old,new)
             changed_docs[path]=html.fromstring(new)
+    if council_release:
+        assert list(council_edits.get(key,0) for key in COUNCIL_SOURCE_RULES)==[92,9,24]
     # Every changed internal destination must exist in the retained full site.
     directories={str(Path(p).parent).replace('\\','/') for p in after}
     for path,doc in changed_docs.items():
