@@ -1,0 +1,686 @@
+{
+  "production_base": "99feb8214a8b90147fe08945c2f1cc3f16ded0e3",
+  "tested_source_sha": "52f01cb1c1b6aed369d60eb581e34e585aa7435b",
+  "html_before": 35220,
+  "html_after": 35220,
+  "sitemap_urls_after": 35195,
+  "new_urls": [],
+  "metadata_files": [
+    ".github/releases/2026-12-09-council-sources.json",
+    ".github/scripts/verify_production_release.py"
+  ],
+  "changes": [
+    {
+      "path": "article-4/cardiff/index.html",
+      "before_sha256": "a1caedfec538c91a3e4059582f3bd7bc49c31265bc496110ab686f4764c45ad0",
+      "after_sha256": "7ea8e98fb05dc934ec7b860035e52bcb8b745bb47d99bea6773e436c11ce8aac",
+      "source_cards": 1
+    },
+    {
+      "path": "hmos/wales/cardiff/article-4/index.html",
+      "before_sha256": "36332584bfc051de9da01f858a84e50e5e97adf29de3bdfcb68d8d17285eee57",
+      "after_sha256": "67fdb299e4971fab80d845680478f996b98cd331a7acaa3d054599fbb28a745d",
+      "source_cards": 2
+    },
+    {
+      "path": "hmos/wales/cardiff/conservation-areas/index.html",
+      "before_sha256": "ee89aa14491d4a4b8612abaeb2794ec0aa9dc1323c41927f2264aab2c909cab6",
+      "after_sha256": "f3345cad3286a04c3aa9b3319829763ca86385874773eaefb0e9ccda5800b367",
+      "source_cards": 2
+    },
+    {
+      "path": "hmos/wales/cardiff/index.html",
+      "before_sha256": "ef15e82d40e536dbd16b814445f122f5f788fa0455d6119dcd8da2ccf3972ab9",
+      "after_sha256": "504f1ba89732409af3d0fca4f2df1a0a052f7b618c676233cfd6a66037461c7b",
+      "source_cards": 2
+    },
+    {
+      "path": "hmos/wales/cardiff/planning-permission/index.html",
+      "before_sha256": "4463eec32594629f12f3f002a93b449eac3c3695c314ef27afc864cfd79b0e0f",
+      "after_sha256": "c083dcf251bd8a1f2283c69670d5be52272833d3a9963133e6e3772805b6545e",
+      "source_cards": 2
+    },
+    {
+      "path": "agricultural-buildings/surrey/tandridge/index.html",
+      "before_sha256": "8613b58236f68acf63a54bff82016dda2596d29a5929dee455a73522a7db4bbd",
+      "after_sha256": "f6eb7150cb4d625468b88b63abf41d90b7b4d40a8c4ab44644a0c5ba0c9c8029",
+      "source_cards": 1
+    },
+    {
+      "path": "annexes/surrey/tandridge/index.html",
+      "before_sha256": "60c4c6d097ffd7aa20f7bea24c2f90bdfc72b53996de50f0ccc6b8ab45162ba0",
+      "after_sha256": "822f2e013416d8f68e885bdce78e4525a49fad27de780746831a01ea864a245d",
+      "source_cards": 1
+    },
+    {
+      "path": "article-4/tandridge/index.html",
+      "before_sha256": "3287b40854c60ec5440e87613435a06f1f534dc8debb96e5b2b938b90895ce6f",
+      "after_sha256": "70c71b217719a036c87aa203f55f73d0426bae343250d392f9127a1b63de746f",
+      "source_cards": 1
+    },
+    {
+      "path": "basement-conversions/surrey/tandridge/index.html",
+      "before_sha256": "c5974b1f4efaeeec189b508ff6e59a78ee4ffed7b5246365795fd9d4145217fa",
+      "after_sha256": "f10bb200884fb3183d4859d352322a430af7d365092d022e52bfb9286d0b9063",
+      "source_cards": 1
+    },
+    {
+      "path": "boundary-rules/tandridge/index.html",
+      "before_sha256": "bd8a54dd276967bc5282f77138543350990b6511c457850fff463d81f3cb794a",
+      "after_sha256": "34680fe4115f9fd031755eee3ce9ec96144fc0c495154d1f85addf752c6ba060",
+      "source_cards": 1
+    },
+    {
+      "path": "change-of-use/surrey/tandridge/article-4/index.html",
+      "before_sha256": "cbf46ec62bfafe8a28c8b49d304a89c1e5e9372f31e2211d0fbac5a592de9f35",
+      "after_sha256": "a142de991c252d060671ca172a0f76404b62a26e1f2d22d7c4d901c813c070fe",
+      "source_cards": 1
+    },
+    {
+      "path": "change-of-use/surrey/tandridge/conservation-areas/index.html",
+      "before_sha256": "124420ee62b4c9c5a8848c8c9fefb687f9efdebecfd15a068d8f2467b18a83d8",
+      "after_sha256": "f49058922904b29fd98cce0b25a2faff0d88da35d982c8870c2d49729904302e",
+      "source_cards": 1
+    },
+    {
+      "path": "change-of-use/surrey/tandridge/index.html",
+      "before_sha256": "d9e2e8eca60b81482cde326fe82c72902ea618efeaf6c9cd3b85fa28aa9883b2",
+      "after_sha256": "4429609983b6d95262889acc9caccf504003c661726931a79e5283f2553c04c0",
+      "source_cards": 1
+    },
+    {
+      "path": "change-of-use/surrey/tandridge/permitted-development/index.html",
+      "before_sha256": "8d8417c6a069713148a3235cb53c10f4819f996bf4d076beb1b5c4b4450ae184",
+      "after_sha256": "17ba1fea68913497923c998ff7766a35eeb1316f911d1572def68d7faf0e8860",
+      "source_cards": 1
+    },
+    {
+      "path": "change-of-use/surrey/tandridge/planning-permission/index.html",
+      "before_sha256": "620fc9dee296a5b2bbd44391f457b3716028bee32aa8e41253c6f4cba2192ab8",
+      "after_sha256": "31965b4a6211cd0753ad90649e0adf17523fa2f519152164c6fa7a87ab0eca3e",
+      "source_cards": 1
+    },
+    {
+      "path": "councils/tandridge/index.html",
+      "before_sha256": "d61c9548b561b80d18929a88d745954ed6f2a331d98b7c02de421e2c4af6ff64",
+      "after_sha256": "95869ce0b40731ca489a5d869282085bf03087e018f11a74584d65ebbb024321",
+      "source_cards": 1
+    },
+    {
+      "path": "demolition/surrey/tandridge/index.html",
+      "before_sha256": "cf4fabcdfa7627225335dcb1a948ce04783c5aca95d084427faf931803122847",
+      "after_sha256": "91e64d8575d68c7a3c174d5d44237c4ef9f3f0e414c6d81f76312d9cb3c9f813",
+      "source_cards": 1
+    },
+    {
+      "path": "depth-limits/tandridge/index.html",
+      "before_sha256": "dd66f0cacb7ec23d2afa7972f95f9fc0fb15f795e0725ecb98073c7a42f5286e",
+      "after_sha256": "cc1354b7ba9c5d5bc4e4b28efc4975caf269061689933ea7ca2ef5b47f9dd8d0",
+      "source_cards": 1
+    },
+    {
+      "path": "distance-from-boundary/tandridge/index.html",
+      "before_sha256": "defec752e1eed7920680970117e3a4ba0602459c6a80e44596b80fcb6f645dac",
+      "after_sha256": "29a29923678d959264b40f95dda7ced4f33cc8b9a98308e18a2c6e0fa6a96af9",
+      "source_cards": 1
+    },
+    {
+      "path": "dormer-extensions/surrey/tandridge/index.html",
+      "before_sha256": "dcde387d40091d3c858efb1484d6b2da2a146015fbae1c2b9f9f8f23064bca45",
+      "after_sha256": "7ae681f50c13e551d5f063da4c95eb231ea6f7d0e4adc837dcfbc68cf90e6892",
+      "source_cards": 1
+    },
+    {
+      "path": "driveways/surrey/tandridge/boundary-rules/index.html",
+      "before_sha256": "b60554a8b0d463614c44987965f159c4a5d2d384cc0606e18bcad19ddeeb7141",
+      "after_sha256": "a0dbbcb6456e4cc19c1217574089986264689622461214c8d25430d236d5ad77",
+      "source_cards": 1
+    },
+    {
+      "path": "driveways/surrey/tandridge/conservation-areas/index.html",
+      "before_sha256": "d64db432399cfb579360fef998c656c81c7ab96f07d85698d39b0f4d4e6581fb",
+      "after_sha256": "0b368de978f4c4ca54d3a36f2dfd1385baa30a3e55af134f3b40f7d88148f77d",
+      "source_cards": 1
+    },
+    {
+      "path": "driveways/surrey/tandridge/index.html",
+      "before_sha256": "1651d46f421e66527de7548d1bfa8b7edd443c6553974c416e75989eab9638a6",
+      "after_sha256": "7ac0b7525fee79ef22bbbf51950294c41c5cbaa37c4ad6abf0c3b3afdfc11f75",
+      "source_cards": 1
+    },
+    {
+      "path": "driveways/surrey/tandridge/permitted-development/index.html",
+      "before_sha256": "e8b8aa72ab4c1035c9b5b2b7c2606cc46c31f8a5ee342dbbe8ce67523984189e",
+      "after_sha256": "d067ab17b00c6a3eeb795f25d228994169efd98d587fcf2acd972418da1e5ac5",
+      "source_cards": 1
+    },
+    {
+      "path": "driveways/surrey/tandridge/planning-permission/index.html",
+      "before_sha256": "2a7c12595a228ea95de1685b10e039254a301d8212becad9e13fa54bf7883a02",
+      "after_sha256": "c9225c3b04bdc940a1eb60cf24897757c1704bc987c74e2a0ab697dd43b9af1f",
+      "source_cards": 1
+    },
+    {
+      "path": "dropped-kerbs/surrey/tandridge/boundary-rules/index.html",
+      "before_sha256": "1fa7b5450fc65ddb8518b5d36ba6a252474dcdca9ea594266ddf30f9a6bfd3a9",
+      "after_sha256": "4404c6f90bec0a1ff6cc1eceb125cc3ad0126a871181af68c46d8fa51a83e5cc",
+      "source_cards": 1
+    },
+    {
+      "path": "dropped-kerbs/surrey/tandridge/conservation-areas/index.html",
+      "before_sha256": "44d5630e36ac280ec9f11ac17af6696aefeb5d61202a49b85ad3b47dac5b8a65",
+      "after_sha256": "081184164c7e7137c0df5a34662f0d65f01898b5540b0d7add424d1ec3e137f0",
+      "source_cards": 1
+    },
+    {
+      "path": "dropped-kerbs/surrey/tandridge/index.html",
+      "before_sha256": "957adfb58b01bbbc62d95724c87d3343f274d2d59057daa42846963bd26f3aa0",
+      "after_sha256": "f598dad0201fa5e0632728dfcb00254cb3adabf5096440706710a2079a2f11bb",
+      "source_cards": 1
+    },
+    {
+      "path": "dropped-kerbs/surrey/tandridge/listed-buildings/index.html",
+      "before_sha256": "13f6991d1fc20a95f41054331c62d784c9f91507a59ec46e0d63113e020acb1a",
+      "after_sha256": "03f09403bc74ee49ca733e476645f1fb3c562896e90633f11ceb3cfaf1498c40",
+      "source_cards": 1
+    },
+    {
+      "path": "dropped-kerbs/surrey/tandridge/permitted-development/index.html",
+      "before_sha256": "a49afc403456e943d393b3b10911674afc3ecb7f9d8c40414a2246bd65323624",
+      "after_sha256": "05bf901d114bb08901627add592d2a96ba89d89f93cae4786291d39e80c8bc47",
+      "source_cards": 1
+    },
+    {
+      "path": "dropped-kerbs/surrey/tandridge/planning-permission/index.html",
+      "before_sha256": "b8c63795b251098432b6657fe0bbed8100df8a577838cae3642f38e9310e644b",
+      "after_sha256": "a951ba91c338b265f5b7b548d86b5e2e75c1cde0459b661daa2893ba9bfd4ddc",
+      "source_cards": 1
+    },
+    {
+      "path": "england/councils/tandridge/index.html",
+      "before_sha256": "c5fee08254e7e99d3a420b4dbf5855f9521fb7ead791d28b7700c3f9da472f1f",
+      "after_sha256": "fdc099df9e25bd505cfac91f522379331393b01e2ad39e3e2eab001cdb204a1f",
+      "source_cards": 1
+    },
+    {
+      "path": "fences-and-walls/surrey/tandridge/article-4/index.html",
+      "before_sha256": "c867beabc737e163bc01746ceaefaf3b3cf9abfff4170c98f9a8d78637aead96",
+      "after_sha256": "60908cb80507c5c8ff1d3c9b02ccc2756d8a79eb93512a59e41b6d5cceab5b5f",
+      "source_cards": 1
+    },
+    {
+      "path": "fences-and-walls/surrey/tandridge/boundary-rules/index.html",
+      "before_sha256": "8b4167610d38f6410ad02a62b0583d495974069baf3a8f572fa6a7fdd0d1c444",
+      "after_sha256": "0788425cac638c99e995bd73283ac067f61c2fad4019b2e1af0eb59e60d042dd",
+      "source_cards": 1
+    },
+    {
+      "path": "fences-and-walls/surrey/tandridge/height-limits/index.html",
+      "before_sha256": "fe1da151326d5e9cae569b71c82e2e159d79a1a9b8b39709578354eccf898335",
+      "after_sha256": "c907f7067cd7da492ec90fc5bfb2b4a4c02b856be9b7b86a4a04b95ca82aff1e",
+      "source_cards": 1
+    },
+    {
+      "path": "fences-and-walls/surrey/tandridge/index.html",
+      "before_sha256": "f90d501003dbf7b8c519a45f75ee07c10d68e7a5ee66050f0f30bf2e6eb0b5b8",
+      "after_sha256": "f1bc107e3e1ec4f1eee49b4b810a2fddeac93bdc99d9efd2cea3527136ab39bf",
+      "source_cards": 1
+    },
+    {
+      "path": "fences-and-walls/surrey/tandridge/maximum-height/index.html",
+      "before_sha256": "e19dfb27d4eb402c4aeb5ce9ae876be4ad6f22cf2fdede2985a33fba4161d25e",
+      "after_sha256": "d028a5b3953cbbf15cc71801ca08d9f21dedadd49c899767f938a90153b0e6ae",
+      "source_cards": 1
+    },
+    {
+      "path": "fences-and-walls/surrey/tandridge/planning-permission/index.html",
+      "before_sha256": "b281a36677c7f9fcbe2d03c91fee2501564a67de8f7bda4e197ab52d0aff8848",
+      "after_sha256": "bb92017e9917fe189503a7b73668eed1323d144e650b01688f09ae748c4c4f3e",
+      "source_cards": 1
+    },
+    {
+      "path": "garage-conversions/surrey/tandridge/conservation-areas/index.html",
+      "before_sha256": "4750f9092222ffff44bd5fe147e22544c8bc83c8a9d173ed0a4dbaac634feb0e",
+      "after_sha256": "1e808190c9866fa478efe8c3df8ecafe392c9f27874de2747b3d7155e9f2665f",
+      "source_cards": 1
+    },
+    {
+      "path": "garage-conversions/surrey/tandridge/index.html",
+      "before_sha256": "268359e92aab578014a982b16059fbc950c3f22a431160b428d610566ce39cd1",
+      "after_sha256": "44601298b9f5f3bf94ed08bf315fb506d9c23a546d36a64dc1f492c05c277f90",
+      "source_cards": 1
+    },
+    {
+      "path": "garage-conversions/surrey/tandridge/permitted-development/index.html",
+      "before_sha256": "d1b5caf3ef6603a5f69638f03c868ca2efd372c62910063b59f4efe48bbe0004",
+      "after_sha256": "5616bf4205b089edc20b3979eaedafc724e935e87c42edf8f1ef1b4ba7abb760",
+      "source_cards": 1
+    },
+    {
+      "path": "garage-conversions/surrey/tandridge/planning-permission/index.html",
+      "before_sha256": "e99bee8cd1617b8d36a7876b7a84f91c1c76678be57235df1571363bee9943e8",
+      "after_sha256": "e8e55696b93d38b5f126bd4976dceea3f59826181290377497c81f7aaa52c595",
+      "source_cards": 1
+    },
+    {
+      "path": "garage-conversions/surrey/tandridge/roof-alterations/index.html",
+      "before_sha256": "81ed36a56ed2c9f49ccdf3da395a81b5581e02d7588da27046b87304c0df1396",
+      "after_sha256": "a14ad083b266b9f9020a7a477fc6c43081f34ca5e2c2001ea2fef18743359712",
+      "source_cards": 1
+    },
+    {
+      "path": "garages/surrey/tandridge/index.html",
+      "before_sha256": "5344e762a34ae3a01b98eeb4b09bcc03863bce1ed881bf1a90b88969dc6ce2e1",
+      "after_sha256": "b403015282fb2600f4801ee4ae0ab15261eb9298e2b94a9763c5fa8d94d84c4a",
+      "source_cards": 1
+    },
+    {
+      "path": "garden-rooms/surrey/tandridge/boundary-rules/index.html",
+      "before_sha256": "38eef905e6609323bbcb7a07b185fb326bf7a93ef932be3c61c601351cb3f4a7",
+      "after_sha256": "356095f24743f9a5ac276680107bbe135385120a975c86dccc9a1cebb0a34a45",
+      "source_cards": 1
+    },
+    {
+      "path": "garden-rooms/surrey/tandridge/conservation-areas/index.html",
+      "before_sha256": "946adf7ef0a868bee1f34c92a2cf146637c858d333a7f86a0ab457ecf2966ba3",
+      "after_sha256": "082bcb90ad777fe5cc77e9102f666e58d27424361cf6a264f1e315ab12f64bf2",
+      "source_cards": 1
+    },
+    {
+      "path": "garden-rooms/surrey/tandridge/height-limits/index.html",
+      "before_sha256": "4d365c1b3eebcfa7a7da2bf97366be0b92922d252320ab00735b6321f9e725af",
+      "after_sha256": "e8f103954069a4a56d0a3bae44def9b7a481dadb68512ce26f25241ab1787fd7",
+      "source_cards": 1
+    },
+    {
+      "path": "garden-rooms/surrey/tandridge/index.html",
+      "before_sha256": "2d4c93c729bb4ed1e5d6c436afd14e2e4779677c1dc712d38297913e338ceb37",
+      "after_sha256": "7d0ded2fd19550cc0f780c003898af0612cfb10139c63b01e2e68277643224cc",
+      "source_cards": 1
+    },
+    {
+      "path": "garden-rooms/surrey/tandridge/permitted-development/index.html",
+      "before_sha256": "370ac0767366e444af935311625de19aa8d812ed273544e26a692eb1f5805fbd",
+      "after_sha256": "90677504d61a770547d6f7a7aa7e960a4803598b52007fa65fb93a61034aae4a",
+      "source_cards": 1
+    },
+    {
+      "path": "garden-rooms/surrey/tandridge/planning-permission/index.html",
+      "before_sha256": "ae84196652050ea20c60b65e4e6266fe111658ad102fc1eac1eb0ac1ac321c3b",
+      "after_sha256": "c04f834a81ae5a2993bf168fc6f57ab08a757464a41fe6fabaaf288a376235e5",
+      "source_cards": 1
+    },
+    {
+      "path": "hard-surfaces/surrey/tandridge/index.html",
+      "before_sha256": "099d39e4dd78fb55e6f37641aec29424acdb10be67e6e1ad8114eb6a309d4c47",
+      "after_sha256": "32df95832cd80064bb3930a6a142167ccc6131668876bda3cb14a54f029ff693",
+      "source_cards": 1
+    },
+    {
+      "path": "heat-pumps/surrey/tandridge/boundary-rules/index.html",
+      "before_sha256": "759466e5be169d99c6be69e5dec6199beff83d4408bdcd554c5c6bcc8d090b2e",
+      "after_sha256": "8b9324915c4e2258ada893213e406e5c7b015ce98a21f4a2db7b72bc9fa4cdd7",
+      "source_cards": 1
+    },
+    {
+      "path": "heat-pumps/surrey/tandridge/conservation-areas/index.html",
+      "before_sha256": "de567957f46f36ee892ec2ef8c25a968fa822915f6cb0ecece585b12d14f1c64",
+      "after_sha256": "7e493a18bc36aef8370530db87c59593b21ab20b6875c8d8417bb6d3c8815c2d",
+      "source_cards": 1
+    },
+    {
+      "path": "heat-pumps/surrey/tandridge/index.html",
+      "before_sha256": "4f4893c7aeefda3cf93437dc7d08ccffd420111699d27d1ded6d9957ea31a511",
+      "after_sha256": "eb396bac824adecba6907c7457eb6eaf40fff46c19e0c436bc44e3613f0d690d",
+      "source_cards": 1
+    },
+    {
+      "path": "heat-pumps/surrey/tandridge/permitted-development/index.html",
+      "before_sha256": "b031403bd0c3799f5379ddbcaf0dd8002a41dcd27541303aa3125c6830ff6bc3",
+      "after_sha256": "ade8799b12be17791be0ec9090788a910ace8c89ab020b0ef5893597d3cb2f32",
+      "source_cards": 1
+    },
+    {
+      "path": "height-limits/tandridge/index.html",
+      "before_sha256": "3f48570490fcda5729a39353c504e88ebadef6bb12d723f01ac8b055410e3c7e",
+      "after_sha256": "ddd8a43684a738877b08f1951bb0c3ffc7a11e8a47db665c6ed3c75780f2b9e7",
+      "source_cards": 1
+    },
+    {
+      "path": "hmos/surrey/tandridge/article-4/index.html",
+      "before_sha256": "6b4a30572901c5003e3c1061690bc7fbacdb71453fe5a4c58bc7a2b34f88e6a9",
+      "after_sha256": "e5abee34e820b65f416f60358c6e8e0a9ad47beb6064fc0a92d9ba38e7567508",
+      "source_cards": 1
+    },
+    {
+      "path": "hmos/surrey/tandridge/conservation-areas/index.html",
+      "before_sha256": "aa25c18aeff0af080d498493aad1b5ec81c5f9ecb87695fa6f980f8c4dfba7b3",
+      "after_sha256": "dc060e65db4e759364d8f144b497f5f787f3233c02742c1399c2b16826fcaf59",
+      "source_cards": 1
+    },
+    {
+      "path": "hmos/surrey/tandridge/index.html",
+      "before_sha256": "45167c3c2774acc5a3945c1f1446ebfb78a7eaf2af583d46827212de0016c94d",
+      "after_sha256": "c80eac1d4027bd9835a320ed99c3908efebf657e5805bc339753d85b7a0f7010",
+      "source_cards": 1
+    },
+    {
+      "path": "hmos/surrey/tandridge/planning-permission/index.html",
+      "before_sha256": "ae243749d54230262775f3163a18e46afdd86c8a6db2d53f1482bb0d4a859b64",
+      "after_sha256": "9852f9964f629dd6efc2b3f71178352eeaca8351e06bb54ad9ff1548769f1a99",
+      "source_cards": 1
+    },
+    {
+      "path": "house-extensions/surrey/tandridge/boundary-rules/index.html",
+      "before_sha256": "91022de0e298392b9a6045470686eeb6d3cdb6287d83bf3a0b87278de7bdc485",
+      "after_sha256": "fc38f981bb30f63cb614bbb94e94f3876f5fd7ac2c06c71b428e7dbf570067c8",
+      "source_cards": 1
+    },
+    {
+      "path": "house-extensions/surrey/tandridge/conservation-areas/index.html",
+      "before_sha256": "c164a23861efa8b623944f4aebc676b1d475e10cc6702207105d18309ee68083",
+      "after_sha256": "390e3b3d06e2fe03c9c9a352462a69988b072088844e32009ec0f2d9391f91f1",
+      "source_cards": 1
+    },
+    {
+      "path": "house-extensions/surrey/tandridge/index.html",
+      "before_sha256": "ab9c25c771fd3d2d25a31399c3a13d9a337947ed60ae85749259b14432f160dc",
+      "after_sha256": "ff03186513d541cd029b73baecf809b28ec413d1d133a8807429e588d5b423ab",
+      "source_cards": 1
+    },
+    {
+      "path": "house-extensions/surrey/tandridge/permitted-development/index.html",
+      "before_sha256": "cef17ba723b6a6ee384fd017158d798b8902837dc9bdca6940bf668b74846c64",
+      "after_sha256": "692fcc87dd4290284231348832d5a78fef67dd2639f4eb6cb516714e2d57614d",
+      "source_cards": 1
+    },
+    {
+      "path": "house-extensions/surrey/tandridge/planning-permission/index.html",
+      "before_sha256": "2911800fdbf8ede30df301723a6dff41dcb7d5d9e361920d7c2112a81fb4bdf8",
+      "after_sha256": "083c537b07e1d4afb0359281ec992349f014d7a523125507f24722cdbea33099",
+      "source_cards": 1
+    },
+    {
+      "path": "listed-buildings/tandridge/index.html",
+      "before_sha256": "b2f1a85861b146a7ed442cddfbc076a23f989d1560539bd90a856eeb54dbd990",
+      "after_sha256": "1e8a6156fed3b6a9a0bdedbe16e6d722eaee0310f363ddb1e8381a1d81812e63",
+      "source_cards": 1
+    },
+    {
+      "path": "loft-conversions/surrey/tandridge/conservation-areas/index.html",
+      "before_sha256": "1f33184332cb6a8f4a81ec90876c779d7c1338254b4a3438eab00b181bdb9b81",
+      "after_sha256": "61a0b3e5542420c22920153f5e44b6feef10740fbb99f6350b3521c95f3bc37c",
+      "source_cards": 1
+    },
+    {
+      "path": "loft-conversions/surrey/tandridge/index.html",
+      "before_sha256": "4023f7f730b39e0f6a556d66de1ba0cf19fe3194adba59eafd19687befcc0854",
+      "after_sha256": "85dd33c67ef34683af4c64d6f5c5f11a89c1b320d180766c7e9657fce70775e9",
+      "source_cards": 1
+    },
+    {
+      "path": "loft-conversions/surrey/tandridge/permitted-development/index.html",
+      "before_sha256": "748e0be4f1e04377df781a9c15d5487279e610f36e64bfd91c9bf1887bba35d4",
+      "after_sha256": "12ac24a15a91f3056594f56aeccc0e898c63679720d0a3b9b48947b77e921b36",
+      "source_cards": 1
+    },
+    {
+      "path": "loft-conversions/surrey/tandridge/roof-alterations/index.html",
+      "before_sha256": "b49b0bbb47883d5c0c943d137af4fa147d86419c7900e59d3b901a6545c0f988",
+      "after_sha256": "026da722af46bca50567c3517b206995ff15df09a74e51db62732175caa9b8b4",
+      "source_cards": 1
+    },
+    {
+      "path": "maximum-height/tandridge/index.html",
+      "before_sha256": "d74c0bfcf9d97b82346cad0ce985d0135a7a24faf6d3aad6a595f7fc1b1dae46",
+      "after_sha256": "e5c09d8ecfff81f70d4beb796bff8b11f850ef90c5c5c9d1a23116201ca79c20",
+      "source_cards": 1
+    },
+    {
+      "path": "outbuildings/surrey/tandridge/boundary-rules/index.html",
+      "before_sha256": "d860b2ce4a1dfeb5ed544797fd573d36c07153d226032e38e561b5789158ea27",
+      "after_sha256": "400be06c9647c864dd368ae2686c65f377f82f53256e5dae7d87e8e3c7ec9e98",
+      "source_cards": 1
+    },
+    {
+      "path": "outbuildings/surrey/tandridge/conservation-areas/index.html",
+      "before_sha256": "b5d3acae8d39c6ceaf284dc8562aa367e2a9302795ec757f7aa6cb2ae61228c7",
+      "after_sha256": "c722c5ccd1d72524ed2b464af4127fe99d832a200054caee1b2c05629b7fe897",
+      "source_cards": 1
+    },
+    {
+      "path": "outbuildings/surrey/tandridge/height-limits/index.html",
+      "before_sha256": "885baf8bb555a0e601cdc1495cbd34f44d366586224cfc9b81dc3877dcc40d50",
+      "after_sha256": "c245d732d8135ed754df57fcbad67dc22e6b1f2c56136bf073384c6f976b9b97",
+      "source_cards": 1
+    },
+    {
+      "path": "outbuildings/surrey/tandridge/index.html",
+      "before_sha256": "90f6f070738a022a6423e4cb9bf408788d73796114b75f8ca5e942d001a6a19d",
+      "after_sha256": "1a89207d59c1ba90523ec38f695efdce2bbe78e2a16b2c4614b019bce266dd02",
+      "source_cards": 1
+    },
+    {
+      "path": "outbuildings/surrey/tandridge/permitted-development/index.html",
+      "before_sha256": "c2b8ee6166553d9cab46fecce7ba168b77c493bc9b005a817d17c09a7aa1ebb0",
+      "after_sha256": "888e351df21d5351b42a3d5111057f9473194aeed300545d8762ce124417b675",
+      "source_cards": 1
+    },
+    {
+      "path": "outbuildings/surrey/tandridge/planning-permission/index.html",
+      "before_sha256": "2c9d7b899f80359ea92db845ae5072fcff5398fc131aaa4e908824a88f33dd1b",
+      "after_sha256": "ed4f855133429b97c049da118d54c14be40f74cb9dd4084120a98c5efd44f84b",
+      "source_cards": 1
+    },
+    {
+      "path": "permitted-development/tandridge/index.html",
+      "before_sha256": "44ef86020d4e148bb8961f31be12f684cfdc0b5750bc1906fa647382a86cb232",
+      "after_sha256": "87343fbd55f500a708e4e5a382365ef6f83e94be9a49983fccfb862e4a7aed1e",
+      "source_cards": 1
+    },
+    {
+      "path": "planning-permission/tandridge/index.html",
+      "before_sha256": "58f8d2fc18ebcab864215ec0395fbe507e612404a0108bb88e2f301a7ba9cb0e",
+      "after_sha256": "898d2a56707c13cb875a6c7a48f9bb05162aef516d12ea1465a669deb717fcd0",
+      "source_cards": 1
+    },
+    {
+      "path": "porches/surrey/tandridge/conservation-areas/index.html",
+      "before_sha256": "e180ef29407694ba4508707a9952f76f202928fa1b33d1305ace11888a62e30d",
+      "after_sha256": "b395f44e62f98ae1401978fce2e2dc894f2176364aefff5cb2e61257ae6b4e68",
+      "source_cards": 1
+    },
+    {
+      "path": "porches/surrey/tandridge/height-limits/index.html",
+      "before_sha256": "ecd05264ac811161d16b0e69a9e45ba6b772d9c172b0b87f2ed896abbd913148",
+      "after_sha256": "a066dbd367b0bbe972706a8f225b4bf24c7034a4771f0b97bab6ec02e152d82a",
+      "source_cards": 1
+    },
+    {
+      "path": "porches/surrey/tandridge/index.html",
+      "before_sha256": "570821aead0a14b244936b9539d570a9c62908e185a1eb619d53eaeeb214887e",
+      "after_sha256": "04422816310058f558eb710a54fbc6ae9af3b025f56468f49f5b54a87257dd70",
+      "source_cards": 1
+    },
+    {
+      "path": "porches/surrey/tandridge/maximum-height/index.html",
+      "before_sha256": "a59c9f2f7ea0b4efd1ff76682420c10261b141b744406f992632eb884328b2b9",
+      "after_sha256": "958c79a30e0c40ebd164ccc6c6df5b70e3af7a45db0333d65848d87fdd94af03",
+      "source_cards": 1
+    },
+    {
+      "path": "porches/surrey/tandridge/permitted-development/index.html",
+      "before_sha256": "66cfaf3e7528c34c13e4dbc5fe4b95822945c3ed15119eaa3aae42f3991952f2",
+      "after_sha256": "732b1d883386f2f09fd4e8776367c3f3f2638a02aae8fa29142f3959d62ed91d",
+      "source_cards": 1
+    },
+    {
+      "path": "porches/surrey/tandridge/planning-permission/index.html",
+      "before_sha256": "73a323542d800c4fe561b2b66767ce3e72757af012522e7cdb47fb947acba4a1",
+      "after_sha256": "069e3c7db399e3f5be2546e63ec0041e8145fbf534aa814f76532f1772a18335",
+      "source_cards": 1
+    },
+    {
+      "path": "rear-extensions/surrey/tandridge/boundary-rules/index.html",
+      "before_sha256": "234dca36e507aefc792cbb28f902341de3c86ba54a15ff289383ada6c8cfbeb3",
+      "after_sha256": "555c0d5b295b818754f284709e3303e9b88b1caf866a699fa7b215d1a1aafb22",
+      "source_cards": 1
+    },
+    {
+      "path": "rear-extensions/surrey/tandridge/conservation-areas/index.html",
+      "before_sha256": "02d9921bfd50290ad1b922ccde40a8940bcfab9e45459841f616e4f574320b48",
+      "after_sha256": "2c6708469a8d0d9e3327b49a12d86cbdfe78769928b41755776117c1f64bac03",
+      "source_cards": 1
+    },
+    {
+      "path": "rear-extensions/surrey/tandridge/index.html",
+      "before_sha256": "808f5bbedf22ca5d659f587db0e051ef11fdc44c586137595ee31d28ae170d4f",
+      "after_sha256": "5e93ee46044fb805b339e00052b71b9056077c83bc42a9398365b7edc61a0a5a",
+      "source_cards": 1
+    },
+    {
+      "path": "rear-extensions/surrey/tandridge/permitted-development/index.html",
+      "before_sha256": "66a7ca8fec01ea3d98e279092503db1c82910404619d1d9218d2d63f22562d13",
+      "after_sha256": "a226c31a931c18206c6091b754d0804fb716db267236782b1e65acd699037ecd",
+      "source_cards": 1
+    },
+    {
+      "path": "roof-alterations/tandridge/index.html",
+      "before_sha256": "7fd4699ae6f0ffc0bb0b49990e0b0173612c8f3d3de35a86811072b6ec8127f4",
+      "after_sha256": "88b2a09fe4408cf82d3ceed166d4b1fa9c0c2bf81c4d0d71b783d55c625708b5",
+      "source_cards": 1
+    },
+    {
+      "path": "roof-lights/surrey/tandridge/index.html",
+      "before_sha256": "95c5aff9a4f977753d8ffdd9ed5041ecf821786a211de377c33b6a8092d09498",
+      "after_sha256": "19a0009b7daaafe174d7c84e7d61e42d9311864efe3169b61a7fd04b070a590e",
+      "source_cards": 1
+    },
+    {
+      "path": "side-extensions/surrey/tandridge/boundary-rules/index.html",
+      "before_sha256": "8dca02e0ffab26bc445d7446704e46bfe1595b751b6456858b59ae7b02baa0a5",
+      "after_sha256": "0f5ce4dadba37545ae1bf2730ea117d88e7ec54458732510f3c01d536aac789c",
+      "source_cards": 1
+    },
+    {
+      "path": "side-extensions/surrey/tandridge/conservation-areas/index.html",
+      "before_sha256": "a9a8285f3c2f82b63f1b43da3f1c12f4709e25795837610b4f2ee3d001d2b9d5",
+      "after_sha256": "582a4bdb04731681435febbc53ea77286a0eeef0354a865ec7106f951380f651",
+      "source_cards": 1
+    },
+    {
+      "path": "side-extensions/surrey/tandridge/distance-from-boundary/index.html",
+      "before_sha256": "1fd6d27a9452f760d8c39c9982ded967d622ce885f2ed4da63f37a05e2ad4e41",
+      "after_sha256": "aac3da1d5f2f7e8b89251f435cb91a844c5dd471e526dce9bf77b3b50f62813d",
+      "source_cards": 1
+    },
+    {
+      "path": "side-extensions/surrey/tandridge/height-limits/index.html",
+      "before_sha256": "81dc426459b9ccff2db9761071972b6a87062ccfdda019e5ab1f48f9158777bf",
+      "after_sha256": "dd51def2b1b6005e14d7e368e39bb85670c419a032f49d42dacaf95491310fa6",
+      "source_cards": 1
+    },
+    {
+      "path": "side-extensions/surrey/tandridge/index.html",
+      "before_sha256": "de36a0c0fd707ea641bcd38543ff411f4395eb4e5035a48ee2ca6446beab6ab4",
+      "after_sha256": "a8c44d585fe18d73eb1fee1d6e7ce595d2eb249dbbc2365be848e28d23222b47",
+      "source_cards": 1
+    },
+    {
+      "path": "side-extensions/surrey/tandridge/permitted-development/index.html",
+      "before_sha256": "50a241bf1cd1183538507513268b9ed1e6d530c5eb194443c94b96f5727633d3",
+      "after_sha256": "3661c331bed26e3898647c191644e24466d1f32673a2e74626f47d61c50f2d2e",
+      "source_cards": 1
+    },
+    {
+      "path": "side-extensions/surrey/tandridge/planning-permission/index.html",
+      "before_sha256": "1b85d1b00bd7922c1894bdd9d1406e52a35997d3806555f9921567e220257686",
+      "after_sha256": "7079ff511df3ccf0b4964d3728c1a8f9b2d37d7117d258e12f7f2e9f38fc08af",
+      "source_cards": 1
+    },
+    {
+      "path": "single-storey-extensions/surrey/tandridge/boundary-rules/index.html",
+      "before_sha256": "0e0c6910c899ad956efa7107155b311aba429b222fcfd2e7108a10528f482838",
+      "after_sha256": "66100319aecc3bbde55bee82c16ef1a711911e84787fec36e25ea303e5c77244",
+      "source_cards": 1
+    },
+    {
+      "path": "single-storey-extensions/surrey/tandridge/depth-limits/index.html",
+      "before_sha256": "6bb5510316dbb5afa86f9d4f8051ff9d1f31bd334bf2dcdbc7f0e4aed1f69ef6",
+      "after_sha256": "23da136321226fcfd92a3537723d6014524914d44b91f35b8f90fce0feb43bac",
+      "source_cards": 1
+    },
+    {
+      "path": "single-storey-extensions/surrey/tandridge/height-limits/index.html",
+      "before_sha256": "a9f6276c7247277356e8807c27491014ac4e1a6d0736e6363925f79bdc262456",
+      "after_sha256": "13e61895b9866467b870a15408f7bf27c4f30edb977591f54fd9bc23cbf862b4",
+      "source_cards": 1
+    },
+    {
+      "path": "single-storey-extensions/surrey/tandridge/index.html",
+      "before_sha256": "bc2e2cafdd978fd6831b44e261b4333d4f5859f12451835bdefde842a1705957",
+      "after_sha256": "9423d22cb4b0ed170bb760cbba5b0a1729336d2a262bb674a1a4416ee01f303f",
+      "source_cards": 1
+    },
+    {
+      "path": "single-storey-extensions/surrey/tandridge/permitted-development/index.html",
+      "before_sha256": "39bfab367236e0df1a68a11e8b0b8a14f17c1b7608db2edec71d73a0f44b3d1c",
+      "after_sha256": "08a25df19ceb9aca99ccee3ce010d9f064f4a2fb703d9f797a425c10607bf5fe",
+      "source_cards": 1
+    },
+    {
+      "path": "single-storey-extensions/surrey/tandridge/planning-permission/index.html",
+      "before_sha256": "6f8ba092384c72d7b0e64a581f0dbd2cb9c64e1f944f41536bd7b33a6bb61a8e",
+      "after_sha256": "76f80547f88efdd7f01ef5a89dddee3c97f9784c0dc18618fd7f2ff5cf43c982",
+      "source_cards": 1
+    },
+    {
+      "path": "solar-panels/surrey/tandridge/boundary-rules/index.html",
+      "before_sha256": "6565bc35f2ac5138e485f7e861ee0e38a3fcad1a5f5ac1f6c52b90ae7e0e1191",
+      "after_sha256": "8cf85f7f4c69298672afa43a009e97fe9bef26634f1dfafb9af5693d4da02f51",
+      "source_cards": 1
+    },
+    {
+      "path": "solar-panels/surrey/tandridge/conservation-areas/index.html",
+      "before_sha256": "f5f24188cd926697971648483ff461e17e33264b005651d7964b6d172c659d9e",
+      "after_sha256": "211ed1b9345050350db81650cc6c2a70fdbfdf40de3a31604f53f2eabf029d5a",
+      "source_cards": 1
+    },
+    {
+      "path": "solar-panels/surrey/tandridge/index.html",
+      "before_sha256": "e738f6eb061263fd57ab3f5765670cd2ad02aceec4166e442ad2cdcb7c435907",
+      "after_sha256": "1e8faa54ff42114a2b301d1857d8aa045491e9ce895f55f2409bb6452eff72c3",
+      "source_cards": 1
+    },
+    {
+      "path": "solar-panels/surrey/tandridge/permitted-development/index.html",
+      "before_sha256": "d6f1b903ee013bca998188497fb0bf7e660a751a64d6835a7a86a2e38ccc9e64",
+      "after_sha256": "69b74f011ca6e4d70698c538a4b2d2f8faf36ba489f6c2dfdc50c57f145cb955",
+      "source_cards": 1
+    },
+    {
+      "path": "temporary-buildings/surrey/tandridge/index.html",
+      "before_sha256": "d47ff94790ed4d6b4ad1f3bdf808841f2650c1f2a166156fd0dbad38fe3f5fa3",
+      "after_sha256": "c7acd9f9986c1547e1b35ae8610917598d72ab5d07a5e1a8b977f88203ffbefe",
+      "source_cards": 1
+    },
+    {
+      "path": "two-storey-extensions/surrey/tandridge/index.html",
+      "before_sha256": "2618c51dffd6a10465ae98c9369dfd3a7cbf144fb480eff394a5c19ffa430cc1",
+      "after_sha256": "34e6417adfda5f7137f3d2cbe3d9002835a279f1898df7973d6eaf1b3b51790c",
+      "source_cards": 1
+    },
+    {
+      "path": "windows-and-doors/surrey/tandridge/index.html",
+      "before_sha256": "7c5db415793570631312af4590328e5ed79433a044287f0dd48a4ea1051a9db1",
+      "after_sha256": "9f9b80ffc3169228606e3c726d3d09b5d9ca97584de4f8835956f7352f32cedd",
+      "source_cards": 1
+    },
+    {
+      "path": "wraparound-extensions/surrey/tandridge/index.html",
+      "before_sha256": "97bfe63fbff0d4d805c8ebf81ba37fbb67a252116b6d758f584aa18cacf11016",
+      "after_sha256": "afdbb50f4d4051961209d47f93bb36c4fc72c2f90931ab1d23014e16d4c93389",
+      "source_cards": 1
+    }
+  ]
+}
