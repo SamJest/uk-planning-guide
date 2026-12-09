@@ -22,6 +22,7 @@ DOWNLOADS_MANIFEST=ROOT/'.github/releases/2026-12-03-downloads.json'
 EDITORIAL_MANIFEST=ROOT/'.github/releases/2026-12-03-editorial.json'
 FEES_MANIFEST=ROOT/'.github/releases/2026-12-07-england-fees.json'
 COUNCIL_MANIFEST=ROOT/'.github/releases/2026-12-08-council-sources.json'
+COUNCIL_NEXT_MANIFEST=ROOT/'.github/releases/2026-12-09-council-sources.json'
 ENQUIRY_ASSET='assets/js/planning-route-check.js'
 QUERIES=['//script[@src]/@src','//form/@action','//link[@rel="canonical"]/@href','//meta[@name="robots" or @name="googlebot"]/@content']
 
@@ -89,6 +90,43 @@ def council_source_refresh(path, original):
             edits.append(old)
     return revised.encode(), edits
 
+
+COUNCIL_NEXT_RULES={
+    'https://www.tandridge.gov.uk/apply': (
+        'tandridge','https://www.tandridge.gov.uk/Planning-and-building/Planning-applications-and-enforcement/Need-information-before-you-make-an-application',
+        'Tandridge pre-application advice and fees'),
+    'https://www.cardiff.gov.uk/ENG/resident/Planning/Local-Development-Plan/Pages/default.aspx': (
+        'cardiff','https://www.cardiff.gov.uk/article/3459/Local-Development-Plan',None),
+}
+
+def council_next_refresh(path, original):
+    scope=Path(path).parts
+    assert bool(set(scope)&{'tandridge','cardiff'})
+    edits=[]
+    pattern=r'<a class="official-source-link" href="([^"]+)" data-source-link="true">\s*<strong>([^<]+)</strong>\s*<span>([^<]+)</span>\s*<span>([^<]+)</span>\s*</a>'
+    def replace(m):
+        url,title,label,_=m.groups()
+        if url not in COUNCIL_NEXT_RULES or COUNCIL_NEXT_RULES[url][0] not in scope:
+            return m[0]
+        tag=' | Last reviewed ' if ' | Last reviewed ' in label else ' | Source check date not evidenced in this checkout'
+        assert tag in label, (path, label)
+        _,dest,name=COUNCIL_NEXT_RULES[url]
+        new=m[0].replace('href="'+url+'"','href="'+dest+'"',1)
+        if name: new=new.replace('<strong>'+title+'</strong>','<strong>'+name+'</strong>',1)
+        new=new.replace('<span>'+label+'</span>','<span>'+label.split(tag,1)[0]+' | Source checked 8 December 2026</span>',1)
+        edits.append((url,m[0],new))
+        return new
+    result=re.sub(pattern,replace,original.decode())
+    if scope[0]=='hmos' and 'cardiff' in scope:
+        url=list(COUNCIL_NEXT_RULES)[1]
+        anchor=f'<a class="editorial-source-link" href="{url}">Adopted Local Development Plan (LDP)</a>'
+        if anchor in result:
+            assert result.count(anchor)==1
+            new=anchor.replace(url,COUNCIL_NEXT_RULES[url][1])
+            result=result.replace(anchor,new,1)
+            edits.append((url,anchor,new))
+    return result.encode(), edits
+
 def main(source,index=False):
     self_test()
     pilot_release=PILOT_MANIFEST.is_file()
@@ -97,7 +135,8 @@ def main(source,index=False):
     editorial_release=EDITORIAL_MANIFEST.is_file()
     fees_release=FEES_MANIFEST.is_file()
     council_release=COUNCIL_MANIFEST.is_file()
-    manifest=COUNCIL_MANIFEST if council_release else FEES_MANIFEST if fees_release else EDITORIAL_MANIFEST if editorial_release else DOWNLOADS_MANIFEST if downloads_release else PILOT_MANIFEST if pilot_release else SEARCH_MANIFEST if search_release else MANIFEST
+    council_next_release=COUNCIL_NEXT_MANIFEST.is_file()
+    manifest=COUNCIL_NEXT_MANIFEST if council_next_release else COUNCIL_MANIFEST if council_release else FEES_MANIFEST if fees_release else EDITORIAL_MANIFEST if editorial_release else DOWNLOADS_MANIFEST if downloads_release else PILOT_MANIFEST if pilot_release else SEARCH_MANIFEST if search_release else MANIFEST
     release=json.loads(manifest.read_text(encoding='utf-8'))
     base=release['production_base']
     source=Path(source).resolve()
@@ -112,6 +151,7 @@ def main(source,index=False):
         if editorial_release: immutable.add('.github/releases/2026-12-03-downloads.json')
         if fees_release: immutable.add('.github/releases/2026-12-03-editorial.json')
         if council_release: immutable.add('.github/releases/2026-12-07-england-fees.json')
+        if council_next_release: immutable.add('.github/releases/2026-12-08-council-sources.json')
         for path,baseline in blobs(base,immutable).items():
             assert (ROOT/path).read_bytes().replace(b'\r\n',b'\n')==baseline.replace(b'\r\n',b'\n'), path
         assert not release['new_urls']
@@ -121,7 +161,12 @@ def main(source,index=False):
     changed=set(git(*diff_args).decode().splitlines())
     declared={c['path']:c for c in release['changes']}
     assert changed==set(declared)|set(release['metadata_files']), 'Unexpected or missing change outside the exact release manifest'
-    if council_release:
+    if council_next_release:
+        assert release['metadata_files']==['.github/releases/2026-12-09-council-sources.json', '.github/scripts/verify_production_release.py']
+        assert len(declared)==112 and sum(r['source_cards'] for r in declared.values())==116
+        assert all(p in before and p.endswith('/index.html') for p in declared)
+        assert not release['new_urls']
+    elif council_release:
         assert release['metadata_files']==['.github/releases/2026-12-08-council-sources.json', '.github/scripts/verify_production_release.py']
         assert len(declared)==116 and sum(r['source_cards'] for r in declared.values())==125
         assert all(p in before and p.endswith('/index.html') for p in declared)
@@ -136,7 +181,7 @@ def main(source,index=False):
                                            '.github/scripts/verify_production_release.py']
         assert declared and all(path.endswith('/index.html') and path in before for path in declared)
         assert not release['new_urls']
-    if downloads_release and not (editorial_release or fees_release or council_release):
+    if downloads_release and not (editorial_release or fees_release or council_release or council_next_release):
         assert len(declared)==12 and len(release['offers'])==6
         assert set(release['offers'])|{v['sample_path'] for v in release['offers'].values()}==set(declared)
         assert not release['new_urls']
@@ -148,11 +193,21 @@ def main(source,index=False):
     changed_docs={}
     print(f'Checking {len(declared)} exact file changes in {manifest.name}...',flush=True)
     council_edits=Counter()
+    next_edits=Counter()
     for path,record in declared.items():
         old=baseline_blobs[path] if path in before else None
         new=(ROOT/path).read_bytes()
         assert (sha(old) if old is not None else None)==record['before_sha256'], 'Baseline hash mismatch: '+path
         assert sha(new)==record['after_sha256'], 'Candidate hash mismatch: '+path
+        if council_next_release:
+            assert old is not None
+            contracts(old,new)
+            expected, edits=council_next_refresh(path,old)
+            assert new==expected and len(edits)==record['source_cards'], 'Unexpected council edit: '+path
+            next_edits.update(url for url,_,_ in edits)
+            assert all(('href="'+url+'"').encode() not in new for url in COUNCIL_NEXT_RULES), 'Stale council URL: '+path
+            changed_docs[path]=html.fromstring(new)
+            continue
         if council_release:
             assert old is not None
             contracts(old,new)
@@ -261,7 +316,9 @@ def main(source,index=False):
             assert old is not None
             contracts(old,new)
             changed_docs[path]=html.fromstring(new)
-    if council_release:
+    if council_next_release:
+        assert list(next_edits.get(key,0) for key in COUNCIL_NEXT_RULES)==[107,9]
+    elif council_release:
         assert list(council_edits.get(key,0) for key in COUNCIL_SOURCE_RULES)==[92,9,24]
     # Every changed internal destination must exist in the retained full site.
     directories={str(Path(p).parent).replace('\\','/') for p in after}
