@@ -1,0 +1,567 @@
+{
+  "production_base": "a7c4dcefbe3a1bdf78216c0fdc2fba5a0f284d2b",
+  "tested_source_sha": "52f01cb1c1b6aed369d60eb581e34e585aa7435b",
+  "html_before": 35220,
+  "html_after": 35220,
+  "sitemap_urls_after": 35195,
+  "new_urls": [],
+  "metadata_files": [
+    ".github/releases/2026-12-11-ipswich-sources.json",
+    ".github/scripts/verify_production_release.py"
+  ],
+  "changes": [
+    {
+      "path": "agricultural-buildings/suffolk/ipswich/index.html",
+      "before_sha256": "2e2c58d326c66e85cd9fe920cef8d936d1f1079865db8fbefc79cef03c195e86",
+      "after_sha256": "86e9c2e01d3aa0feefe91cd93e6e55311da45a0cd30d565014effd3b0174852f",
+      "source_cards": 1,
+      "context_links": 1
+    },
+    {
+      "path": "annexes/suffolk/ipswich/index.html",
+      "before_sha256": "ac662a69d41f71e569d1390f032b76ac093064177a1b57126b894785868f6aa6",
+      "after_sha256": "05d03a0dcea5ab13fb1b705708a83c35aa4ff7c7b7891b476f3d154f6dfec15c",
+      "source_cards": 1,
+      "context_links": 1
+    },
+    {
+      "path": "basement-conversions/suffolk/ipswich/index.html",
+      "before_sha256": "682e9e3ad4b31b587d5fdf80ea1e6d0b4c20c913fece6416d153e5737f17920b",
+      "after_sha256": "a65a8064806f0de849a12a29a86813637e83d55466fa34f85794f509175429a3",
+      "source_cards": 1,
+      "context_links": 1
+    },
+    {
+      "path": "boundary-rules/ipswich/index.html",
+      "before_sha256": "b7e5055da8e343bf797ea2bb44b7625e104b7b1a6ab3d1aa6c3b1063b9d12d5e",
+      "after_sha256": "0b1e9d9e944de65857086ef405ac264412c9f71a66a75f33f8e553ebdf436bf5",
+      "source_cards": 1,
+      "context_links": 0
+    },
+    {
+      "path": "change-of-use/suffolk/ipswich/article-4/index.html",
+      "before_sha256": "fa1b86e082fd76e7706c09ad564c8f7ef5b68d0be09363b320b443fe3182b508",
+      "after_sha256": "4b699c3d3bf3735dc3931d1c362c7e6b003dd88db6839b1f1e5b5ff497fb4ca4",
+      "source_cards": 1,
+      "context_links": 1
+    },
+    {
+      "path": "change-of-use/suffolk/ipswich/conservation-areas/index.html",
+      "before_sha256": "74b7d7532684cd772f830e837b564e53ce5da7d2701d9985ef6d6c3ee2f40d78",
+      "after_sha256": "61a0f2e1cf2811b30b1182a463bc79b8399c7d75db3cdfd4165eced357fd3898",
+      "source_cards": 1,
+      "context_links": 1
+    },
+    {
+      "path": "change-of-use/suffolk/ipswich/index.html",
+      "before_sha256": "c3dfa648f651ccac88a54e9fd451a1071f5ce4a3251593c17f53f41fb39b9256",
+      "after_sha256": "db392a2cd8b576ede41f14e6972fa37264b6eecc6b84472df7da2cc866b0fd59",
+      "source_cards": 1,
+      "context_links": 1
+    },
+    {
+      "path": "change-of-use/suffolk/ipswich/permitted-development/index.html",
+      "before_sha256": "91dede5a0a08884c5bf9608526b55224ba40ae7b238da57680064740715c7a02",
+      "after_sha256": "dd30f8ee65c174590ed702c2f220e009fe06d36d3d2a5ec31c441fed10bc4903",
+      "source_cards": 1,
+      "context_links": 1
+    },
+    {
+      "path": "change-of-use/suffolk/ipswich/planning-permission/index.html",
+      "before_sha256": "7ff9ad55efbbaaf6466e832826d81a6f999896bb8a73569e5a2f079a87e57986",
+      "after_sha256": "1ead912af9378f4cd27d12f6a8bde71abd1ce6071fdcff67b682ca2197c6d69f",
+      "source_cards": 1,
+      "context_links": 1
+    },
+    {
+      "path": "demolition/suffolk/ipswich/index.html",
+      "before_sha256": "80692c2d6edaa73fc40a272fa1023ceb3480e8dd66cf11f6294c211fb2fb3db3",
+      "after_sha256": "a7c8127a7ddbb08259279e0839a319ecdbfe871e9131a9eb2881e5f7cbd64667",
+      "source_cards": 1,
+      "context_links": 1
+    },
+    {
+      "path": "depth-limits/ipswich/index.html",
+      "before_sha256": "dca9590c0f51023f553bc14d7a152c55b0dc23f842cf46acf688de1cca0fc624",
+      "after_sha256": "5658ccaa99d04a78cd775e0ceb59f56fa7e68bea60437c6178b055514a0b4b2f",
+      "source_cards": 1,
+      "context_links": 0
+    },
+    {
+      "path": "distance-from-boundary/ipswich/index.html",
+      "before_sha256": "40a8d147c6f5bc3e74cccf0d66d1aca0a8c7395ab658bf3b788f35badae87410",
+      "after_sha256": "ec8ec8b9be04faa17f34d38be8d2b9624d8dd2ca4dc113ab3fecb38d62ecf342",
+      "source_cards": 1,
+      "context_links": 0
+    },
+    {
+      "path": "dormer-extensions/suffolk/ipswich/index.html",
+      "before_sha256": "32f784d8451f2563e6d222aa5c9c1f64ba4601f27e0935c0b5c508d027a38b11",
+      "after_sha256": "52d04637c83a17e0b4eaa2b5a451a775d0d18a5e4536b59f2fe202986d6f750e",
+      "source_cards": 1,
+      "context_links": 1
+    },
+    {
+      "path": "fences-and-walls/suffolk/ipswich/article-4/index.html",
+      "before_sha256": "4bed4ef7e0adb5865f4f7533782511066f207620e8029226805e1b70a0b194fa",
+      "after_sha256": "a225b17e3d581a0a6ab9cbda714a7b848d6899ae18993f205551aaf995dc1b30",
+      "source_cards": 1,
+      "context_links": 1
+    },
+    {
+      "path": "fences-and-walls/suffolk/ipswich/boundary-rules/index.html",
+      "before_sha256": "e171dc196165aa850470905848d60075700999773eaf24567809bd9c290e69ad",
+      "after_sha256": "0c645ae520aa41cbba44f1c89583e343a19865d35589a3a7306da9d810e6cccd",
+      "source_cards": 1,
+      "context_links": 1
+    },
+    {
+      "path": "fences-and-walls/suffolk/ipswich/height-limits/index.html",
+      "before_sha256": "890380c0496c59778680e1955b0fbdd4d7a1190c0b05734feb657c2bd440ba50",
+      "after_sha256": "8a189f2458979f6d00c76907fa1155ead6ffd73152fa7a1eee6d8810a2d67c27",
+      "source_cards": 1,
+      "context_links": 1
+    },
+    {
+      "path": "fences-and-walls/suffolk/ipswich/index.html",
+      "before_sha256": "19fd3592ba6970922ab9b8da0d8fd183af9b139f418dc77d359a8d2b02ef2d46",
+      "after_sha256": "bced74a578b6e5019fef2c6b8d968c6cc468e9c6904257f35a74e952327cda72",
+      "source_cards": 1,
+      "context_links": 1
+    },
+    {
+      "path": "fences-and-walls/suffolk/ipswich/maximum-height/index.html",
+      "before_sha256": "6298ec6390f0d433685897ed30318497a0c1111a9a33a20dde096e690d282d54",
+      "after_sha256": "0489a2b45c99c19b1fe9f2527a67bad74ef5be9b5b155a8b8e398ed179eb88ea",
+      "source_cards": 1,
+      "context_links": 1
+    },
+    {
+      "path": "fences-and-walls/suffolk/ipswich/planning-permission/index.html",
+      "before_sha256": "c639c78e758e18fc4fd49c18d4a121d7963d466206298f086d28a3e43427e615",
+      "after_sha256": "683600db0c4f8e51781efd3cde0fd13ff654ed33487fe799db2f3e3971f21181",
+      "source_cards": 1,
+      "context_links": 1
+    },
+    {
+      "path": "garage-conversions/suffolk/ipswich/conservation-areas/index.html",
+      "before_sha256": "3b78fd732b01d64aa803465b796e43be3e2ec11651ab7413e2dcac330b1a49b5",
+      "after_sha256": "64266f261cf52eec2cb505563fa47645b282aee8e88fe21d0310655a8645c705",
+      "source_cards": 1,
+      "context_links": 1
+    },
+    {
+      "path": "garage-conversions/suffolk/ipswich/index.html",
+      "before_sha256": "47c593932665dcfaa77997320be5b19619e9f66252bf988025d293a90eb55c71",
+      "after_sha256": "a2e7a6e59ceed9318f10cc10e8f2b17633d903d30364b50ca13a39ff4b539e78",
+      "source_cards": 1,
+      "context_links": 1
+    },
+    {
+      "path": "garage-conversions/suffolk/ipswich/permitted-development/index.html",
+      "before_sha256": "1f499ae7fea8524599b2b412082025e4a67dbdda51958e7e307ee0ddc4c2cb4d",
+      "after_sha256": "20b1ba52f849577a3717d6dc0247fd559224c15b6817a20f0767decab9227c82",
+      "source_cards": 1,
+      "context_links": 1
+    },
+    {
+      "path": "garage-conversions/suffolk/ipswich/planning-permission/index.html",
+      "before_sha256": "f80ad351958a637c2dbeaa5061f73648a2b711fdbf212aacd7d860bc06e9c79a",
+      "after_sha256": "f8477a965aaf9f8f4ecf996ee45f5b3f073b150b04de250554ffd04f7284b764",
+      "source_cards": 1,
+      "context_links": 1
+    },
+    {
+      "path": "garage-conversions/suffolk/ipswich/roof-alterations/index.html",
+      "before_sha256": "893f01608ce4ea9f71d55e094472e49c286acfe359f4ffbc812f7d4562c8d784",
+      "after_sha256": "37d3229820e4f371595d4928b0895e49becf823c0b6f08c4b84fbc4105ae4c9a",
+      "source_cards": 1,
+      "context_links": 1
+    },
+    {
+      "path": "garages/suffolk/ipswich/index.html",
+      "before_sha256": "99e8aef8ac5967d2f747d7fd1c611a4db48751c7e1cee67f1a63d68cc9567f0b",
+      "after_sha256": "c6119a6a7f6e48c60da8a5463f2dc04f5b6bfad5ccbdf8c052f2e96eece0d919",
+      "source_cards": 1,
+      "context_links": 1
+    },
+    {
+      "path": "garden-rooms/suffolk/ipswich/boundary-rules/index.html",
+      "before_sha256": "4b0454f0766bd48a9b22b1bc26fcb3253f3c2ad665a2153672757b9d6c04a47c",
+      "after_sha256": "dabb848326c7f80eab41e1ef85273c7f5cde55ee29182b44b94df5f9fbf0ad45",
+      "source_cards": 1,
+      "context_links": 1
+    },
+    {
+      "path": "garden-rooms/suffolk/ipswich/conservation-areas/index.html",
+      "before_sha256": "3d6b844dfcb6d0f1cec0897f74fc985b771a82d235ed7be79cb56ab6ddd95680",
+      "after_sha256": "c9a9a0c9b3be0faed4162212881087972a2a8e81d03b0797d670534b145239f1",
+      "source_cards": 1,
+      "context_links": 1
+    },
+    {
+      "path": "garden-rooms/suffolk/ipswich/height-limits/index.html",
+      "before_sha256": "4150a20cd27a77e1f2683cea0742f030b291b25c806640418149697fb4e3af03",
+      "after_sha256": "6ccac2b6387d2606fae06e311454a302a23524eada0ba4367617e8ef502f991a",
+      "source_cards": 1,
+      "context_links": 1
+    },
+    {
+      "path": "garden-rooms/suffolk/ipswich/index.html",
+      "before_sha256": "e44d53ec9a92bc761d95be7099e353e8c40583d1d05b288a90acd45ebc5068fa",
+      "after_sha256": "d01b2c8b3feda51dbfa6ec8524f4954088871d3d8d291e2d4cb770afa3edc627",
+      "source_cards": 1,
+      "context_links": 1
+    },
+    {
+      "path": "garden-rooms/suffolk/ipswich/permitted-development/index.html",
+      "before_sha256": "42e2a9ffdf9d517087924c3e37d6ebeb4a3855ca6089858bbe1f6de5814a9201",
+      "after_sha256": "ddc69e09ca5c106ed7a7e57c7afb0f0d65a6089fc7f6e51e0149555b7190eb8c",
+      "source_cards": 1,
+      "context_links": 1
+    },
+    {
+      "path": "garden-rooms/suffolk/ipswich/planning-permission/index.html",
+      "before_sha256": "457b0aac9ad5110bcc8904564be255544a279cf3a51bf15aedba36a34f3c509c",
+      "after_sha256": "948e5bb4483e381014547474f36bb713f31fd135296ec9ef5991544f83ee6ece",
+      "source_cards": 1,
+      "context_links": 1
+    },
+    {
+      "path": "height-limits/ipswich/index.html",
+      "before_sha256": "cec996493139fc72da09091cf1bba962f0dee150c36979c6596b9d60ced90720",
+      "after_sha256": "d5542cbe6e3eb083af06174f0c6b5e47fd1f55f6b82175a12a2704d46cb727f0",
+      "source_cards": 1,
+      "context_links": 0
+    },
+    {
+      "path": "house-extensions/suffolk/ipswich/boundary-rules/index.html",
+      "before_sha256": "feac82edbaf6e74a10240575c2c731325c7a03b047528e38128478beb21e5c20",
+      "after_sha256": "639a1840cb069b3389393ccd6dc6d2e2352ea25533cbe1400ac8a1ea1a864e57",
+      "source_cards": 1,
+      "context_links": 1
+    },
+    {
+      "path": "house-extensions/suffolk/ipswich/conservation-areas/index.html",
+      "before_sha256": "f2217e366f857686b11849160fef6adb7db6066c051a889de6ede2dcb7791781",
+      "after_sha256": "da6fca28e1ec29c9a26d6f2b1625d0393077a5f10d3e29a7f7976039e7e6affd",
+      "source_cards": 1,
+      "context_links": 1
+    },
+    {
+      "path": "house-extensions/suffolk/ipswich/index.html",
+      "before_sha256": "28f21fc9af1f4c6a63f0ece223b52c2044f33ed8dbea35055a2f19792427f15c",
+      "after_sha256": "db330e16203d5d6923d5cbc1eedc14b326cc148263bd35e9c6f14cc833a9672e",
+      "source_cards": 1,
+      "context_links": 1
+    },
+    {
+      "path": "house-extensions/suffolk/ipswich/permitted-development/index.html",
+      "before_sha256": "a31f05ec7a2d4f74531317ee5e5798f2890bea97c3483934da2fd7d368d68587",
+      "after_sha256": "bc8276e34d64c81341a0b58ef78774976576826116b40f887927e84f200b5321",
+      "source_cards": 1,
+      "context_links": 1
+    },
+    {
+      "path": "house-extensions/suffolk/ipswich/planning-permission/index.html",
+      "before_sha256": "325242f708d1ab4243093a921de53938a794025d4888af47e8063f3b3750d449",
+      "after_sha256": "cfd42c12f0ea44d49702c85ecf4325d22cf4ac529d21d3219e1275097dee3660",
+      "source_cards": 1,
+      "context_links": 1
+    },
+    {
+      "path": "loft-conversions/suffolk/ipswich/conservation-areas/index.html",
+      "before_sha256": "9315c06fcd444a263d52add5f567e82d394aa5009b6b2d6c10b5898989970ac7",
+      "after_sha256": "2b61a6b19bce0e2204b9b8b8a6721ea5c5577e873ad735bda583b306ba70d52c",
+      "source_cards": 1,
+      "context_links": 1
+    },
+    {
+      "path": "loft-conversions/suffolk/ipswich/index.html",
+      "before_sha256": "5be019714f8f7cb2e47ef82ded189d3493c785dc3440c325193cbe4c1d96d16a",
+      "after_sha256": "92a51c9274e347a54573f17e6816749984b021a79e2b4427b899f5311ebf3007",
+      "source_cards": 1,
+      "context_links": 1
+    },
+    {
+      "path": "loft-conversions/suffolk/ipswich/permitted-development/index.html",
+      "before_sha256": "f75f318ca9fe53b21d1358cf4312ae3d2f70e1e2f06201d0be2144f7ec3ef1fe",
+      "after_sha256": "84d523e5f30b91585295317374da1f679feb61d81832b262d9db16b28906e49a",
+      "source_cards": 1,
+      "context_links": 1
+    },
+    {
+      "path": "loft-conversions/suffolk/ipswich/roof-alterations/index.html",
+      "before_sha256": "304badab6bebc17081049003614859002c82d0a0b109457f2c369caa6cdaf0ba",
+      "after_sha256": "16f83dda8bd1d53a07beed099e5f5b1c5de3a5b3fe1a69492a98ac93dba3c8a3",
+      "source_cards": 1,
+      "context_links": 1
+    },
+    {
+      "path": "maximum-height/ipswich/index.html",
+      "before_sha256": "d8298bf723d78572ab53118b83f0cfb817ca9dc7f7c93bdb1b3663b954b6b879",
+      "after_sha256": "7277af67f6025795a2aefe898abdc371302c472dae124dfd65959f399ca2cf25",
+      "source_cards": 1,
+      "context_links": 0
+    },
+    {
+      "path": "outbuildings/suffolk/ipswich/boundary-rules/index.html",
+      "before_sha256": "8160c1ac61034d5e586ec4cb4c819d8f1d2dcf46ec2a3ee9bdd449a0a6838869",
+      "after_sha256": "a13c0cb8920ad993a74a492849e1de9244160c35fe015af1ccd0490e8fa66e53",
+      "source_cards": 1,
+      "context_links": 1
+    },
+    {
+      "path": "outbuildings/suffolk/ipswich/conservation-areas/index.html",
+      "before_sha256": "e57763e37de58993b679f0e5884b9e77b9238d53e0726509ea9b31ad9496d385",
+      "after_sha256": "67aefe760efeefcea6072af0efd2dd822a2d801f351a72c6ded2db433620b3e0",
+      "source_cards": 1,
+      "context_links": 1
+    },
+    {
+      "path": "outbuildings/suffolk/ipswich/height-limits/index.html",
+      "before_sha256": "80c80af8053fd503edcb2991db928038bfd0beb2524171d88ed2860eec5b3f7b",
+      "after_sha256": "c5765078f0d444b54677347aa78eef97fe5cde8ebf924f801ad2f54fcc379629",
+      "source_cards": 1,
+      "context_links": 1
+    },
+    {
+      "path": "outbuildings/suffolk/ipswich/index.html",
+      "before_sha256": "87a990453cd2cefd96096f4598b3e2a22b064507f24e467f2ae3be01716b733d",
+      "after_sha256": "04d168470e14cdf68def72d0669839d41609a920d00ffb98647723080e494fc3",
+      "source_cards": 1,
+      "context_links": 1
+    },
+    {
+      "path": "outbuildings/suffolk/ipswich/permitted-development/index.html",
+      "before_sha256": "c84bb6a07d9d5d0387d9389e1f532c41fc151a0981d74967f751cf26b02dfd8a",
+      "after_sha256": "ad7f44d34b5cb8bf3080903308e40432b5f93384ca1639e949792413aca8f5df",
+      "source_cards": 1,
+      "context_links": 1
+    },
+    {
+      "path": "outbuildings/suffolk/ipswich/planning-permission/index.html",
+      "before_sha256": "78ced06853e5b51e71e0b7e6c850f5a531cce67d004e706469efcf1e7c4816d5",
+      "after_sha256": "baa25980a5f4fae2fcd76555cf7e99a58c38dba69584e203d0114fa5fe84b5f0",
+      "source_cards": 1,
+      "context_links": 1
+    },
+    {
+      "path": "permitted-development/ipswich/index.html",
+      "before_sha256": "fa330e0165efe4055ba38431dc8f3b98f97f4775424641543441ad4d337ae727",
+      "after_sha256": "82a57254c49639c934787fe4f5db376f6b7d17b8d0471fee636d2b46983217d2",
+      "source_cards": 1,
+      "context_links": 0
+    },
+    {
+      "path": "planning-permission/ipswich/index.html",
+      "before_sha256": "e9518c4d6c882d58aa6422286181eefa49f9d7c828d9609f47c57191688f06a1",
+      "after_sha256": "682b069142d6569f68cc378df9df5e33fceec95dc647dbf69bb7ed9888d7a274",
+      "source_cards": 1,
+      "context_links": 0
+    },
+    {
+      "path": "porches/suffolk/ipswich/conservation-areas/index.html",
+      "before_sha256": "7bbdf2a5939ab3789063391255f2287eef0d9690b1896deefc9d83c563d33837",
+      "after_sha256": "de8054458b670bbfe9ce2b5de9c5235d530f157551c56181c8651e7055279ed6",
+      "source_cards": 1,
+      "context_links": 1
+    },
+    {
+      "path": "porches/suffolk/ipswich/height-limits/index.html",
+      "before_sha256": "34c43a35abc4173f374dbadd9e7d8e149f91321fe3879de44af09f27490ffbfd",
+      "after_sha256": "243a00c3ee3d3d9603da4867d2969312ccc6ee604f8740f6ead6f06080af3650",
+      "source_cards": 1,
+      "context_links": 1
+    },
+    {
+      "path": "porches/suffolk/ipswich/index.html",
+      "before_sha256": "9d859291b58a75d08aa7f53a216c88f7cac59375a3ca39e9e1fa319efaf3b167",
+      "after_sha256": "f8ce603e8a5c79bc61d8e0101587903f36a1f7e4d8026ec1be5d8171accfef35",
+      "source_cards": 1,
+      "context_links": 1
+    },
+    {
+      "path": "porches/suffolk/ipswich/maximum-height/index.html",
+      "before_sha256": "37087a89af344e6957f818d7e50445e26486235114c3b879eba40b55a67ba729",
+      "after_sha256": "afa17bc729e18cdfc5fe15c189656546c6f2422a4189cd7b09e26fba08c7958c",
+      "source_cards": 1,
+      "context_links": 1
+    },
+    {
+      "path": "porches/suffolk/ipswich/permitted-development/index.html",
+      "before_sha256": "b0a7907e6fb1ef6da535be6700accd22a8553eb35d7d1f32d80c5dfe13c06b60",
+      "after_sha256": "de3088ee48d91db77d055852e5c7000bad25f5c8e9eea6562a1643ea3de56020",
+      "source_cards": 1,
+      "context_links": 1
+    },
+    {
+      "path": "porches/suffolk/ipswich/planning-permission/index.html",
+      "before_sha256": "a1704729de43f6de7f99e91e69e9d150587d0deb65a82f7825ca566aaa23b3d6",
+      "after_sha256": "37ca440c57476d06d7cbb12bd124f5357e97d4ac0711e0facbcfa8ebdb93825c",
+      "source_cards": 1,
+      "context_links": 1
+    },
+    {
+      "path": "rear-extensions/suffolk/ipswich/boundary-rules/index.html",
+      "before_sha256": "1add6042107eeed5da1e7a4bb46c4529a3ec19a20abcc4d1ad2210cb1b46969c",
+      "after_sha256": "177b8a11b3ed8873b063cbf71acfdb2f4a79ae5f9f04abad48a73d5c615414e7",
+      "source_cards": 1,
+      "context_links": 1
+    },
+    {
+      "path": "rear-extensions/suffolk/ipswich/conservation-areas/index.html",
+      "before_sha256": "4dc93c8293df3f1ef1f88e58d7eb158e61fd9871ad80feb5e28bae9403756b5c",
+      "after_sha256": "9d7cd1d9b474091e8cd2f1183a4b7cf96307237193a8bed4871ea6fdb1a20e1e",
+      "source_cards": 1,
+      "context_links": 1
+    },
+    {
+      "path": "rear-extensions/suffolk/ipswich/index.html",
+      "before_sha256": "499f2b5461c397534dd867dac4091adcc711c1e5d9ddd86160be60f246173f68",
+      "after_sha256": "b21e376980d27d7f2fca25077b09d2e1ae6287aae388a656549dbc1a90afb3c5",
+      "source_cards": 1,
+      "context_links": 1
+    },
+    {
+      "path": "rear-extensions/suffolk/ipswich/permitted-development/index.html",
+      "before_sha256": "20a5a9b35a21da5a64afa7ef3679c24ea748fd671b31516cf4fd4b24d6851fba",
+      "after_sha256": "892b652aa91eafdcbe1cb467d24ab59cfbe42928283de743cd84c12a2af56874",
+      "source_cards": 1,
+      "context_links": 1
+    },
+    {
+      "path": "roof-alterations/ipswich/index.html",
+      "before_sha256": "31cfd11c79f48da92fcd228e15331a1028e51fda2813036af3862c1e457d1e8b",
+      "after_sha256": "6b002718b602d45397ba733706cb8cd51c74f3518580cb58ef99d0383414af4d",
+      "source_cards": 1,
+      "context_links": 0
+    },
+    {
+      "path": "roof-lights/suffolk/ipswich/index.html",
+      "before_sha256": "1dbca353544540d04a92e9bb6a2faadf85edfe4dcbc72960029257e40b06f770",
+      "after_sha256": "4be263466ecf49fa8ea1176fd7ed0889cba3a20454c4f0db8ba27a800ba75e25",
+      "source_cards": 1,
+      "context_links": 1
+    },
+    {
+      "path": "side-extensions/suffolk/ipswich/boundary-rules/index.html",
+      "before_sha256": "e2df536663d4e933118d2c0f45d5e414eab2a8154243e20d336488543b1d4780",
+      "after_sha256": "73d92156b202244fad97ef53990f7d0e3598e75bf23a0dab33a02f01bf13793a",
+      "source_cards": 1,
+      "context_links": 1
+    },
+    {
+      "path": "side-extensions/suffolk/ipswich/conservation-areas/index.html",
+      "before_sha256": "e84ec8bdf187f21fd1bef283ba599cece963f10e9e634ff7d49bf5e1856a426f",
+      "after_sha256": "637b2d11b6f4e57f2c15d726fe696dd7fec6e1a7883989ac1908a1876229c1f3",
+      "source_cards": 1,
+      "context_links": 1
+    },
+    {
+      "path": "side-extensions/suffolk/ipswich/distance-from-boundary/index.html",
+      "before_sha256": "482a5966c3042af3941c812e189c49d23616b5c9d53b06cfe7c16c4109e5a331",
+      "after_sha256": "f4c08643929e6dfeb2735c2a7c168ffbeb3d22c9d9bef36faa9a8f42707fe354",
+      "source_cards": 1,
+      "context_links": 1
+    },
+    {
+      "path": "side-extensions/suffolk/ipswich/height-limits/index.html",
+      "before_sha256": "1409ff4b60071913866f76680169c2f464eb63c82a466160c1595f3f317dd766",
+      "after_sha256": "64183583c5d08c1b85faa684ac9fa425fd777b7c6d83e4ae7666827407d20262",
+      "source_cards": 1,
+      "context_links": 1
+    },
+    {
+      "path": "side-extensions/suffolk/ipswich/index.html",
+      "before_sha256": "a45a2b45410771da5ccded66ffebfe93e784b4776e863c66ac53b4d97e96031e",
+      "after_sha256": "b6e2b08e6d3bdb47addb4294ae3d9a8dc440fd80a25e5b0bc4a893c41805b978",
+      "source_cards": 1,
+      "context_links": 1
+    },
+    {
+      "path": "side-extensions/suffolk/ipswich/permitted-development/index.html",
+      "before_sha256": "3cc3b02cefb73d8feb8681475f2806d296585414181643aa1dd3d1a9e4703d62",
+      "after_sha256": "24566eded41e40bd36dc1545649f82d885f4d0e0af7d34db01bf41b61515fc93",
+      "source_cards": 1,
+      "context_links": 1
+    },
+    {
+      "path": "side-extensions/suffolk/ipswich/planning-permission/index.html",
+      "before_sha256": "7ec0f3d0ebd3dc924798c0ac2f44c1b1721352a39de6839d0e9ea7f26c1dcd2d",
+      "after_sha256": "6c81c764baa8fe97fab2b1d6c814314fc4c5d8472bd701fbff8c5f80be934fe3",
+      "source_cards": 1,
+      "context_links": 1
+    },
+    {
+      "path": "single-storey-extensions/suffolk/ipswich/boundary-rules/index.html",
+      "before_sha256": "1ea291c4dfea9fbc6f8c59455c856c810050d86d006e50f9cb3263cdbc7132f8",
+      "after_sha256": "61ea39ba556e8bed9d26bd8aefee614bf31e1be7b977e64aa5506ae904baff02",
+      "source_cards": 1,
+      "context_links": 1
+    },
+    {
+      "path": "single-storey-extensions/suffolk/ipswich/depth-limits/index.html",
+      "before_sha256": "f3aa13d2d59e4fde6111c65545935887da8306c49be52e2817fcbe511baaba22",
+      "after_sha256": "5a719805070741b6b59d84749442c3ce4a597d1c987919b7ef6824e467fb9887",
+      "source_cards": 1,
+      "context_links": 1
+    },
+    {
+      "path": "single-storey-extensions/suffolk/ipswich/height-limits/index.html",
+      "before_sha256": "ad7a5b56960aa16cba32a261942407032b8be980e4b0d5a48ff09922a0b1b028",
+      "after_sha256": "e31d1fbfbf7f14ee8471e1cb075d9fcf08236d65bb09fe78626b78a0d328c368",
+      "source_cards": 1,
+      "context_links": 1
+    },
+    {
+      "path": "single-storey-extensions/suffolk/ipswich/index.html",
+      "before_sha256": "c5b2ccedbd93ae8b6adb5f97f140aac2a48ae89dd52e545e1c60a29468cc3d27",
+      "after_sha256": "f0d3d9b7ab5977d5d1d6a38fb5ac2232d5aebf57a74d1ed99a3c5c8c0871f475",
+      "source_cards": 1,
+      "context_links": 1
+    },
+    {
+      "path": "single-storey-extensions/suffolk/ipswich/permitted-development/index.html",
+      "before_sha256": "0e62da43d07e47d63031c1176d021901ca1a704ec608bfc34aff903846b50709",
+      "after_sha256": "1e59864be402375207fadb011efd2db13ca442419fd38f71ae447bb0b143644f",
+      "source_cards": 1,
+      "context_links": 1
+    },
+    {
+      "path": "single-storey-extensions/suffolk/ipswich/planning-permission/index.html",
+      "before_sha256": "2695bfd9783289564dd791c5548914a9d646b85f7243c77dfd2465e5d334773c",
+      "after_sha256": "b6a2fecc0062040ad56f70986602b92a93d16cc14bcf7c7b083ed6cf700b0052",
+      "source_cards": 1,
+      "context_links": 1
+    },
+    {
+      "path": "temporary-buildings/suffolk/ipswich/index.html",
+      "before_sha256": "24692fa8816c2b2718783a9f9b908b17dffd528d5ac897912a178cc33bf21afe",
+      "after_sha256": "0c3aa24f416c9baf1926ea81d1401482dfa13a97d38dc051cfd32b39cce224fb",
+      "source_cards": 1,
+      "context_links": 1
+    },
+    {
+      "path": "two-storey-extensions/suffolk/ipswich/index.html",
+      "before_sha256": "590b09f569a1cef8740c7e8cc8ec0dc018e98c55f8dd10c86cd6fed804b7a89e",
+      "after_sha256": "768b1fc595220e2b8ed7cbb8a3ba67059f585ff645fe3c9ba54b7e4658071827",
+      "source_cards": 1,
+      "context_links": 1
+    },
+    {
+      "path": "windows-and-doors/suffolk/ipswich/index.html",
+      "before_sha256": "45a1438bcc50dbcbcabcd315399411eeeac6285b6d28cbe6e7bfedbbd5732bce",
+      "after_sha256": "7eac98f7feddf72a7122c26588c8a692936ef4a27ce9fd3e13171684763f08b9",
+      "source_cards": 1,
+      "context_links": 1
+    },
+    {
+      "path": "wraparound-extensions/suffolk/ipswich/index.html",
+      "before_sha256": "d67d546f6f8830de2c4380e94c87b172bda2aaadffea47ae1a66fef8887a1dbc",
+      "after_sha256": "3d5dc9153383e6aa424b549fff262133120e2655b2f151fd864c3ff7733dad05",
+      "source_cards": 1,
+      "context_links": 1
+    }
+  ]
+}
