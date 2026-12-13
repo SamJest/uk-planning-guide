@@ -1,0 +1,39 @@
+{
+  "production_base": "a7c4dcefbe3a1bdf78216c0fdc2fba5a0f284d2b",
+  "tested_source_sha": "52f01cb1c1b6aed369d60eb581e34e585aa7435b",
+  "html_before": 35220,
+  "html_after": 35220,
+  "sitemap_urls_after": 35195,
+  "new_urls": [],
+  "metadata_files": [
+    ".github/releases/2026-12-13-search.json",
+    ".github/scripts/verify_production_release.py"
+  ],
+  "changes": [
+    {
+      "path": "loft-conversions/greater-london/lewisham/index.html",
+      "before_sha256": "bfe9c5bbbe1892bbbfdb767f89b7323b72301b89dc43fb322c7275ed4313f466",
+      "after_sha256": "426d0e7d27ad88e41a795d0892a14cde07e24e063255a3e9525c5d5c77e4c692"
+    },
+    {
+      "path": "fences-and-walls/greater-london/richmond-upon-thames/index.html",
+      "before_sha256": "6aedc7c25e4ff11064abfdf41fa2589cf48e7f6598b81275a312611e996220d0",
+      "after_sha256": "1048a5d4d3765c9be27745b87746c238fb8e135f073ced75cc0613fad34e02b9"
+    },
+    {
+      "path": "fences-and-walls/yorkshire/sheffield/index.html",
+      "before_sha256": "50852833c0fa349a7601b8ffdc9e9e3775d35e127ab4d5a8787438c013bea3bc",
+      "after_sha256": "a26ba73cf52210e67382e5f77a9c85599028126f930bae55c8c907ca08eb0b42"
+    },
+    {
+      "path": "fences-and-walls/buckinghamshire/milton-keynes/index.html",
+      "before_sha256": "9487f6b21ecf7d108e01e487dfff2393ec60a0cdb9a86ad1fb609809afccc0d6",
+      "after_sha256": "9b092c087ec0e78ce527bfed7dcd890cfc2cd8b97337d88e32531d68cb72f0b6"
+    },
+    {
+      "path": "fences-and-walls/greater-london/newham/index.html",
+      "before_sha256": "2fe59c53552b93587201640471947d1b6338d7d5aea185b15508777d8afc2015",
+      "after_sha256": "101c61d1f0fbd5ac8bfdc8dd71d03c8311872b80f13d387835bbb973f064c05e"
+    }
+  ]
+}

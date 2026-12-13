@@ -136,7 +136,9 @@ def main(source,index=False):
     fees_release=FEES_MANIFEST.is_file()
     council_release=COUNCIL_MANIFEST.is_file()
     council_next_release=COUNCIL_NEXT_MANIFEST.is_file()
-    manifest=COUNCIL_NEXT_MANIFEST if council_next_release else COUNCIL_MANIFEST if council_release else FEES_MANIFEST if fees_release else EDITORIAL_MANIFEST if editorial_release else DOWNLOADS_MANIFEST if downloads_release else PILOT_MANIFEST if pilot_release else SEARCH_MANIFEST if search_release else MANIFEST
+    search_batch=ROOT/'.github/releases/2026-12-13-search.json'
+    search_active=search_batch.is_file()
+    manifest=search_batch if search_active else COUNCIL_NEXT_MANIFEST if council_next_release else COUNCIL_MANIFEST if council_release else FEES_MANIFEST if fees_release else EDITORIAL_MANIFEST if editorial_release else DOWNLOADS_MANIFEST if downloads_release else PILOT_MANIFEST if pilot_release else SEARCH_MANIFEST if search_release else MANIFEST
     release=json.loads(manifest.read_text(encoding='utf-8'))
     base=release['production_base']
     source=Path(source).resolve()
@@ -152,6 +154,7 @@ def main(source,index=False):
         if fees_release: immutable.add('.github/releases/2026-12-03-editorial.json')
         if council_release: immutable.add('.github/releases/2026-12-07-england-fees.json')
         if council_next_release: immutable.add('.github/releases/2026-12-08-council-sources.json')
+        if search_active: immutable.add('.github/releases/2026-12-09-council-sources.json')
         for path,baseline in blobs(base,immutable).items():
             assert (ROOT/path).read_bytes().replace(b'\r\n',b'\n')==baseline.replace(b'\r\n',b'\n'), path
         assert not release['new_urls']
@@ -161,7 +164,11 @@ def main(source,index=False):
     changed=set(git(*diff_args).decode().splitlines())
     declared={c['path']:c for c in release['changes']}
     assert changed==set(declared)|set(release['metadata_files']), 'Unexpected or missing change outside the exact release manifest'
-    if council_next_release:
+    if search_active:
+        assert release['metadata_files']==['.github/releases/2026-12-13-search.json', '.github/scripts/verify_production_release.py']
+        assert len(declared)==5 and not release['new_urls']
+        assert all(p in before and p.startswith(('loft-conversions/', 'fences-and-walls/')) and p.endswith('/index.html') for p in declared)
+    elif council_next_release:
         assert release['metadata_files']==['.github/releases/2026-12-09-council-sources.json', '.github/scripts/verify_production_release.py']
         assert len(declared)==112 and sum(r['source_cards'] for r in declared.values())==116
         assert all(p in before and p.endswith('/index.html') for p in declared)
@@ -199,7 +206,7 @@ def main(source,index=False):
         new=(ROOT/path).read_bytes()
         assert (sha(old) if old is not None else None)==record['before_sha256'], 'Baseline hash mismatch: '+path
         assert sha(new)==record['after_sha256'], 'Candidate hash mismatch: '+path
-        if council_next_release:
+        if council_next_release and not search_active:
             assert old is not None
             contracts(old,new)
             expected, edits=council_next_refresh(path,old)
@@ -208,7 +215,7 @@ def main(source,index=False):
             assert all(('href="'+url+'"').encode() not in new for url in COUNCIL_NEXT_RULES), 'Stale council URL: '+path
             changed_docs[path]=html.fromstring(new)
             continue
-        if council_release:
+        if council_release and not search_active:
             assert old is not None
             contracts(old,new)
             expected, edits=council_source_refresh(path,old)
@@ -217,7 +224,7 @@ def main(source,index=False):
             assert all(url.encode() not in new for url in list(COUNCIL_SOURCE_RULES)[:2]), 'Stale council URL: '+path
             changed_docs[path]=html.fromstring(new)
             continue
-        if fees_release:
+        if fees_release and not search_active:
             contracts(old,new)
             pattern=rb'<!-- UPG England planning fees 2026-12 -->\n.*?<!-- /UPG England planning fees 2026-12 -->\n\n'
             restored,n=re.subn(pattern,b'',new,flags=re.S)
@@ -316,9 +323,9 @@ def main(source,index=False):
             assert old is not None
             contracts(old,new)
             changed_docs[path]=html.fromstring(new)
-    if council_next_release:
+    if council_next_release and not search_active:
         assert list(next_edits.get(key,0) for key in COUNCIL_NEXT_RULES)==[107,9]
-    elif council_release:
+    elif council_release and not search_active:
         assert list(council_edits.get(key,0) for key in COUNCIL_SOURCE_RULES)==[92,9,24]
     # Every changed internal destination must exist in the retained full site.
     directories={str(Path(p).parent).replace('\\','/') for p in after}
