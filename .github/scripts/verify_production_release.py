@@ -23,6 +23,7 @@ EDITORIAL_MANIFEST=ROOT/'.github/releases/2026-12-03-editorial.json'
 FEES_MANIFEST=ROOT/'.github/releases/2026-12-07-england-fees.json'
 COUNCIL_MANIFEST=ROOT/'.github/releases/2026-12-08-council-sources.json'
 COUNCIL_NEXT_MANIFEST=ROOT/'.github/releases/2026-12-09-council-sources.json'
+IPSWICH_MANIFEST=ROOT/'.github/releases/2026-12-11-ipswich-sources.json'
 ENQUIRY_ASSET='assets/js/planning-route-check.js'
 QUERIES=['//script[@src]/@src','//form/@action','//link[@rel="canonical"]/@href','//meta[@name="robots" or @name="googlebot"]/@content']
 
@@ -127,6 +128,33 @@ def council_next_refresh(path, original):
             edits.append((url,anchor,new))
     return result.encode(), edits
 
+old,dest='https://www.ipswich.gov.uk/planning-and-building-control/development-management/applying-planning-permission','https://www.ipswich.gov.uk/planning-and-building-control/planning-guidance/applying-planning-permission'
+old_date='Householder guidance | Last reviewed 5 April 2026'
+new_date='Householder guidance | Source checked 11 December 2026'
+card=re.compile(r'<a class="official-source-link" href="'+re.escape(old)+r'" data-source-link="true">\s*<strong>Applying for planning permission</strong>\s*<span>'+re.escape(old_date)+r'</span>\s*<span>[^<]+</span>\s*</a>')
+link=f'<p><a class="editorial-source-link" href="{old}">Applying for planning permission</a></p>'
+queries=['//script/@src','//form/@action','//link[@rel="canonical"]/@href','//meta[@name="robots" or @name="googlebot"]/@content','//@id','//h1/text()','//meta[starts-with(@property,"og:")]/@content','//script[@type="application/ld+json"]/text()','//a[contains(@href,"payhip.com")]/@href']
+
+def ipswich_refresh(path, data):
+    assert 'ipswich' in Path(path).parts
+    source=data.decode()
+    matches=card.findall(source)
+    assert len(matches)==1, path
+    context=source.count(link)
+    assert 0<=context<=1
+    result=source.replace(matches[0],matches[0].replace(old,dest,1).replace(old_date,new_date,1),1)
+    if context: result=result.replace(link,link.replace(old,dest,1),1)
+    assert old not in result, path
+    a,b=html.fromstring(data),html.fromstring(result.encode())
+    assert all(a.xpath(q)==b.xpath(q) for q in queries),path
+    return result.encode(),context
+
+def active_late_manifest():
+    for candidate in (IPSWICH_MANIFEST,ROOT/'.github/releases/2026-12-13-search.json'):
+        if candidate.is_file():
+            return candidate
+    return None
+
 def main(source,index=False):
     self_test()
     pilot_release=PILOT_MANIFEST.is_file()
@@ -136,9 +164,10 @@ def main(source,index=False):
     fees_release=FEES_MANIFEST.is_file()
     council_release=COUNCIL_MANIFEST.is_file()
     council_next_release=COUNCIL_NEXT_MANIFEST.is_file()
-    search_batch=ROOT/'.github/releases/2026-12-13-search.json'
-    search_active=search_batch.is_file()
-    manifest=search_batch if search_active else COUNCIL_NEXT_MANIFEST if council_next_release else COUNCIL_MANIFEST if council_release else FEES_MANIFEST if fees_release else EDITORIAL_MANIFEST if editorial_release else DOWNLOADS_MANIFEST if downloads_release else PILOT_MANIFEST if pilot_release else SEARCH_MANIFEST if search_release else MANIFEST
+    current=active_late_manifest()
+    ipswich_active=current==IPSWICH_MANIFEST
+    search_active=current==ROOT/'.github/releases/2026-12-13-search.json'
+    manifest=current if current is not None else COUNCIL_NEXT_MANIFEST if council_next_release else COUNCIL_MANIFEST if council_release else FEES_MANIFEST if fees_release else EDITORIAL_MANIFEST if editorial_release else DOWNLOADS_MANIFEST if downloads_release else PILOT_MANIFEST if pilot_release else SEARCH_MANIFEST if search_release else MANIFEST
     release=json.loads(manifest.read_text(encoding='utf-8'))
     base=release['production_base']
     source=Path(source).resolve()
@@ -154,7 +183,8 @@ def main(source,index=False):
         if fees_release: immutable.add('.github/releases/2026-12-03-editorial.json')
         if council_release: immutable.add('.github/releases/2026-12-07-england-fees.json')
         if council_next_release: immutable.add('.github/releases/2026-12-08-council-sources.json')
-        if search_active: immutable.add('.github/releases/2026-12-09-council-sources.json')
+        if search_active or ipswich_active: immutable.add('.github/releases/2026-12-09-council-sources.json')
+        if ipswich_active: immutable.add('.github/releases/2026-12-13-search.json')
         for path,baseline in blobs(base,immutable).items():
             assert (ROOT/path).read_bytes().replace(b'\r\n',b'\n')==baseline.replace(b'\r\n',b'\n'), path
         assert not release['new_urls']
@@ -164,7 +194,13 @@ def main(source,index=False):
     changed=set(git(*diff_args).decode().splitlines())
     declared={c['path']:c for c in release['changes']}
     assert changed==set(declared)|set(release['metadata_files']), 'Unexpected or missing change outside the exact release manifest'
-    if search_active:
+    if ipswich_active:
+        assert release['metadata_files']==['.github/releases/2026-12-11-ipswich-sources.json', '.github/scripts/verify_production_release.py']
+        assert len(declared)==79 and all(r['source_cards']==1 for r in declared.values())
+        assert sum(r['context_links'] for r in declared.values())==71
+        assert all(p in before and p.endswith('/index.html') for p in declared)
+        assert not release['new_urls']
+    elif search_active:
         assert release['metadata_files']==['.github/releases/2026-12-13-search.json', '.github/scripts/verify_production_release.py']
         assert len(declared)==5 and not release['new_urls']
         assert all(p in before and p.startswith(('loft-conversions/', 'fences-and-walls/')) and p.endswith('/index.html') for p in declared)
@@ -188,7 +224,7 @@ def main(source,index=False):
                                            '.github/scripts/verify_production_release.py']
         assert declared and all(path.endswith('/index.html') and path in before for path in declared)
         assert not release['new_urls']
-    if downloads_release and not (editorial_release or fees_release or council_release or council_next_release):
+    if downloads_release and not (editorial_release or fees_release or council_release or council_next_release or ipswich_active or search_active):
         assert len(declared)==12 and len(release['offers'])==6
         assert set(release['offers'])|{v['sample_path'] for v in release['offers'].values()}==set(declared)
         assert not release['new_urls']
@@ -201,11 +237,20 @@ def main(source,index=False):
     print(f'Checking {len(declared)} exact file changes in {manifest.name}...',flush=True)
     council_edits=Counter()
     next_edits=Counter()
+    ipswich_edits=Counter()
     for path,record in declared.items():
         old=baseline_blobs[path] if path in before else None
         new=(ROOT/path).read_bytes()
         assert (sha(old) if old is not None else None)==record['before_sha256'], 'Baseline hash mismatch: '+path
         assert sha(new)==record['after_sha256'], 'Candidate hash mismatch: '+path
+        if ipswich_active:
+            assert old is not None
+            contracts(old,new)
+            expected,context=ipswich_refresh(path,old)
+            assert new==expected and context==record['context_links'], 'Unexpected Ipswich change: '+path
+            ipswich_edits.update(cards=1,context=context)
+            changed_docs[path]=html.fromstring(new)
+            continue
         if council_next_release and not search_active:
             assert old is not None
             contracts(old,new)
@@ -323,7 +368,9 @@ def main(source,index=False):
             assert old is not None
             contracts(old,new)
             changed_docs[path]=html.fromstring(new)
-    if council_next_release and not search_active:
+    if ipswich_active:
+        assert ipswich_edits=={'cards':79,'context':71}
+    elif council_next_release and not search_active:
         assert list(next_edits.get(key,0) for key in COUNCIL_NEXT_RULES)==[107,9]
     elif council_release and not search_active:
         assert list(council_edits.get(key,0) for key in COUNCIL_SOURCE_RULES)==[92,9,24]
